@@ -1,8 +1,58 @@
 {
- "as_of": "2026-11-28",
+ "as_of": "2026-11-29",
  "source_label": "_NIS 상원 일일 브리핑(KR) — Cowork 예약 작업 산출물을 scripts/ingest_senate_daily.py가 그대로 추출",
  "provenance_note": "본문은 원천 마크다운을 자르지 않고 전재한다(요약·재서술 없음). 종결체는 원천대로 다체. 【수집 필요】 표기도 원천 그대로 남긴다 — 빈 칸을 추정으로 채우지 않는 규약과 같은 이유. 같은 날짜 재실행은 덮어쓴다.",
  "days": [
+  {
+   "date": "2026-11-29",
+   "source_file": "2026-11-29_site_KR.md",
+   "source_kind": "digest",
+   "chars": 9490,
+   "source_validation": {
+    "source_file": "2026-11-29_일일브리핑_KR.md",
+    "checks": [
+     "A 주 소절 1~9 순서",
+     "B [유세] 줄 11/11",
+     "F EN/KR 주 소절 11개 일치"
+    ],
+    "warnings": [
+     "C §5.1 지정 지역매체 링크 미확인(6/11): ['조지아', '미시간', '알래스카', '텍사스', '아이오와', '네브래스카']",
+     "D 조사 불릿에 기간/격차 누락 2/3: ['새 상원 선거 여론조사 없음. 선거가 끝났습니다.', '우선 추적 조사기관(NYT/Siena, Fox, Marist, AARP): 없음. 캠프 내부 조사: 없음.']",
+     "E 「## Run self-audit」 블록 없음(v2.8 §13)",
+     "주목 기관이 원문에는 있는데 정리본에 없음: aarp, marist, siena — 원문 대조 필요"
+    ],
+    "missing_local_states": [
+     "조지아",
+     "미시간",
+     "알래스카",
+     "텍사스",
+     "아이오와",
+     "네브래스카"
+    ],
+    "status": "경고 있음"
+   },
+   "lead": "원문: senate_daily/2026-11-29_일일브리핑_KR.md · 정리 원칙: 원문에 없는 사실·수치·링크를 더하지 않는다.",
+   "summary": "- **원내대표 경선 12/1 비밀투표.** Drop Site 추적표(11/25까지의 발언)는 **슈머 16, 밴 홀런 9, 미정 30**이고 28표가 필요하다([Drop Site](https://whipcount.dropsitenews.com/), 좌성향 매체의 비공식 집계). Newsweek 자체 집계는 16 대 6이다. Newsweek가 인용한 Washington Post 집계로는 55명 중 30명이 공개 입장을 내지 않았다. 예측시장은 슈머를 Kalshi 91 / 9, Polymarket 92 / 7로 본다([Newsweek](https://www.newsweek.com/chuck-schumer-odds-of-defeat-by-van-hollen-as-mark-ruffalo-issues-call-to-action-12771744), ≈11/26).\n- **초선 지도부 의석:** 2024년 당선 의원 6명(Schiff, Alsobrooks, Slotkin, Gallego, Blunt Rochester, Andy Kim)이 11/24 서한에서 새 당선인들이 뽑는 \"Freshman Representative to Leadership\" 직을 요구했다. 슈머는 이기면 당선인 1명을 지도부에 넣기로 했다고 하고, 밴 홀런도 찬성한다([HNGN](https://hngn.com/articles/273968/20261126/senate-democrats-push-freshman-seat-leadership-before-schumer-vote.htm), 11/26, Politico 인용). HNGN은 2차 취합 매체이고 Politico 원문은 읽지 못했다.\n- **알래스카 재검표 신청 기간이 11/28 끝났고, 상원 선거 재검표 신청 보도는 없다.** 이를 직접 확인한 언론 보도는 없으며, 보도가 없다는 점에 근거한 판단이다. 법원 선거소송 제기 기한은 두 출처가 **12/3**으로 적는다([Democracy Docket](https://www.democracydocket.com/news-alerts/alaska-certifies-democratic-senate-win-starting-clock-for-next-wave-of-challenges/), 11/23).\n- **네브래스카 격차 정정:** 주무장관실 페이지('비공식' 표시, 1,322개 투표구 전부 집계)에서 리케츠 382,401표, 오스본 338,741표다. 격차는 약 **5.7%p**로, 11/4부터 이월해 온 \"6%p 이상\"이 아니다([네브래스카 주무장관실](https://electionresults.nebraska.gov/resultsSW.aspx)).\n- **조지아:** 주의 위험제한감사(11/12~11/18)가 연방 상원 선거를 포함했고, 발표된 결과와 일치했다([조지아 주무장관실](https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes), 11/19).\n- 상원 의석은 **민주 56 – 공화 44** 그대로이고, NC·AK·IA는 인증을 마쳤다([KCCI](https://www.kcci.com/article/iowa-certifies-november-election-results-with-higher-voter-turnout/74522089), [Newsweek](https://www.newsweek.com/dan-sullivan-concedes-alaska-senate-race-while-citing-election-probes-12765980)).",
+   "states": {
+    "GA": "- [Historic Number of Risk-Limiting Audits Confirm Election Outcomes](https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes) (조지아 주무장관실, 11/19) — 24시간 이전 자료지만 이전 브리핑에 없었다. 주는 연방 상원 선거를 포함한 주 전체 선거 6건과 연방 하원 14개 선거구 전부를 위험한도 5%로 감사했다. 600개 묶음, 1,050,204표를 검토했고 발표된 결과와 99.98% 일치했다고 밝혔다. 보도자료에 후보 이름과 상원 득표수는 없다.\n- [Record audits confirm Georgia midterm election results, officials say](https://www.atlantanewsfirst.com/2026/11/19/record-audits-confirm-georgia-midterm-election-results-officials-say/) (Atlanta News First, 11/19) — 같은 수치를 전하며 감사 기간을 11/12~11/18로 적었다.\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 원내대표 경선에서 오소프는 미정이다(Drop Site, 11/21 발언; AP(PBS 게재), 11/23: \"I haven't committed to any candidate\") · 주 인증 날짜와 인증된 상원 득표수는 찾지 못했다(【수집 필요】) · 이월: 오소프 약 59–41 승리(비공식).\n- **주 함의**: 위험제한감사가 발표된 결과와 일치해 결과에 대한 의문은 줄었다. 남은 공백은 인증 날짜와 인증 득표수다.",
+    "MI": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 주 개표위원회(Board of State Canvassers)의 인증 보도는 찾지 못했다 · 원내대표 경선에서 엘사예드는 밴 홀런을 지지한다(Drop Site, 11/12 발언; [Time](https://time.com/article/2026/11/20/chris-van-hollen-chuck-schumer-senate-majority-leader/), 11/25 수정, 슬롯킨 의원도 명단에 있음) · 이월: 엘사예드 약 7%p 차 승리(비공식).\n- **주 함의**: 변동 없다. 남은 일정은 주 인증이다.",
+    "NH": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 원내대표 경선에서 Drop Site는 파파스를 미정으로 분류한다(11/16 발언). [NHPR, 11/16](https://www.nhpr.org/nh-news/2026-11-16/hassan-and-pappas-newhampshire-senate-majority-leader-schumer-vanhollen)(중도좌, 공영)과 Washington Examiner(11/27)도 같다. Newsweek(≈11/26)는 다시 그를 슈머 반대로 적었다 · 격차는 여전히 확보하지 못했다(【수집 필요】). [NHPR 선거일 밤 기사](https://www.nhpr.org/nh-news/2026-11-03/pappas-wins-u-s-senate-race-defeating-sununu-in-marquee-matchup)(중도좌, 공영, 11/3)는 AP의 당선 판정과 수누누의 승복만 전하고 득표수는 없다.\n- **주 함의**: 출처가 3 대 1이라 파파스는 **미확약**으로 유지한다. 격차는 아직 공백이다.",
+    "ME": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 원내대표 경선에서 잭슨은 11/25 밴 홀런 지지를 선언했다(Drop Site; Time, 11/25 수정; [Portland Press Herald](https://www.pressherald.com/2026/11/25/troy-jackson-endorses-chuck-schumers-challenger-for-senate-leader/), 중도좌, 이월). Newsweek(≈11/26)는 여전히 그를 '슈머 반대, 밴 홀런 미확약'으로 적었지만, 그의 성명 이전 표현이라 쓰지 않는다 · 이월: 잭슨 약 53–47 승리(비공식).\n- **주 함의**: 변동 없다. 잭슨은 밴 홀런 지지로 분류한다.",
+    "NC": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 11/24 인증의 상원 확정 득표수는 여전히 찾지 못했다(【수집 필요】) · 원내대표 경선에서 쿠퍼는 미정이다(Drop Site, 11/19 발언). On Point Politics(11/19)는 그를 슈머 쪽으로 전망하지만, 이는 사이트의 추정이지 본인 발언이 아니다 · 이월: NCSBE 11/24 인증([NCSBE](https://ncsbe.gov/news/press-releases), 공식) · 쿠퍼 약 59–39 승리(비공식, [NC Newsline](https://ncnewsline.com/?p=195829), 중도좌~좌).\n- **주 함의**: 인증은 끝났고 의석은 확정됐다. 남은 공백은 인증된 득표수다.",
+    "TX": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 주 개표 확정(canvass) 보도는 찾지 못했고, 최종 인증 득표수도 확보하지 못했다(【수집 필요】) · 원내대표 경선에서 탈라리코는 미정이다(Drop Site, 11/21 발언; AP, 11/23: \"tough questions\"를 묻겠다고 함). On Point Politics(11/19)는 그를 밴 홀런 쪽 '보도됨'으로 분류했지만 뒷받침하는 발언이 없어 쓰지 않는다 · 이월: 탈라리코 12%p 이상 차 승리(Newsweek, 11/25) · 이월: 주의 위험제한감사는 11/20 1회차로 종료(Lubbock Lights, 11/23).\n- **주 함의**: 변동 없다. 인증 득표수는 아직 공백이다.",
+    "OH": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 주 전체 인증 보도는 찾지 못했다. 이월: 기한은 12/4다 · 원내대표 경선에서 브라운은 슈머를 지지한다(Drop Site, 11/9 발언; AP, 11/23) · 이월: 브라운 2,301,042 – 휴스테드 2,077,748(비공식) · 휴스테드의 임명 임기는 12/15까지다([Ohio Capital Journal](https://ohiocapitaljournal.com/2026/11/13/ohios-u-s-senator-elect-sherrod-brown-could-get-an-early-start-in-washington/), 좌, 11/13).\n- **주 함의**: 변동 없다. 남은 일정은 12/4까지의 주 인증이다.",
+    "AK": "- [Alaska certifies Democratic Senate win, starting clock for next wave of challenges](https://www.democracydocket.com/news-alerts/alaska-certifies-democratic-senate-win-starting-clock-for-next-wave-of-challenges/) (Democracy Docket, 11/23) — 상원 선거 재검표 기한을 11/28, 상급법원 선거소송 제기 기한을 **12/3**으로 적었다. 민주당 성향의 법률 뉴스 사이트이므로 감안해서 읽어야 한다. Newsweek(11/25)도 12/3을 쓴다.\n- [Sexism, price gouging & child tax credits — Mary Peltola, Alaska's next senator](https://www.alaskasnewssource.com/2026/11/24/sexism-price-gouging-child-tax-credits-mary-peltola-alaskas-next-senator/) (Alaska's News Source, 11/23) — 펠톨라는 슈머 지지 여부에 대해 \"hasn't made up her mind yet\"이라고 했다. 우선 과제로 생활비, 자녀세액공제, 임차인 세액공제, 가격 폭리 조사를 꼽았다. 두 번째 댄 설리번은 만난 적이 없고 그의 출마와 무관하다고 말했다.\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: **재검표 신청 기간 11/28 종료.** 연방 상원 선거 재검표 신청 보도는 어느 매체에서도 찾지 못했다. 11/28자 Substack 뉴스레터 한 곳은 신청이 없었다고 적고, 약 12,500표 격차라 주 비용 재검표 대상이 아니었다고 주장한다([TheWarning Flag](https://deniskaufman.substack.com/p/thewarning-flag-november-25th-28th)). 개인 뉴스레터라 확인 자료로 보지 않는다 · 인증 득표: 펠톨라 144,583표(50.14%), 설리번 132,022표(45.8%), 12,561표 차이고, 설리번은 11/24 승복했다([Newsweek](https://www.newsweek.com/dan-sullivan-concedes-alaska-senate-race-while-citing-election-probes-12765980), 11/25) · 이월: Alaska Public Media(중도좌, 공영)의 선거소송 기한 \"5일\"(11/23).\n- **주 함의**: 선거관리국이나 언론이 밝히기 전까지 '재검표 없음'은 유력하지만 미확인으로 둔다. 선거소송 기한은 12/3 대 5일 대 12/5로 엇갈리며, 원문은 2 대 1 대 1이라 12/3을 쓰되 계속 표시해 둔다.",
+    "IA": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 원내대표 경선에서 튜렉은 미정이다(Drop Site, 11/17 발언; AP, 11/23: 두 후보를 모두 만났고 기다리는 중) · 이월: 11/24 인증, 튜렉 688,613, 힌슨 631,276, 랜 41,829([KCCI](https://www.kcci.com/article/iowa-certifies-november-election-results-with-higher-voter-turnout/74522089)).\n- **주 함의**: 인증이 끝나 의석이 확정됐다. 변동 없다.",
+    "NE": "- [네브래스카 주무장관실 개표 페이지](https://electionresults.nebraska.gov/resultsSW.aspx) (네브래스카 주무장관실, 공식, \"Unofficial Results\" 표시, 시각 표시 없음) — 1,322개 투표구 중 1,322개를 집계했다. 리케츠(공화) 382,401표, 오스본(청원 등록) 338,741표, 총 767,202표다. 약 49.8%와 44.2%, 격차는 약 5.7%p다(원문의 자체 계산이며, 페이지에 백분율은 없다).\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 주 개표위원회의 인증 보도는 찾지 못했다 · 이월해 온 \"6%p 이상\"(KATV/Sinclair, 11/4)을 주무장관실 집계로 바꾼다.\n- **주 함의**: 이 의석은 공화당 유지다. 격차가 약 5.7%p로 정정됐지만 판정은 바뀌지 않는다.",
+    "KS": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 주 개표위원회의 인증 보도는 찾지 못했다. KMBC(11/4)는 카운티가 선거 6~13일 뒤 인증하고 주 위원회가 마지막에 인증한다고 했으나 날짜는 없다 · 원내대표 경선에서 해밀턴은 슈머에 반대하지만 밴 홀런 지지는 밝히지 않았다(AP, 11/23). Drop Site는 이것만으로 그를 '밴 홀런 쪽'으로 분류했다 · 이월: 해밀턴 50.9–46.1(95% 개표, 비공식; [KCUR](https://www.kcur.org/politics-elections-and-government/2026-11-03/hamilton-wins-kansans-elect-democratic-senator-for-the-first-time-in-nearly-a-century), 중도좌, 공영) · 마셜은 선거일 밤 10시 39분에 승복했다([KMBC](https://www.kmbc.com/article/live-updates-kansas-city-election-day-results/74315173), 11/4).\n- **주 함의**: 변동 없다. 남은 일정은 주 인증이다."
+   },
+   "extras": [],
+   "polls": "이번 회차 신규 본선 조사 없음.",
+   "watch": "- 12/1(화) 민주당 의원총회 원내대표 비밀투표: 미정으로 분류된 당선인(오소프, 쿠퍼, 펠톨라, 탈라리코, 튜렉, 파파스)의 입장.\n- 초선 지도부 의석(\"Freshman Representative to Leadership\") 신설 여부.\n- 알래스카 12/3 선거소송 제기 기한, 그리고 재검표 신청이 없었는지에 대한 선거관리국이나 언론의 확인.\n- 오하이오 주 인증(12/4까지)과 MI·NE·KS의 주 인증.\n- GA·TX 인증 득표수와 인증 날짜, NC 인증 득표수, NH 격차(【수집 필요】).",
+   "gaps": "",
+   "national_money": "- 없음",
+   "national_legal": "- 알래스카 상급법원 선거소송 제기 기한: Democracy Docket(11/23)과 Newsweek(11/25)는 **12/3**으로 적는다. Alaska Public Media의 \"5일\"(11/23)과 개인 뉴스레터의 12/5는 이와 다르다([Democracy Docket](https://www.democracydocket.com/news-alerts/alaska-certifies-democratic-senate-win-starting-clock-for-next-wave-of-challenges/)).\n- 알래스카 선거 관련 법무부 민사소송은 11/1 기각됐고 항소는 취하됐다. 연방 형사 수사와 던리비 주지사가 지시한 주 조사는 계속되고 있으며 기소는 없다([Newsweek](https://www.newsweek.com/dan-sullivan-concedes-alaska-senate-race-while-citing-election-probes-12765980), 11/25)."
+  },
   {
    "date": "2026-11-28",
    "source_file": "2026-11-28_site_KR.md",
