@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "source_label": "상원 일일 정리본(senate_daily/site)의 주별 태그 줄 — scripts/ingest_senate_daily.py build_ledger()",
  "provenance_note": "여론조사·자금·로컬·주 함의 네 항목. 같은 문장은 처음 본 날짜로 한 번만 싣고 last 에 마지막 언급일. 원문 전재(정리본 이전) 날짜는 제외. states.US.money 는 정리본 v1.2의 「전국 자금」 절, states.US.legal 은 v1.3의 「법·제도」 절.",
  "states": {
@@ -429,6 +429,14 @@
     }
    ],
    "local": [
+    {
+     "date": "2026-11-30",
+     "text": "원내대표 경선에서 오소프는 미정이다(Drop Site 11/21 · Democratic Whip Tracker · Polling Forecast 11/29). 주 인증 날짜와 인증된 상원 득표수는 아직 없다(【수집 필요】). 이월: 오소프 약 59–41 승리(비공식) · 위험제한감사 결과 일치([조지아 주무장관](https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes), 11/19).",
+     "urls": [
+      "https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes"
+     ],
+     "last": "2026-11-30"
+    },
     {
      "date": "2026-11-29",
      "text": "원내대표 경선에서 오소프는 미정이다(Drop Site, 11/21 발언; AP(PBS 게재), 11/23: \"I haven't committed to any candidate\") · 주 인증 날짜와 인증된 상원 득표수는 찾지 못했다(【수집 필요】) · 이월: 오소프 약 59–41 승리(비공식).",
@@ -947,6 +955,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-11-30",
+     "text": "결과 판단은 바뀌지 않는다. 버시어 발언으로 오소프가 원내대표 제3의 선택지로 거론됐지만, 본인 반응이 없는 2차 출처 1건에 그친다.",
+     "urls": [],
+     "last": "2026-11-30"
+    },
     {
      "date": "2026-11-29",
      "text": "위험제한감사가 발표된 결과와 일치해 결과에 대한 의문은 줄었다. 남은 공백은 인증 날짜와 인증 득표수다.",
@@ -1869,6 +1883,14 @@
    ],
    "local": [
     {
+     "date": "2026-11-30",
+     "text": "**정정: 주 인증은 11/23에 끝났다.** 투표자는 480만 명 이상으로 2022년의 450만 명 남짓을 넘었다([미시간 주무부](https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), 공식). 엘사예드–로저스 인증 득표수는 실리지 않았다(【수집 필요】). 엘사예드는 원내대표 경선에서 밴 홀런을 지지한다(Drop Site 11/12 · CBS 11/29). 이월: 엘사예드 약 7%p 차 승리(비공식).",
+     "urls": [
+      "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+     ],
+     "last": "2026-11-30"
+    },
+    {
      "date": "2026-11-29",
      "text": "주 개표위원회(Board of State Canvassers)의 인증 보도는 찾지 못했다 · 원내대표 경선에서 엘사예드는 밴 홀런을 지지한다(Drop Site, 11/12 발언; [Time](https://time.com/article/2026/11/20/chris-van-hollen-chuck-schumer-senate-majority-leader/), 11/25 수정, 슬롯킨 의원도 명단에 있음) · 이월: 엘사예드 약 7%p 차 승리(비공식).",
      "urls": [
@@ -2427,6 +2449,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-11-30",
+     "text": "인증 완료로 결과가 확정됐고, 판단은 바뀌지 않는다. 이전 브리핑의 \"인증 보도 없음\"은 낡은 내용으로 교체됐다.",
+     "urls": [],
+     "last": "2026-11-30"
+    },
     {
      "date": "2026-11-29",
      "text": "변동 없다. 남은 일정은 주 인증이다.",
@@ -3342,6 +3370,14 @@
    ],
    "local": [
     {
+     "date": "2026-11-30",
+     "text": "파파스는 원내대표 경선에서 입장 미정이다(Drop Site 11/16 · Democratic Whip Tracker · [NHPR](https://www.nhpr.org/nh-news/2026-11-16/hassan-and-pappas-newhampshire-senate-majority-leader-schumer-vanhollen), 중도좌, 공영, 이월). 격차는 아직 확보하지 못했다(【수집 필요】). 주 인증 날짜는 정해져 있지 않다.",
+     "urls": [
+      "https://www.nhpr.org/nh-news/2026-11-16/hassan-and-pappas-newhampshire-senate-majority-leader-schumer-vanhollen"
+     ],
+     "last": "2026-11-30"
+    },
+    {
      "date": "2026-11-29",
      "text": "원내대표 경선에서 Drop Site는 파파스를 미정으로 분류한다(11/16 발언). [NHPR, 11/16](https://www.nhpr.org/nh-news/2026-11-16/hassan-and-pappas-newhampshire-senate-majority-leader-schumer-vanhollen)(중도좌, 공영)과 Washington Examiner(11/27)도 같다. Newsweek(≈11/26)는 다시 그를 슈머 반대로 적었다 · 격차는 여전히 확보하지 못했다(【수집 필요】). [NHPR 선거일 밤 기사](https://www.nhpr.org/nh-news/2026-11-03/pappas-wins-u-s-senate-race-defeating-sununu-in-marquee-matchup)(중도좌, 공영, 11/3)는 AP의 당선 판정과 수누누의 승복만 전하고 득표수는 없다.",
      "urls": [
@@ -3830,6 +3866,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-11-30",
+     "text": "변동이 없다.",
+     "urls": [],
+     "last": "2026-11-30"
+    },
     {
      "date": "2026-11-29",
      "text": "출처가 3 대 1이라 파파스는 **미확약**으로 유지한다. 격차는 아직 공백이다.",
@@ -4747,6 +4789,14 @@
    ],
    "local": [
     {
+     "date": "2026-11-30",
+     "text": "잭슨은 원내대표 경선에서 밴 홀런에게 투표하겠다고 밝혔다(Drop Site 11/25 · CBS 11/29 · [Portland Press Herald](https://www.pressherald.com/2026/11/25/troy-jackson-endorses-chuck-schumers-challenger-for-senate-leader/), 중도좌, 이월). Democratic Whip Tracker와 Polling Forecast는 아직 그를 '슈머 반대, 지지 표명 없음'으로 적고 있다. 주 인증 날짜는 확인되지 않았다. 이월: 잭슨 약 53–47 승리(비공식).",
+     "urls": [
+      "https://www.pressherald.com/2026/11/25/troy-jackson-endorses-chuck-schumers-challenger-for-senate-leader/"
+     ],
+     "last": "2026-11-30"
+    },
+    {
      "date": "2026-11-29",
      "text": "원내대표 경선에서 잭슨은 11/25 밴 홀런 지지를 선언했다(Drop Site; Time, 11/25 수정; [Portland Press Herald](https://www.pressherald.com/2026/11/25/troy-jackson-endorses-chuck-schumers-challenger-for-senate-leader/), 중도좌, 이월). Newsweek(≈11/26)는 여전히 그를 '슈머 반대, 밴 홀런 미확약'으로 적었지만, 그의 성명 이전 표현이라 쓰지 않는다 · 이월: 잭슨 약 53–47 승리(비공식).",
      "urls": [
@@ -5276,6 +5326,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-11-30",
+     "text": "변동이 없다. 일부 추적 사이트의 잭슨 분류는 11/25 발언을 반영하지 못한 것이다.",
+     "urls": [],
+     "last": "2026-11-30"
+    },
     {
      "date": "2026-11-29",
      "text": "변동 없다. 잭슨은 밴 홀런 지지로 분류한다.",
@@ -6239,6 +6295,15 @@
    ],
    "local": [
     {
+     "date": "2026-11-30",
+     "text": "쿠퍼는 원내대표 경선에서 미정이다(Drop Site 11/19 · Democratic Whip Tracker). 11/24 인증의 상원 득표수는 아직 없다(【수집 필요】). 이월: NCSBE 11/24 인증([NCSBE](https://ncsbe.gov/news/press-releases), 공식) · 쿠퍼 비공식 약 59–39 승리([NC Newsline](https://ncnewsline.com/?p=195829), 중도좌~좌).",
+     "urls": [
+      "https://ncsbe.gov/news/press-releases",
+      "https://ncnewsline.com/?p=195829"
+     ],
+     "last": "2026-11-30"
+    },
+    {
      "date": "2026-11-29",
      "text": "11/24 인증의 상원 확정 득표수는 여전히 찾지 못했다(【수집 필요】) · 원내대표 경선에서 쿠퍼는 미정이다(Drop Site, 11/19 발언). On Point Politics(11/19)는 그를 슈머 쪽으로 전망하지만, 이는 사이트의 추정이지 본인 발언이 아니다 · 이월: NCSBE 11/24 인증([NCSBE](https://ncsbe.gov/news/press-releases), 공식) · 쿠퍼 약 59–39 승리(비공식, [NC Newsline](https://ncnewsline.com/?p=195829), 중도좌~좌).",
      "urls": [
@@ -6740,6 +6805,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-11-30",
+     "text": "인증이 끝난 주이며 판단은 바뀌지 않는다.",
+     "urls": [],
+     "last": "2026-11-30"
+    },
     {
      "date": "2026-11-29",
      "text": "인증은 끝났고 의석은 확정됐다. 남은 공백은 인증된 득표수다.",
@@ -7800,6 +7871,12 @@
    ],
    "local": [
     {
+     "date": "2026-11-30",
+     "text": "Congress Countdown 추적표는 주 개표 확정 기한을 12/7(대기 중)로 적고 있다. 추적표가 계산한 날짜이고 공식 공고는 아니다. 인증 득표수는 아직 없다(【수집 필요】). 탈라리코는 원내대표 경선에서 미정이다(Drop Site 11/21 · Polling Forecast 11/29). 이월: 탈라리코 12%p 이상 차 승리(Newsweek 11/25).",
+     "urls": [],
+     "last": "2026-11-30"
+    },
+    {
      "date": "2026-11-29",
      "text": "주 개표 확정(canvass) 보도는 찾지 못했고, 최종 인증 득표수도 확보하지 못했다(【수집 필요】) · 원내대표 경선에서 탈라리코는 미정이다(Drop Site, 11/21 발언; AP, 11/23: \"tough questions\"를 묻겠다고 함). On Point Politics(11/19)는 그를 밴 홀런 쪽 '보도됨'으로 분류했지만 뒷받침하는 발언이 없어 쓰지 않는다 · 이월: 탈라리코 12%p 이상 차 승리(Newsweek, 11/25) · 이월: 주의 위험제한감사는 11/20 1회차로 종료(Lubbock Lights, 11/23).",
      "urls": [],
@@ -8332,6 +8409,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-11-30",
+     "text": "변동이 없다.",
+     "urls": [],
+     "last": "2026-11-30"
+    },
     {
      "date": "2026-11-29",
      "text": "변동 없다. 인증 득표수는 아직 공백이다.",
@@ -9293,6 +9376,15 @@
    ],
    "local": [
     {
+     "date": "2026-11-30",
+     "text": "주 전체 인증 기한은 12/4다([NewsForce247](https://newsforce247.com/crawford-countys-certified-november-3-results-head-to-state-certification-december-4/), 11/29). 라로즈 주무장관이 11/25 절차상 오류를 이유로 크로퍼드 카운티 선관위를 2단계 감독 대상으로 지정했다. 주무장관실은 결과와 득표수에 영향이 없다고 밝혔다. 크로퍼드 카운티 인증 상원 득표는 허스테드 9,505, 브라운 4,217이다. 소규모 지역 사이트 1곳의 보도이며 교차 확인은 하지 못했다. 브라운은 원내대표 경선에서 슈머를 지지한다(Drop Site 11/9 · Polling Forecast 11/29). 이월: 브라운 2,301,042 – 허스테드 2,077,748(비공식) · 허스테드 임명직 임기 12/15까지([Ohio Capital Journal](https://ohiocapitaljournal.com/2026/11/13/ohios-u-s-senator-elect-sherrod-brown-could-get-an-early-start-in-washington/), 좌).",
+     "urls": [
+      "https://newsforce247.com/crawford-countys-certified-november-3-results-head-to-state-certification-december-4/",
+      "https://ohiocapitaljournal.com/2026/11/13/ohios-u-s-senator-elect-sherrod-brown-could-get-an-early-start-in-washington/"
+     ],
+     "last": "2026-11-30"
+    },
+    {
      "date": "2026-11-29",
      "text": "주 전체 인증 보도는 찾지 못했다. 이월: 기한은 12/4다 · 원내대표 경선에서 브라운은 슈머를 지지한다(Drop Site, 11/9 발언; AP, 11/23) · 이월: 브라운 2,301,042 – 휴스테드 2,077,748(비공식) · 휴스테드의 임명 임기는 12/15까지다([Ohio Capital Journal](https://ohiocapitaljournal.com/2026/11/13/ohios-u-s-senator-elect-sherrod-brown-could-get-an-early-start-in-washington/), 좌, 11/13).",
      "urls": [
@@ -9780,6 +9872,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-11-30",
+     "text": "원문은 12/4 인증을 앞둔 카운티 단위 행정 사안으로 다룬다. 결과 판단은 바뀌지 않는다.",
+     "urls": [],
+     "last": "2026-11-30"
+    },
     {
      "date": "2026-11-29",
      "text": "변동 없다. 남은 일정은 12/4까지의 주 인증이다.",
@@ -10576,6 +10674,16 @@
    ],
    "local": [
     {
+     "date": "2026-11-30",
+     "text": "인증 득표수는 펠톨라 144,583(50.14%), 설리번 132,022(45.78%)로 격차는 12,561표다([Newsweek](https://www.newsweek.com/mary-peltola-alaska-senate-election-result-certified-what-happens-next-12763499), 11/24). 이월: 설리번은 11/24 승복했다. 11/28 기한 전 재검표 신청 여부는 보도가 없어 미확인으로 둔다. 선거 소송 기한은 12/3(목)이다([Democracy Docket](https://www.democracydocket.com/news-alerts/what-comes-next-in-alaska-after-state-certified-the-senate-results/), 민주당 성향, 11/24). 앞서 나온 \"5일\"은 재검표 신청 기간을 가리킨 것으로 보인다([Juneau Independent](https://www.juneauindependent.com/post/alaska-certifies-election-no-immediate-word-from-sullivan-on-conceding-recount-requests-due-nov-2), 11/23). 주와 연방 수사는 기소 없이 진행 중이다. 펠톨라는 원내대표 경선에서 미정이다(Drop Site 11/23).",
+     "urls": [
+      "https://www.newsweek.com/mary-peltola-alaska-senate-election-result-certified-what-happens-next-12763499",
+      "https://www.democracydocket.com/news-alerts/what-comes-next-in-alaska-after-state-certified-the-senate-results/",
+      "https://www.juneauindependent.com/post/alaska-certifies-election-no-immediate-word-from-sullivan-on-conceding-recount-requests-due-nov-2"
+     ],
+     "last": "2026-11-30"
+    },
+    {
      "date": "2026-11-29",
      "text": "**재검표 신청 기간 11/28 종료.** 연방 상원 선거 재검표 신청 보도는 어느 매체에서도 찾지 못했다. 11/28자 Substack 뉴스레터 한 곳은 신청이 없었다고 적고, 약 12,500표 격차라 주 비용 재검표 대상이 아니었다고 주장한다([TheWarning Flag](https://deniskaufman.substack.com/p/thewarning-flag-november-25th-28th)). 개인 뉴스레터라 확인 자료로 보지 않는다 · 인증 득표: 펠톨라 144,583표(50.14%), 설리번 132,022표(45.8%), 12,561표 차이고, 설리번은 11/24 승복했다([Newsweek](https://www.newsweek.com/dan-sullivan-concedes-alaska-senate-race-while-citing-election-probes-12765980), 11/25) · 이월: Alaska Public Media(중도좌, 공영)의 선거소송 기한 \"5일\"(11/23).",
      "urls": [
@@ -11170,6 +11278,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-11-30",
+     "text": "인증과 승복이 끝나 판단은 바뀌지 않는다. 남은 절차는 12/3 소송 기한뿐이다.",
+     "urls": [],
+     "last": "2026-11-30"
+    },
     {
      "date": "2026-11-29",
      "text": "선거관리국이나 언론이 밝히기 전까지 '재검표 없음'은 유력하지만 미확인으로 둔다. 선거소송 기한은 12/3 대 5일 대 12/5로 엇갈리며, 원문은 2 대 1 대 1이라 12/3을 쓰되 계속 표시해 둔다.",
@@ -12067,6 +12181,14 @@
    ],
    "local": [
     {
+     "date": "2026-11-30",
+     "text": "튜렉은 원내대표 경선에서 미정이다(Drop Site 11/17). 이월, 11/24 인증: 튜렉 688,613, 힌슨 631,276, 레인 41,829([KCCI](https://www.kcci.com/article/iowa-certifies-november-election-results-with-higher-voter-turnout/74522089)). 추적표는 '대기 중'으로 표시하지만 기준일이 11/24라서 원문은 KCCI 보도를 따른다.",
+     "urls": [
+      "https://www.kcci.com/article/iowa-certifies-november-election-results-with-higher-voter-turnout/74522089"
+     ],
+     "last": "2026-11-30"
+    },
+    {
      "date": "2026-11-29",
      "text": "원내대표 경선에서 튜렉은 미정이다(Drop Site, 11/17 발언; AP, 11/23: 두 후보를 모두 만났고 기다리는 중) · 이월: 11/24 인증, 튜렉 688,613, 힌슨 631,276, 랜 41,829([KCCI](https://www.kcci.com/article/iowa-certifies-november-election-results-with-higher-voter-turnout/74522089)).",
      "urls": [
@@ -12561,6 +12683,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-11-30",
+     "text": "인증이 끝난 주이며 판단은 바뀌지 않는다.",
+     "urls": [],
+     "last": "2026-11-30"
+    },
     {
      "date": "2026-11-29",
      "text": "인증이 끝나 의석이 확정됐다. 변동 없다.",
@@ -13151,6 +13279,23 @@
    "local": [],
    "insight": [],
    "legal": [
+    {
+     "date": "2026-11-30",
+     "text": "오하이오 라로즈 주무장관이 11/25 절차상 오류를 이유로 크로퍼드 카운티 선관위를 2단계 감독 대상으로 지정했다. 주무장관실은 결과에 영향이 없다고 밝혔다([NewsForce247](https://newsforce247.com/crawford-countys-certified-november-3-results-head-to-state-certification-december-4/), 11/29).",
+     "urls": [
+      "https://newsforce247.com/crawford-countys-certified-november-3-results-head-to-state-certification-december-4/"
+     ],
+     "last": "2026-11-30"
+    },
+    {
+     "date": "2026-11-30",
+     "text": "알래스카 상원 선거 소송은 12/3(목)까지 알래스카 고등법원에 제기해야 한다. 주의 검토 완료 후 10일 이내라는 기준이다([Democracy Docket](https://www.democracydocket.com/news-alerts/what-comes-next-in-alaska-after-state-certified-the-senate-results/), 민주당 성향, 11/24 · [Newsweek](https://www.newsweek.com/mary-peltola-alaska-senate-election-result-certified-what-happens-next-12763499), 11/24). 재검표 신청 기간은 5일이었다.",
+     "urls": [
+      "https://www.democracydocket.com/news-alerts/what-comes-next-in-alaska-after-state-certified-the-senate-results/",
+      "https://www.newsweek.com/mary-peltola-alaska-senate-election-result-certified-what-happens-next-12763499"
+     ],
+     "last": "2026-11-30"
+    },
     {
      "date": "2026-11-29",
      "text": "알래스카 선거 관련 법무부 민사소송은 11/1 기각됐고 항소는 취하됐다. 연방 형사 수사와 던리비 주지사가 지시한 주 조사는 계속되고 있으며 기소는 없다([Newsweek](https://www.newsweek.com/dan-sullivan-concedes-alaska-senate-race-while-citing-election-probes-12765980), 11/25).",
@@ -13883,6 +14028,14 @@
    ],
    "local": [
     {
+     "date": "2026-11-30",
+     "text": "**인증이 오늘로 잡혀 있다.** 회의는 수집 구간 이후에 열리므로 결과는 내일 호에 실린다. 이월: 리케츠 382,401, 오즈번 338,741로 약 5.7%p 차다(원문 자체 계산, 공식 페이지의 비공식 집계; [네브래스카 주무장관](https://electionresults.nebraska.gov/resultsSW.aspx)). Lincoln Journal Star 기사는 유료 리디렉션에 막혀 읽지 못했다.",
+     "urls": [
+      "https://electionresults.nebraska.gov/resultsSW.aspx"
+     ],
+     "last": "2026-11-30"
+    },
+    {
      "date": "2026-11-29",
      "text": "주 개표위원회의 인증 보도는 찾지 못했다 · 이월해 온 \"6%p 이상\"(KATV/Sinclair, 11/4)을 주무장관실 집계로 바꾼다.",
      "urls": [],
@@ -14189,6 +14342,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-11-30",
+     "text": "공화당 유지 판단은 바뀌지 않는다. 오늘 인증 결과와 재검표 요건 해당 여부가 다음 확인 사항이다.",
+     "urls": [],
+     "last": "2026-11-30"
+    },
     {
      "date": "2026-11-29",
      "text": "이 의석은 공화당 유지다. 격차가 약 5.7%p로 정정됐지만 판정은 바뀌지 않는다.",
@@ -14759,6 +14918,14 @@
    ],
    "local": [
     {
+     "date": "2026-11-30",
+     "text": "**인증이 12/1(화)로 잡혀 있다.** 어제 지적한 날짜 공백이 이것으로 채워졌다. 두 페이지 모두 상원 득표수는 없다. 해밀턴은 슈머에 반대하지만 밴 홀런 지지는 밝히지 않았다(Democratic Whip Tracker · Polling Forecast 11/29). Drop Site는 11/4 발언 하나를 근거로 그를 '밴 홀런 쪽'으로 분류한다. CBS는 그를 밴 홀런 공개 지지자에 넣지 않았다. 이월: 해밀턴 50.9–46.1(95% 개표, 비공식; [KCUR](https://www.kcur.org/politics-elections-and-government/2026-11-03/hamilton-wins-kansans-elect-democratic-senator-for-the-first-time-in-nearly-a-century), 중도좌, 공영).",
+     "urls": [
+      "https://www.kcur.org/politics-elections-and-government/2026-11-03/hamilton-wins-kansans-elect-democratic-senator-for-the-first-time-in-nearly-a-century"
+     ],
+     "last": "2026-11-30"
+    },
+    {
      "date": "2026-11-29",
      "text": "주 개표위원회의 인증 보도는 찾지 못했다. KMBC(11/4)는 카운티가 선거 6~13일 뒤 인증하고 주 위원회가 마지막에 인증한다고 했으나 날짜는 없다 · 원내대표 경선에서 해밀턴은 슈머에 반대하지만 밴 홀런 지지는 밝히지 않았다(AP, 11/23). Drop Site는 이것만으로 그를 '밴 홀런 쪽'으로 분류했다 · 이월: 해밀턴 50.9–46.1(95% 개표, 비공식; [KCUR](https://www.kcur.org/politics-elections-and-government/2026-11-03/hamilton-wins-kansans-elect-democratic-senator-for-the-first-time-in-nearly-a-century), 중도좌, 공영) · 마셜은 선거일 밤 10시 39분에 승복했다([KMBC](https://www.kmbc.com/article/live-updates-kansas-city-election-day-results/74315173), 11/4).",
      "urls": [
@@ -15107,6 +15274,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-11-30",
+     "text": "결과 판단은 바뀌지 않는다. 내일 인증으로 확정 절차가 끝난다.",
+     "urls": [],
+     "last": "2026-11-30"
+    },
     {
      "date": "2026-11-29",
      "text": "변동 없다. 남은 일정은 주 인증이다.",

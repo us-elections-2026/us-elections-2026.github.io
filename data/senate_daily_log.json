@@ -1,8 +1,58 @@
 {
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "source_label": "_NIS 상원 일일 브리핑(KR) — Cowork 예약 작업 산출물을 scripts/ingest_senate_daily.py가 그대로 추출",
  "provenance_note": "본문은 원천 마크다운을 자르지 않고 전재한다(요약·재서술 없음). 종결체는 원천대로 다체. 【수집 필요】 표기도 원천 그대로 남긴다 — 빈 칸을 추정으로 채우지 않는 규약과 같은 이유. 같은 날짜 재실행은 덮어쓴다.",
  "days": [
+  {
+   "date": "2026-11-30",
+   "source_file": "2026-11-30_site_KR.md",
+   "source_kind": "digest",
+   "chars": 9478,
+   "source_validation": {
+    "source_file": "2026-11-30_일일브리핑_KR.md",
+    "checks": [
+     "A 주 소절 1~9 순서",
+     "B [유세] 줄 11/11",
+     "F EN/KR 주 소절 11개 일치"
+    ],
+    "warnings": [
+     "C §5.1 지정 지역매체 링크 미확인(6/11): ['조지아', '미시간', '알래스카', '텍사스', '아이오와', '네브래스카']",
+     "D 조사 불릿에 기간/격차 누락 2/3: ['신규 상원 선거 여론조사 없음; 선거가 끝났습니다.', '우선 추적 조사기관(NYT/Siena, Fox, Marist, AARP): 없음. 캠프 내부 조사: 없음.']",
+     "E 「## Run self-audit」 블록 없음(v2.8 §13)",
+     "주목 기관이 원문에는 있는데 정리본에 없음: aarp, marist, siena — 원문 대조 필요"
+    ],
+    "missing_local_states": [
+     "조지아",
+     "미시간",
+     "알래스카",
+     "텍사스",
+     "아이오와",
+     "네브래스카"
+    ],
+    "status": "경고 있음"
+   },
+   "lead": "원문: senate_daily/2026-11-30_일일브리핑_KR.md · 정리 원칙: 원문에 없는 사실·수치·링크를 더하지 않는다.",
+   "summary": "- **원내대표 투표는 12/1(화) 비밀투표로 치르며, 공개 집계는 변동이 없다.** 밴 홀런은 \"최소 15표\"를 확보했다고 말했다. CBS 집계로는 공개 지지가 밴 홀런 6명, 슈머 16명이다([CBS News](https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/), 11/29). Drop Site 집계는 **슈머 16, 밴 홀런 9, 미정 30**이다(과반 28).\n- **모니터링 대상 주 당선인 10명 중 입장을 바꾼 사람은 없다.** 오소프·쿠퍼·펠톨라·탈라리코·튜렉·파파스는 미정이다. 엘사예드·잭슨은 밴 홀런을, 브라운은 슈머를 지지한다. 해밀턴은 슈머에 반대하지만 밴 홀런 지지를 밝히지는 않았다([Drop Site](https://whipcount.dropsitenews.com/), 좌, 비공식).\n- 버시어 켄터키 주지사가 팟캐스트에서 오소프를 원내의 \"새로운 목소리\"로 거론했다. 다만 상원의원이 아닌 인사의 발언이고, 오소프는 관심을 보인 적이 없다. AI 보조 애그리게이터가 전한 2차 출처 1건이다([Newser](https://newser.com/story/400772/as-democrats-near-vote-beshear-brings-up-ossoff.html), 11/29).\n- **향후 48시간 인증 일정**: 네브래스카 주 개표위원회는 오늘 11/30 중부시간 오전 11시 30분에 열린다([KNEB](https://ruralradio.com/kneb-am/news/board-of-state-canvassers-to-certify-general-election-results/), 11/27). 캔자스는 12/1에 열린다([캔자스 주무장관](https://sos.ks.gov/media/press-releases.html)). 오하이오는 12/4다.\n- **정정: 미시간은 11/23에 인증을 마쳤다.** 주 개표위원회가 4–0으로 의결했고, 재검표 신청 기한은 11/25에 지났다([미시간 주무부](https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), 공식). 의석은 **민주 56 – 공화 44** 그대로이며, 인증을 마친 주는 NC·AK·IA·MI다.",
+   "states": {
+    "GA": "- [As Democrats Near Vote, Beshear Brings Up Ossoff](https://newser.com/story/400772/as-democrats-near-vote-beshear-brings-up-ossoff.html) (Newser, 11/29) — 버시어 주지사가 팟캐스트에서 오소프가 민주당 상원을 이끄는 \"새로운 목소리\"가 될 수 있는지 물었다. 기사는 The Hill 보도를 근거로 오소프가 관심을 표한 적이 없다고 전한다. The Hill 집계(슈머 16, 밴 홀런 7, 미정 33)도 함께 실었다. 2차 출처 1건이고 방송 날짜는 나와 있지 않다.\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 원내대표 경선에서 오소프는 미정이다(Drop Site 11/21 · Democratic Whip Tracker · Polling Forecast 11/29). 주 인증 날짜와 인증된 상원 득표수는 아직 없다(【수집 필요】). 이월: 오소프 약 59–41 승리(비공식) · 위험제한감사 결과 일치([조지아 주무장관](https://sos.ga.gov/news/historic-number-risk-limiting-audits-confirm-election-outcomes), 11/19).\n- **주 함의**: 결과 판단은 바뀌지 않는다. 버시어 발언으로 오소프가 원내대표 제3의 선택지로 거론됐지만, 본인 반응이 없는 2차 출처 1건에 그친다.",
+    "MI": "- [State canvassers certify Michigan election results without issue](https://www.yahoo.com/news/politics/articles/state-canvassers-certify-michigan-election-162158487.html) (Detroit Free Press, Yahoo 전재, 중도좌, 11/23) — 주 개표위원회가 랜싱에서 4–0으로 인증을 의결했다. 선거국장은 480만 명이 투표했다고 밝혔다. 공화당 소속 전 주 상원의원 패트릭 콜벡이 투표기 관련 주장을 들어 인증 연기를 요구했다.\n- [Michigan certifies November election results after record-breaking turnout](https://www.michiganpublic.org/politics-government/2026-11-23/michigan-certifies-november-election-results-after-record-breaking-turnout) (Michigan Public, 공영 라디오, 11/23) — 회의는 약 50분간 열렸고, 콜벡은 표가 바뀌었다고 주장하지는 않았다. 재검표 신청 기한은 11/25 오후 5시였다. 기한까지 신청이 있었는지는 확인되지 않았다.\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: **정정: 주 인증은 11/23에 끝났다.** 투표자는 480만 명 이상으로 2022년의 450만 명 남짓을 넘었다([미시간 주무부](https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election), 공식). 엘사예드–로저스 인증 득표수는 실리지 않았다(【수집 필요】). 엘사예드는 원내대표 경선에서 밴 홀런을 지지한다(Drop Site 11/12 · CBS 11/29). 이월: 엘사예드 약 7%p 차 승리(비공식).\n- **주 함의**: 인증 완료로 결과가 확정됐고, 판단은 바뀌지 않는다. 이전 브리핑의 \"인증 보도 없음\"은 낡은 내용으로 교체됐다.",
+    "NH": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 파파스는 원내대표 경선에서 입장 미정이다(Drop Site 11/16 · Democratic Whip Tracker · [NHPR](https://www.nhpr.org/nh-news/2026-11-16/hassan-and-pappas-newhampshire-senate-majority-leader-schumer-vanhollen), 중도좌, 공영, 이월). 격차는 아직 확보하지 못했다(【수집 필요】). 주 인증 날짜는 정해져 있지 않다.\n- **주 함의**: 변동이 없다.",
+    "ME": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 잭슨은 원내대표 경선에서 밴 홀런에게 투표하겠다고 밝혔다(Drop Site 11/25 · CBS 11/29 · [Portland Press Herald](https://www.pressherald.com/2026/11/25/troy-jackson-endorses-chuck-schumers-challenger-for-senate-leader/), 중도좌, 이월). Democratic Whip Tracker와 Polling Forecast는 아직 그를 '슈머 반대, 지지 표명 없음'으로 적고 있다. 주 인증 날짜는 확인되지 않았다. 이월: 잭슨 약 53–47 승리(비공식).\n- **주 함의**: 변동이 없다. 일부 추적 사이트의 잭슨 분류는 11/25 발언을 반영하지 못한 것이다.",
+    "NC": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 쿠퍼는 원내대표 경선에서 미정이다(Drop Site 11/19 · Democratic Whip Tracker). 11/24 인증의 상원 득표수는 아직 없다(【수집 필요】). 이월: NCSBE 11/24 인증([NCSBE](https://ncsbe.gov/news/press-releases), 공식) · 쿠퍼 비공식 약 59–39 승리([NC Newsline](https://ncnewsline.com/?p=195829), 중도좌~좌).\n- **주 함의**: 인증이 끝난 주이며 판단은 바뀌지 않는다.",
+    "TX": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: Congress Countdown 추적표는 주 개표 확정 기한을 12/7(대기 중)로 적고 있다. 추적표가 계산한 날짜이고 공식 공고는 아니다. 인증 득표수는 아직 없다(【수집 필요】). 탈라리코는 원내대표 경선에서 미정이다(Drop Site 11/21 · Polling Forecast 11/29). 이월: 탈라리코 12%p 이상 차 승리(Newsweek 11/25).\n- **주 함의**: 변동이 없다.",
+    "OH": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 주 전체 인증 기한은 12/4다([NewsForce247](https://newsforce247.com/crawford-countys-certified-november-3-results-head-to-state-certification-december-4/), 11/29). 라로즈 주무장관이 11/25 절차상 오류를 이유로 크로퍼드 카운티 선관위를 2단계 감독 대상으로 지정했다. 주무장관실은 결과와 득표수에 영향이 없다고 밝혔다. 크로퍼드 카운티 인증 상원 득표는 허스테드 9,505, 브라운 4,217이다. 소규모 지역 사이트 1곳의 보도이며 교차 확인은 하지 못했다. 브라운은 원내대표 경선에서 슈머를 지지한다(Drop Site 11/9 · Polling Forecast 11/29). 이월: 브라운 2,301,042 – 허스테드 2,077,748(비공식) · 허스테드 임명직 임기 12/15까지([Ohio Capital Journal](https://ohiocapitaljournal.com/2026/11/13/ohios-u-s-senator-elect-sherrod-brown-could-get-an-early-start-in-washington/), 좌).\n- **주 함의**: 원문은 12/4 인증을 앞둔 카운티 단위 행정 사안으로 다룬다. 결과 판단은 바뀌지 않는다.",
+    "AK": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 인증 득표수는 펠톨라 144,583(50.14%), 설리번 132,022(45.78%)로 격차는 12,561표다([Newsweek](https://www.newsweek.com/mary-peltola-alaska-senate-election-result-certified-what-happens-next-12763499), 11/24). 이월: 설리번은 11/24 승복했다. 11/28 기한 전 재검표 신청 여부는 보도가 없어 미확인으로 둔다. 선거 소송 기한은 12/3(목)이다([Democracy Docket](https://www.democracydocket.com/news-alerts/what-comes-next-in-alaska-after-state-certified-the-senate-results/), 민주당 성향, 11/24). 앞서 나온 \"5일\"은 재검표 신청 기간을 가리킨 것으로 보인다([Juneau Independent](https://www.juneauindependent.com/post/alaska-certifies-election-no-immediate-word-from-sullivan-on-conceding-recount-requests-due-nov-2), 11/23). 주와 연방 수사는 기소 없이 진행 중이다. 펠톨라는 원내대표 경선에서 미정이다(Drop Site 11/23).\n- **주 함의**: 인증과 승복이 끝나 판단은 바뀌지 않는다. 남은 절차는 12/3 소송 기한뿐이다.",
+    "IA": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 튜렉은 원내대표 경선에서 미정이다(Drop Site 11/17). 이월, 11/24 인증: 튜렉 688,613, 힌슨 631,276, 레인 41,829([KCCI](https://www.kcci.com/article/iowa-certifies-november-election-results-with-higher-voter-turnout/74522089)). 추적표는 '대기 중'으로 표시하지만 기준일이 11/24라서 원문은 KCCI 보도를 따른다.\n- **주 함의**: 인증이 끝난 주이며 판단은 바뀌지 않는다.",
+    "NE": "- [Board of State Canvassers to certify general election results](https://ruralradio.com/kneb-am/news/board-of-state-canvassers-to-certify-general-election-results/) (KNEB/Rural Radio, 보도자료, 11/27) — 위원회는 11/30(월) 오전 11시 30분 링컨의 주지사 청문실에서 열린다. 자동 재검표 요건에 드는 선거가 있으면 재검표는 12/2에 하고, 위원회는 12/9에 다시 모인다. 보도자료는 상원 선거를 언급하지 않는다.\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: **인증이 오늘로 잡혀 있다.** 회의는 수집 구간 이후에 열리므로 결과는 내일 호에 실린다. 이월: 리케츠 382,401, 오즈번 338,741로 약 5.7%p 차다(원문 자체 계산, 공식 페이지의 비공식 집계; [네브래스카 주무장관](https://electionresults.nebraska.gov/resultsSW.aspx)). Lincoln Journal Star 기사는 유료 리디렉션에 막혀 읽지 못했다.\n- **주 함의**: 공화당 유지 판단은 바뀌지 않는다. 오늘 인증 결과와 재검표 요건 해당 여부가 다음 확인 사항이다.",
+    "KS": "- [캔자스 주무장관 보도자료](https://sos.ks.gov/media/press-releases.html) (캔자스 주무장관, 11/16) — 주 개표위원회가 12월 1일 화요일에 모여 총선 결과를 인증한다. 11/17 보도자료에 따르면 105개 카운티 전부가 선거 후 감사, 접전 선거 감사, 카운티 개표 확정을 마쳤다. 주 [선거 일정표](https://sos.ks.gov/elections/important-election-dates.html)도 12/1을 인증 마지막 날로 적고 있다.\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: **인증이 12/1(화)로 잡혀 있다.** 어제 지적한 날짜 공백이 이것으로 채워졌다. 두 페이지 모두 상원 득표수는 없다. 해밀턴은 슈머에 반대하지만 밴 홀런 지지는 밝히지 않았다(Democratic Whip Tracker · Polling Forecast 11/29). Drop Site는 11/4 발언 하나를 근거로 그를 '밴 홀런 쪽'으로 분류한다. CBS는 그를 밴 홀런 공개 지지자에 넣지 않았다. 이월: 해밀턴 50.9–46.1(95% 개표, 비공식; [KCUR](https://www.kcur.org/politics-elections-and-government/2026-11-03/hamilton-wins-kansans-elect-democratic-senator-for-the-first-time-in-nearly-a-century), 중도좌, 공영).\n- **주 함의**: 결과 판단은 바뀌지 않는다. 내일 인증으로 확정 절차가 끝난다."
+   },
+   "extras": [],
+   "polls": "이번 회차 신규 본선 조사 없음.",
+   "watch": "- 12/1(화) 민주당 원내대표 비밀투표 결과. 슈머와 밴 홀런의 득표, 미정 당선인 6명의 선택을 본다.\n- 네브래스카 주 개표위원회 인증 결과(11/30)와 자동 재검표 요건 해당 여부. 해당하면 12/2 재검표, 12/9 재소집이다.\n- 캔자스 주 개표위원회 인증(12/1)과 인증된 해밀턴–마셜 득표수.\n- 알래스카 선거 소송 기한(12/3)까지 소송이 제기되는지.\n- 오하이오 주 전체 인증(12/4)과 텍사스 개표 확정(추적표 기준 12/7).\n- 아직 확보하지 못한 MI·NC·GA·TX 인증 상원 득표수와 NH 격차(【수집 필요】).",
+   "gaps": "",
+   "national_money": "- 없음",
+   "national_legal": "- 알래스카 상원 선거 소송은 12/3(목)까지 알래스카 고등법원에 제기해야 한다. 주의 검토 완료 후 10일 이내라는 기준이다([Democracy Docket](https://www.democracydocket.com/news-alerts/what-comes-next-in-alaska-after-state-certified-the-senate-results/), 민주당 성향, 11/24 · [Newsweek](https://www.newsweek.com/mary-peltola-alaska-senate-election-result-certified-what-happens-next-12763499), 11/24). 재검표 신청 기간은 5일이었다.\n- 오하이오 라로즈 주무장관이 11/25 절차상 오류를 이유로 크로퍼드 카운티 선관위를 2단계 감독 대상으로 지정했다. 주무장관실은 결과에 영향이 없다고 밝혔다([NewsForce247](https://newsforce247.com/crawford-countys-certified-november-3-results-head-to-state-certification-december-4/), 11/29)."
+  },
   {
    "date": "2026-11-29",
    "source_file": "2026-11-29_site_KR.md",
