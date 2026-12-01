@@ -32,3 +32,4 @@ data/senate_polls_candidates.csv
 data/governor_polls_candidates.csv
 data/votehub_senate_polls.json
 data/senate_polls_candidates_votehub.csv
+/status.json

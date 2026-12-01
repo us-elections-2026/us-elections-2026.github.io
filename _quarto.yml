@@ -18,7 +18,9 @@ project:
     # 라이브로 나가는 것을 막는 2차 방어선(1차는 .gitignore·publish_weekly.sh 가드).
     - "!*conflicted copy*"
     - "!*충돌*사본*"
+  pre-render: scripts/write_status.py   # 허브가 읽는 status.json (자료 기준일)
   resources:
+    - status.json
     - hub.html
     - data/model_dashboard.json
     - data/model_v0.json
