@@ -91,6 +91,8 @@ NO_COMMIT=1 scripts/publish_daily.sh --catchup || echo "[weekly] ! 일일 catch-
 # 2) Korea Watch 동기화(_NIS DB → data/korea_watch.csv, idempotent)
 echo "[weekly] Korea Watch 동기화"
 python3 scripts/sync_korea_watch.py || echo "[weekly] ! KW 동기화 경고(계속)"
+# 2.1) Korea Watch 독립 사이트(korea-watch-2026)에도 같은 DB를 동기화·push(2026-12-01 — 11-09 분리 뒤 빠져 있던 단계)
+zsh scripts/sync_korea_watch_repo.sh || echo "[weekly] ! korea-watch-2026 동기화 경고(계속)"
 
 # 2.5) 자체 모델 v0 재실행 (senate_polls.csv·등급·시장가 최신분 반영 → data/model_v0.json)
 if [ -f scripts/model/run_model.R ]; then
