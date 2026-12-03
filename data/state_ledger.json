@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "source_label": "상원 일일 정리본(senate_daily/site)의 주별 태그 줄 — scripts/ingest_senate_daily.py build_ledger()",
  "provenance_note": "여론조사·자금·로컬·주 함의 네 항목. 같은 문장은 처음 본 날짜로 한 번만 싣고 last 에 마지막 언급일. 원문 전재(정리본 이전) 날짜는 제외. states.US.money 는 정리본 v1.2의 「전국 자금」 절, states.US.legal 은 v1.3의 「법·제도」 절.",
  "states": {
@@ -429,6 +429,14 @@
     }
    ],
    "local": [
+    {
+     "date": "2026-12-03",
+     "text": "우파 논평 사이트가 기권을 나약한 선택이라고 평했다([RedState](https://redstate.com/nick-arama/2026/12/02/the-fun-backstory-on-the-senate-leadership-vote-thats-ticking-off-the-left-n2210041), 우, 12/2, 논평) · 상원 인증 득표수 미수집(【수집 필요】) · 이월: Ossoff 약 59–41 승리(비공식).",
+     "urls": [
+      "https://redstate.com/nick-arama/2026/12/02/the-fun-backstory-on-the-senate-leadership-vote-thats-ticking-off-the-left-n2210041"
+     ],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-02",
      "text": "The Hill은 54표 중 무효표 4장이라고 보도하고 Examiner는 어느 쪽도 찍지 않은 의원이 4명이라고 쓴다. 오소프의 기권이 무효표 4장 중 하나라는 것은 보도된 사실이 아니라 원문 브리핑의 추정이다 · 보도 지형: The Hill이 같은 제목의 기사를 냈지만 읽지 못했고 AJC(중도좌)와 Georgia Recorder(좌)는 읽지 않았다. 이 항목은 오소프 사무실을 인용한 우파 성향 매체 한 곳에 근거한다 · 이월: 주 인증일과 인증된 상원 득표수 【수집 필요】 · 이월: 오소프 약 59–41 승리(비공식).",
@@ -969,6 +977,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-03",
+     "text": "의석 변동은 없다. 어제는 우파 매체 한 곳에만 의존한 기권 항목에 로컬 출처가 생겼고, 비판은 이제 좌와 우 양쪽에서 나온다. 인증 일자 미수집 항목은 11/20으로 정리됐다.",
+     "urls": [],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-02",
      "text": "의석 판단은 바뀌지 않는다. 기권은 2028년과 연결되는 항목으로 분류되지만 근거가 우파 성향 매체 한 곳뿐이라는 점을 함께 둔다. 오소프가 코커스를 이끌 수 있다는 11/29 버시어 발언은 상황 변화로 삭제됐다.",
@@ -1909,6 +1923,14 @@
    ],
    "local": [
     {
+     "date": "2026-12-03",
+     "text": "El-Sayed는 투표 전 녹음된 New York Times 인터뷰에서 Van Hollen 지지가 Schumer 반대는 아니라고 말했다([GV Wire 경유](https://gvwire.com/2026/12/01/abdul-el-sayed-on-shaking-up-washington-and-his-own-party/), 12/1) · 이월: 주는 11/23에 4–0으로 인증했다 · 상원 인증 득표수 미수집(【수집 필요】).",
+     "urls": [
+      "https://gvwire.com/2026/12/01/abdul-el-sayed-on-shaking-up-washington-and-his-own-party/"
+     ],
+     "last": "2026-12-03"
+    },
+    {
      "date": "2026-12-02",
      "text": "AL.com(12/1)은 엘사예드를 밴 홀런이 얻은 것으로 보도된 12표에 포함한다 · 현직 상원의원 슬롯킨은 투표 전에 밴 홀런을 공개 지지했다([CBS News](https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/), 12/1). Time은 그의 투표가 독립적으로 확인되지 않았다고 적는다 · 보도 지형: 본인 확인은 우파 성향 전국 매체에서만 나왔다. Detroit Free Press, Detroit News, Bridge Michigan, Michigan Advance 기사는 찾지 못했고 ClickOnDetroit은 AP 통신 기사를 실었다 · 이월: 주는 11/23에 4–0으로 인증했다([Detroit Free Press, Yahoo 경유](https://www.yahoo.com/news/politics/articles/state-canvassers-certify-michigan-election-162158487.html), 중도좌). 인증된 상원 득표수 【수집 필요】. 엘사예드 약 7포인트 차 승리(비공식).",
      "urls": [
@@ -2492,6 +2514,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-03",
+     "text": "의석 변동은 없다. El-Sayed는 의료 문제로 Vance와 대화 창구를 열었다. 만남 날짜 11/30은 12/1 게재 기사의 \"월요일\" 표현에서 추정한 것이다.",
+     "urls": [],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-02",
      "text": "의석 판단은 바뀌지 않는다. 엘사예드의 밴 홀런 표는 본인이 확인한 것이지만, 확인 매체가 우파 성향 전국 매체 한 곳이고 미시간 매체의 자체 기사는 없다는 점이 오늘 보도 지형의 특징이다.",
@@ -3425,6 +3453,14 @@
    ],
    "local": [
     {
+     "date": "2026-12-03",
+     "text": "하원 표결은 249–176이었다. 공화 202–11, 민주 46–165, 무소속 1명 찬성이다([Indianz.com](https://indianz.com/News/2026/12/02/roll-call-u-s-house-of-representatives-vote-on-bipartisan-american-affordability-and-jobs-act-baaja/), 12/2) · NH Journal(중도우) 제목은 Hassan·Shaheen 상원의원이 상원에서 반대표를 던졌다고 썼으나 페이지는 읽지 못했다 · Pappas의 원내대표 투표 보도는 여전히 없다 · 상원 선거 격차 미수집(【수집 필요】).",
+     "urls": [
+      "https://indianz.com/News/2026/12/02/roll-call-u-s-house-of-representatives-vote-on-bipartisan-american-affordability-and-jobs-act-baaja/"
+     ],
+     "last": "2026-12-03"
+    },
+    {
      "date": "2026-12-02",
      "text": "파파스가 어떻게 투표했는지에 대한 보도도 본인 발언도 찾지 못했다. NHPR(중도좌, 공영)은 NPR의 전국 기사를, WMUR은 AP 통신 기사를 실었고 둘 다 파파스나 해선을 언급하지 않는다 · 이월, 투표 전: 파파스와 해선은 선택을 밝히지 않았다([NHPR](https://www.nhpr.org/nh-news/2026-11-16/hassan-and-pappas-newhampshire-senate-majority-leader-schumer-vanhollen), 11/16) · 득표 격차 【수집 필요】 · Union Leader(중도우)와 NH Journal(중도우) 기사는 찾지 못했다.",
      "urls": [
@@ -3937,6 +3973,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-03",
+     "text": "의석 변동은 없다. Pappas는 인허가 법안에서 당내 소수 쪽에 섰다. 현재 출처로는 한쪽 시각만 담긴 항목이다.",
+     "urls": [],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-02",
      "text": "의석 판단은 바뀌지 않는다. 파파스의 표는 미공개 4명 중 하나로 남아 있다.",
@@ -4872,6 +4914,15 @@
    ],
    "local": [
     {
+     "date": "2026-12-03",
+     "text": "IAM이 Van Hollen을 지지한 Jackson을 칭찬했다([The Maine Wire](https://www.themainewire.com/2026/11/machinists-union-praises-jackson-for-backing-van-hollen-for-senate-leader-draft/), 우 ⚠, 11/28) · 이월: Jackson의 11/25 지지 선언([Portland Press Herald](https://www.pressherald.com/2026/11/25/troy-jackson-endorses-chuck-schumers-challenger-for-senate-leader/), 중도좌) · 1월 3일까지 재임하는 Collins는 이란 전쟁 추경에서 공세 작전 예산에 \"합리적 제한\"을 두는 데 열려 있다고 말했다 · 주 인증 일자 미확인(【수집 필요】) · 이월: Jackson 약 53–47 승리(비공식).",
+     "urls": [
+      "https://www.themainewire.com/2026/11/machinists-union-praises-jackson-for-backing-van-hollen-for-senate-leader-draft/",
+      "https://www.pressherald.com/2026/11/25/troy-jackson-endorses-chuck-schumers-challenger-for-senate-leader/"
+     ],
+     "last": "2026-12-03"
+    },
+    {
      "date": "2026-12-02",
      "text": "이월, 투표 전: 잭슨은 11/25에 밴 홀런에게 투표하겠다고 밝혔다([Portland Press Herald](https://www.pressherald.com/2026/11/25/troy-jackson-endorses-chuck-schumers-challenger-for-senate-leader/), 중도좌; [Maine Morning Star](https://mainemorningstar.com/2026/11/25/jackson-officially-backs-van-hollen-for-majority-leader/), 좌, 제목만 확인) · 메인의 다른 상원의원 킹(무소속)은 슈머를 지지했다. The Hill은 그가 지도부 교체를 월드시리즈에서 막 우승한 감독을 해임하는 일에 비유했다고 전한다 · 주 인증일 미확인 · 이월: 잭슨 약 53–47 승리(비공식) · The Maine Wire(우 ⚠)는 검색하지 않았다.",
      "urls": [
@@ -5426,6 +5477,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-03",
+     "text": "의석 변동은 없다. Jackson의 투표를 다룬 메인 매체 기사나 투표 후 본인 성명은 찾지 못했다.",
+     "urls": [],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-02",
      "text": "의석 판단은 바뀌지 않는다. 잭슨의 밴 홀런 표는 사전 공약과 보도에 따른 것이며 투표 후 본인 확인은 없다.",
@@ -6407,6 +6464,14 @@
    ],
    "local": [
     {
+     "date": "2026-12-03",
+     "text": "Cooper의 원내대표 투표는 여전히 공개되지 않았다 · 이월: [Carolina Journal](https://www.carolinajournal.com/coopers-senate-leadership-vote-undisclosed-as-schumer-wins/)(중도우, 12/1) · 이월: NCSBE 11/24 인증, 상원 인증 득표수 미수집(【수집 필요】) · 이월: Cooper 약 59–39 승리(비공식).",
+     "urls": [
+      "https://www.carolinajournal.com/coopers-senate-leadership-vote-undisclosed-as-schumer-wins/"
+     ],
+     "last": "2026-12-03"
+    },
+    {
      "date": "2026-12-02",
      "text": "보도 지형: 자체 기사를 낸 곳은 Carolina Journal(중도우)뿐이다. WRAL(중도좌)은 AP 통신 기사를 실었고 News & Observer와 NC Newsline 기사는 찾지 못했다. 오늘 읽은 두 기사의 사실관계는 서로 어긋나지 않는다 · 이월: NCSBE가 11/24에 인증했다. 인증된 상원 득표수 【수집 필요】. 쿠퍼 약 59–39 승리, 비공식([NC Newsline](https://ncnewsline.com/?p=195829), 중도좌~좌).",
      "urls": [
@@ -6933,6 +6998,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-03",
+     "text": "의석 변동은 없다. 어제의 공백이 메워졌다. 주 최대 일간지가 Carolina Journal과 나란히 자체 기사를 냈고 두 기사의 사실관계는 일치한다.",
+     "urls": [],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-02",
      "text": "의석 판단은 바뀌지 않는다. 쿠퍼의 표는 미공개이며 슈머 지지 예상은 익명 인사의 전언 수준이다.",
@@ -8011,6 +8082,15 @@
    ],
    "local": [
     {
+     "date": "2026-12-03",
+     "text": "주 개표 확정은 11/21 이후, **12/7(월)** 이전에 해야 한다([텍사스 주무장관 공지 2026-28](https://www.sos.texas.gov/elections/laws/advisory2026-28.shtml)). 확정이 이뤄졌다는 보도는 찾지 못했다 · 인증 득표수 미수집(【수집 필요】) · Talarico는 여전히 원내대표 투표를 밝히지 않았다 · 제목만 확인: Houston Chronicle(중도좌)은 Talarico가 워싱턴에서 Cornyn 의원을 만나 \"조언과 안내\"를 구했다고 보도했다 · 이월: 12포인트 격차와 출구조사 수치([Texas Tribune](https://www.texastribune.org/2026/11/30/texas-us-senate-james-talarico-young-men-voters-masculinity-paxton/), 중도좌, 11/30).",
+     "urls": [
+      "https://www.sos.texas.gov/elections/laws/advisory2026-28.shtml",
+      "https://www.texastribune.org/2026/11/30/texas-us-senate-james-talarico-young-men-voters-masculinity-paxton/"
+     ],
+     "last": "2026-12-03"
+    },
+    {
      "date": "2026-12-02",
      "text": "원내대표 경선에서 탈라리코는 어떻게 투표했는지 공개적으로 밝히지 않았다(AL.com, Yahoo 경유, 12/1). Houston Chronicle과 Dallas Morning News는 AP 통신 기사를 실었다 · 이월: 주지사가 개표를 확정하고 당선증을 발급할 수 있는 기간은 11/21부터 **12/7(월)**까지다([Votebeat](https://www.votebeat.org/texas/2026/10/30/election-certification-how-it-works/), 10/30). 확정 절차가 열렸다는 보도는 찾지 못했다. 인증 득표수 【수집 필요】 · Texas Scorecard(우)는 읽지 않았다.",
      "urls": [
@@ -8563,6 +8643,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-03",
+     "text": "의석 변동은 없다. 개표 확정 기간의 출처를 Votebeat에서 주무장관 공식 페이지로 교체했다.",
+     "urls": [],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-02",
      "text": "의석 판단은 바뀌지 않는다. 출구조사 수치는 개표 결과가 아니므로 득표 격차의 근거로 쓰지 않는다. 개표 확정 기간 종료 12/7이 다음 확인 지점이다.",
@@ -9542,6 +9628,16 @@
    ],
    "local": [
     {
+     "date": "2026-12-03",
+     "text": "주 전체 인증은 **12/4(금)** 예정이다. 출처는 근거를 밝히지 않은 2차 사이트 하나뿐이고([NewsForce247](https://newsforce247.com/union-countys-certified-november-3-results-head-to-state-certification-december-4/), 11/28) 주무장관 공지는 찾지 못했다 · 이월: Brown은 Schumer를 지지하겠다고 했고 늦어도 12/16까지 취임 선서를 할 것으로 예상했다([NBC4 Columbus, Yahoo 경유](https://www.yahoo.com/news/politics/articles/ohio-senator-elect-sherrod-brown-233000836.html), 11/12) · 이월: Brown 2,301,042 – Husted 2,077,748 (비공식; [Ohio Capital Journal](https://ohiocapitaljournal.com/2026/11/13/ohios-u-s-senator-elect-sherrod-brown-could-get-an-early-start-in-washington/), 좌, 11/13).",
+     "urls": [
+      "https://newsforce247.com/union-countys-certified-november-3-results-head-to-state-certification-december-4/",
+      "https://www.yahoo.com/news/politics/articles/ohio-senator-elect-sherrod-brown-233000836.html",
+      "https://ohiocapitaljournal.com/2026/11/13/ohios-u-s-senator-elect-sherrod-brown-could-get-an-early-start-in-washington/"
+     ],
+     "last": "2026-12-03"
+    },
+    {
      "date": "2026-12-02",
      "text": "AP의 실시간 정리([KSAT 경유](https://www.ksat.com/news/politics/2026/12/01/the-latest-schumer-defeats-van-hollen-to-remain-senate-democratic-leader/), 12/1)는 브라운이 회의장에 들어가 투표에 참여했다고 적는다. 투표 후 본인 발언은 찾지 못했다 · 이월, 투표 전: 브라운은 슈머를 지지하겠다고 했고, 늦어도 12/16까지 취임 선서를 할 것으로 본다고 말했다([NBC4 Columbus, Yahoo 경유](https://www.yahoo.com/news/politics/articles/ohio-senator-elect-sherrod-brown-233000836.html), 11/12) · 이월: 주 전체 인증 예정일은 **12/4(금)**이다 · 이월: 브라운 2,301,042 – 허스테드 2,077,748(비공식; [Ohio Capital Journal](https://ohiocapitaljournal.com/2026/11/13/ohios-u-s-senator-elect-sherrod-brown-could-get-an-early-start-in-washington/), 좌, 11/13) · 오하이오에는 쓸 수 있는 우파 성향 매체가 없다.",
      "urls": [
@@ -10056,6 +10152,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-03",
+     "text": "의석 변동은 없다. 원내대표 투표 후 Brown의 성명은 찾지 못했다.",
+     "urls": [],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-02",
      "text": "의석 판단은 바뀌지 않는다. 12/4 인증이 다음 확인 지점이다.",
@@ -10870,6 +10972,15 @@
    ],
    "local": [
     {
+     "date": "2026-12-03",
+     "text": "선거 이의 소송 마감이 **오늘 12/3(목)**이다([Newsweek](https://www.newsweek.com/dan-sullivan-concedes-alaska-senate-race-while-citing-election-probes-12765980), 11/25). 재검표 신청 마감(11/28)은 지났고, 신청이나 소송 제기 보도는 없었다 · Sullivan은 11/24 인증 결과를 받아들였고 재검표나 이의 소송은 언급하지 않았다 · 인증 수치: Peltola 144,583 (50.1%), Sullivan 132,022 (45.8%)([Anchorage Daily News](https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/), 11/23) · 보수 논객 사이트 Alaska Story는 FBI가 소환장과 서한을 200건 넘게 발부했다고 적었으나 이 수치는 이 매체만의 주장이다.",
+     "urls": [
+      "https://www.newsweek.com/dan-sullivan-concedes-alaska-senate-race-while-citing-election-probes-12765980",
+      "https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/"
+     ],
+     "last": "2026-12-03"
+    },
+    {
      "date": "2026-12-02",
      "text": "Anchorage Daily News는 AP 통신 기사를 실었고 ADN, Alaska Public Media, Alaska Beacon(좌), Must Read Alaska(우)의 자체 기사는 찾지 못했다 · 이월: 선거 이의제기 시한은 **12/3(목)**이다([Newsweek](https://www.newsweek.com/mary-peltola-alaska-senate-election-result-certified-what-happens-next-12763499), 11/24). 오늘 검색에서 이의제기나 재검표 요청 보도는 찾지 못했다. \"제기 없음\"일 가능성이 높지만 확인되지 않았다 · 이월, 인증 완료: 펠톨라 144,583표(50.14%), 설리번 132,022표(45.78%). 설리번은 11/24에 승복했다.",
      "urls": [
@@ -11490,6 +11601,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-03",
+     "text": "의석 변동은 없다. 이의 소송은 '제기 없음'일 가능성이 높지만 이를 확인한 매체는 없다.",
+     "urls": [],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-02",
      "text": "인증은 끝났고 의석 판단은 바뀌지 않는다. 남은 것은 12/3 이의제기 시한의 통과 여부 확인이며, 이를 확인한 매체는 아직 없다.",
@@ -12405,6 +12522,14 @@
    ],
    "local": [
     {
+     "date": "2026-12-03",
+     "text": "아이오와 공화당의 \"표를 낭비했다\"는 논평이 다시 실렸다 · 이월: The Hill은 기명 투표가 허용되지 않았다고 했고 Washington Examiner(우)는 Turek의 표가 무효 처리됐다고 했다. New Republic(좌, 12/2)이 쓴 5명과 The Hill의 무효표 4장은 맞지 않는다 · 이월, 11/24 인증: Turek 688,613, Hinson 631,276, Laehn 41,829 ([KCCI](https://www.kcci.com/article/iowa-certifies-november-election-results-with-higher-voter-turnout/74522089)).",
+     "urls": [
+      "https://www.kcci.com/article/iowa-certifies-november-election-results-with-higher-voter-turnout/74522089"
+     ],
+     "last": "2026-12-03"
+    },
+    {
      "date": "2026-12-02",
      "text": "The Hill은 기명 투표가 허용되지 않았다고 하고, Washington Examiner(우)는 튜렉의 표가 무효 처리됐다고 한다. 아이오와 기사 두 건은 이 점을 다루지 않는다 · 이월, 11/24 인증: 튜렉 688,613표, 힌슨 631,276표, 레인 41,829표([KCCI](https://www.kcci.com/article/iowa-certifies-november-election-results-with-higher-voter-turnout/74522089)) · Iowa Capital Dispatch(좌)와 The Gazette(중도우)는 읽지 않았다.",
      "urls": [
@@ -12923,6 +13048,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-03",
+     "text": "의석 변동은 없다. 원내대표 투표의 무효표 숫자 불일치는 풀리지 않았고, 두 숫자를 맞춰 설명한 매체는 없다.",
+     "urls": [],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-02",
      "text": "인증은 끝났고 의석 판단은 바뀌지 않는다. 튜렉의 기명 투표가 무효표 4장과 어떻게 대응하는지는 보도되지 않았다.",
@@ -13531,6 +13662,46 @@
    "local": [],
    "insight": [],
    "legal": [
+    {
+     "date": "2026-12-03",
+     "text": "텍사스 주 개표 확정은 11/21 이후, 12/7(월) 이전에 해야 한다. 주 전체 선거의 재검표 청원은 개표 확정 후 3영업일째 오후 5시까지다([텍사스 주무장관 공지 2026-28](https://www.sos.texas.gov/elections/laws/advisory2026-28.shtml)).",
+     "urls": [
+      "https://www.sos.texas.gov/elections/laws/advisory2026-28.shtml"
+     ],
+     "last": "2026-12-03"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "캔자스 개표위원회가 선거 결과를 인증했다. Johnson·Shawnee·Wyandotte 카운티 60개 투표구 재검표와 감사에서 나온 차이는 모두 정확히 기표되지 않은 투표지에서 나왔다고 선거국장이 설명했다([Kansas Reflector, KMUW 경유](https://www.kmuw.org/government/2026-12-02/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals), 좌, 12/2).",
+     "urls": [
+      "https://www.kmuw.org/government/2026-12-02/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals"
+     ],
+     "last": "2026-12-03"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "오하이오 주 전체 인증은 12/4(금) 예정이나 출처는 2차 사이트 하나뿐이다([NewsForce247](https://newsforce247.com/union-countys-certified-november-3-results-head-to-state-certification-december-4/), 11/28).",
+     "urls": [
+      "https://newsforce247.com/union-countys-certified-november-3-results-head-to-state-certification-december-4/"
+     ],
+     "last": "2026-12-03"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "알래스카 선거 이의 소송 마감이 오늘 12/3(목)이다. 재검표 신청 마감(11/28)은 지났고, 재검표 신청이나 이의 소송 제기 보도는 없었다([Democracy Docket](https://www.democracydocket.com/news-alerts/what-comes-next-in-alaska-after-state-certified-the-senate-results/), 좌, 11/24).",
+     "urls": [
+      "https://www.democracydocket.com/news-alerts/what-comes-next-in-alaska-after-state-certified-the-senate-results/"
+     ],
+     "last": "2026-12-03"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "네브래스카는 11/30(월) 4–1로 인증했고 이의 제기는 2주 이내다. 상원 선거에 대한 이의 제기 보도는 없다([Nebraska Examiner, Yahoo 경유](https://www.yahoo.com/news/politics/articles/nebraska-officials-certify-2026-general-201151729.html), 좌).",
+     "urls": [
+      "https://www.yahoo.com/news/politics/articles/nebraska-officials-certify-2026-general-201151729.html"
+     ],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-01",
      "text": "알래스카: 선거 이의 소송 기한은 주 상급법원 기준 12/3(목)이다. 이의 소송이나 재검표 요청 보도는 찾지 못했다([Newsweek](https://www.newsweek.com/mary-peltola-alaska-senate-election-result-certified-what-happens-next-12763499), 11/24, 이월).",
@@ -14216,6 +14387,12 @@
    ],
    "money": [
     {
+     "date": "2026-12-03",
+     "text": "총 지출은 9,400만 달러를 넘어 1표당 약 122달러다. Ricketts 캠프와 그의 리더십 PAC이 1,450만 달러 이상, Osborn 캠프가 약 900만 달러를 썼다(Courier Nebraska, 12/2).",
+     "urls": [],
+     "last": "2026-12-03"
+    },
+    {
      "date": "2026-11-04",
      "text": "오스본은 리케츠의 광고비 6,000만 달러를 거론했다(WOWT) · 정오까지 네브래스카 시장에 약 1,120만 달러가 베팅됐다(Flatwater).",
      "urls": [],
@@ -14295,6 +14472,15 @@
     }
    ],
    "local": [
+    {
+     "date": "2026-12-03",
+     "text": "이월: 주는 11/30(월) 4–1로 인증했다([Nebraska Public Media](https://nebraskapublicmedia.org/en/news/news-articles/board-votes-4-1-to-certify-election-results/), 중도좌, 공영) · 이의 제기는 2주 이내이며 상원 선거에 대한 이의 제기 보도는 없다([Nebraska Examiner, Yahoo 경유](https://www.yahoo.com/news/politics/articles/nebraska-officials-certify-2026-general-201151729.html), 좌) · 이월: 주무장관 수치 Ricketts 382,401, Osborn 338,741.",
+     "urls": [
+      "https://nebraskapublicmedia.org/en/news/news-articles/board-votes-4-1-to-certify-election-results/",
+      "https://www.yahoo.com/news/politics/articles/nebraska-officials-certify-2026-general-201151729.html"
+     ],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-02",
      "text": "리케츠는 공화당 소속이어서 화요일 투표와 무관하다 · 이월: 주는 11/30(월)에 4–1로 인증했다([Nebraska Public Media](https://nebraskapublicmedia.org/en/news/news-articles/board-votes-4-1-to-certify-election-results/), 중도좌, 공영). 이의제기는 인증 후 2주 안에 해야 한다([Nebraska Examiner, Yahoo 경유](https://www.yahoo.com/news/politics/articles/nebraska-officials-certify-2026-general-201151729.html), 좌). 상원 선거에 대한 이의제기 보도는 없다 · 이월, 주무장관 페이지 기준(11/30에 읽었을 때 비공식 표시가 있었고 오늘 다시 읽지 않음): 리케츠 382,401표, 오스본 338,741표.",
@@ -14627,6 +14813,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-03",
+     "text": "이 의석은 공화당 유지다. Courier Nebraska는 좌파 성향으로 분류되는 Courier 네트워크의 이름을 쓰고 있고 대조할 네브래스카 우파 매체는 없다. 5.7포인트 격차는 이월 중인 주무장관 수치와 맞는다.",
+     "urls": [],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-02",
      "text": "이 의석은 공화당 유지다. 남은 것은 인증 후 2주의 이의제기 기간이며 현재 정보로는 의석수를 바꿀 수 없다.",
@@ -15109,6 +15301,12 @@
    ],
    "money": [
     {
+     "date": "2026-12-03",
+     "text": "재검표 비용 47,500달러는 Show Me the Votes Foundation이 냈다.",
+     "urls": [],
+     "last": "2026-12-03"
+    },
+    {
      "date": "2026-11-03",
      "text": "KWCH는 이 선거에 1억 1천만 달러 이상이 들어 캔자스 역대 광고비가 가장 많은 상원 선거가 될 것이라고 썼다. 수치의 출처는 불명확하다.",
      "urls": [],
@@ -15214,6 +15412,14 @@
     }
    ],
    "local": [
+    {
+     "date": "2026-12-03",
+     "text": "[The Sentinel](https://sentinelksmo.org/hamilton-votes-with-far-left-senators/)(우, 12/2)은 Hamilton의 Van Hollen 투표를 '중도에서 이끌겠다'던 선거 공약과 대비했다 · Marshall과 Graham의 인증 득표율과 세 후보의 득표수는 기사에 없다(【수집 필요】).",
+     "urls": [
+      "https://sentinelksmo.org/hamilton-votes-with-far-left-senators/"
+     ],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-02",
      "text": "105개 카운티가 모두 선거 후 감사를 했고 주 단위 접전 감사가 3건 있었다(WIBW) · The Hill(Yahoo 경유)은 해밀턴이 CNN에서 전국민 메디케어에 찬성하지 않는다고 했고 슈머를 캔자스에서 양극화를 부르는 인물이라고 불렀다고 전한다 · 인증된 상원 득표수 【수집 필요】 · 이월: 해밀턴 50.9–46.1(95% 개표, 비공식; [KCUR](https://www.kcur.org/politics-elections-and-government/2026-11-03/hamilton-wins-kansans-elect-democratic-senator-for-the-first-time-in-nearly-a-century), 중도좌, 공영).",
@@ -15588,6 +15794,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-03",
+     "text": "이월하던 비공식 수치(95% 개표 기준 50.9–46.1)를 인증 결과로 대체한다. 확장 목표 의석에 공식 수치가 붙었다. Hamilton의 투표를 두고 좌우 매체는 사실에서는 일치하고 해석이 다르다.",
+     "urls": [],
+     "last": "2026-12-03"
+    },
     {
      "date": "2026-12-02",
      "text": "인증으로 감시 목록에 가장 늦게 들어온 확장 목표 의석이 공식화됐다. 해밀턴의 밴 홀런 표는 의석을 바꾸지 않는다. 공화당 측 반응은 좌파 성향 Reflector 기사 안에 실려 있고 The Sentinel(우)은 검색하지 않았다.",
