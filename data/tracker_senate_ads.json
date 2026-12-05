@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-04",
  "source_label": "선거운동 트래커 광고 페이지 — FEC Schedule E 독립지출 (api.open.fec.gov) — 2026 상원·하원 본선 신고분",
  "source_url": "https://woochangkang.github.io/campaign-tracker-2026-site/data/ads_fec.json",
  "provenance_note": "pro_D = 민주(무소속 포함, independent_note=true) 지지 + 공화 반대, pro_R = 그 반대. 단위 달러. 후보 캠프 자금이 아니라 외부 단체의 신고 집행액이다.",
@@ -810,7 +810,7 @@
    ]
   },
   "MI": {
-   "pro_D": 94635962,
+   "pro_D": 94637407,
    "pro_R": 171842186,
    "ads_D": 80557726,
    "ads_R": 133265653,
@@ -1132,9 +1132,9 @@
    ]
   },
   "NE": {
-   "pro_D": 37224181,
+   "pro_D": 37224661,
    "pro_R": 32617789,
-   "ads_D": 33467756,
+   "ads_D": 33468236,
    "ads_R": 31060874,
    "last_date": "2026-11-05",
    "independent_note": true,
@@ -1293,9 +1293,9 @@
    ]
   },
   "NH": {
-   "pro_D": 24110632,
+   "pro_D": 24111166,
    "pro_R": 39289670,
-   "ads_D": 22380760,
+   "ads_D": 22381293,
    "ads_R": 32972370,
    "last_date": "2026-11-03",
    "independent_note": false,
@@ -1615,9 +1615,9 @@
    ]
   },
   "TX": {
-   "pro_D": 109272474,
+   "pro_D": 109266729,
    "pro_R": 315877276,
-   "ads_D": 98123589,
+   "ads_D": 98117843,
    "ads_R": 262186667,
    "last_date": "2026-11-05",
    "independent_note": false,

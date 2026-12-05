@@ -1,8 +1,53 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-05",
  "source_label": "_NIS 상원 일일 브리핑(KR) — Cowork 예약 작업 산출물을 scripts/ingest_senate_daily.py가 그대로 추출",
  "provenance_note": "본문은 원천 마크다운을 자르지 않고 전재한다(요약·재서술 없음). 종결체는 원천대로 다체. 【수집 필요】 표기도 원천 그대로 남긴다 — 빈 칸을 추정으로 채우지 않는 규약과 같은 이유. 같은 날짜 재실행은 덮어쓴다.",
  "days": [
+  {
+   "date": "2026-12-05",
+   "source_file": "2026-12-05_site_KR.md",
+   "source_kind": "digest",
+   "chars": 9607,
+   "source_validation": {
+    "source_file": "2026-12-05_일일브리핑_KR.md",
+    "checks": [
+     "A 주 소절 1~9 순서",
+     "B [유세] 줄 11/11",
+     "F EN/KR 주 소절 11개 일치"
+    ],
+    "warnings": [
+     "C §5.1 지정 지역매체 링크 미확인(2/11): ['미시간', '아이오와']",
+     "D 조사 불릿에 기간/격차 누락 2/2: ['신규 상원 여론조사 없음; 선거 종료.', '우선 추적 조사기관(NYT/Siena, Fox, Marist, AARP): 없음. 내부 조사: 없음.']",
+     "E 「## Run self-audit」 블록 없음(v2.8 §13)"
+    ],
+    "missing_local_states": [
+     "미시간",
+     "아이오와"
+    ],
+    "status": "경고 있음"
+   },
+   "lead": "원문: senate_daily/2026-12-05_일일브리핑_KR.md · 정리 원칙: 원문에 없는 사실·수치·링크를 더하지 않는다.",
+   "summary": "- **11개 주 경합 레이스는 조용한 하루였고, 의석을 바꿀 뉴스는 없다.** 의석은 **민주 56 – 공화 44**다. 인증을 마친 주는 GA, MI, ME, NC, AK, IA, NE, KS이고 오하이오와 텍사스가 남았다([Roll Call](https://rollcall.com/2026/12/03/senate-democrats-leadership-team-expands-with-new-faces-and-roles), 12/3).\n- **12/4로 예상됐던 오하이오 주 전체 인증은 확인되지 않았다.** 라로즈의 인증 서명 보도는 없고, 12/4라는 날짜는 여전히 2차 사이트에만 근거한다. 루카스 카운티에서 발견된 미개표 투표지는 주 하원 선거구 하나의 결과를 뒤집었다. 재검표 대상도 그 선거구이며 상원 선거가 아니다([Democracy Docket](https://www.democracydocket.com/?p=82728), 좌, 12/1).\n- **텍사스에서는 주 최초의 전역 위험제한감사가 탈라리코 승리를 확인했다.** 투표지 1,200장 표본이 1라운드에서 10% 위험한도를 충족했다. 주 개표 확정 기한은 12/7(월)이다([The Maverick Times](https://themavericktimesnews.com/2026/11/27/texas-risk-limiting-audit-talarico-us-senate-race/), 2차 출처, 11/27). 로저 스톤의 연방 수사 요구는 헤드라인으로만 확인됐다.\n- **지도부 명단에서 모니터링 11개 주 당선자는 직책을 맡지 않았다.** Roll Call이 12/3 발표된 민주당 지도부 전체 명단을 실었다. 초선 대표 자리는 아직 비어 있고, 초선 의원들이 직접 뽑는다([Roll Call](https://rollcall.com/2026/12/03/senate-democrats-leadership-team-expands-with-new-faces-and-roles), 12/3).\n- **알래스카에서는 12/3 선거소송 마감 다음 날에도 소송·재검표 청구 보도가 없다.** 이는 '보도 부재'일 뿐 '청구 없음'이 확인된 것은 아니다([Newsweek](https://www.newsweek.com/dan-sullivan-concedes-alaska-senate-race-while-citing-election-probes-12765980), 11/25).",
+   "states": {
+    "GA": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 이월: 오소프는 원내대표 투표에서 기권했고, 어느 후보에게도 \"설득되지 않았다\"고 말했다([AJC](https://www.ajc.com/politics/2026/12/senate-leadership-vote-revives-questions-about-jon-ossoffs-future/), 중도좌, 12/2). Roll Call(12/3) 명단에 그의 직책은 없다. 우파 전국 매체는 같은 투표를 \"실책\"으로 평가했다([RedState](https://redstate.com/sister-toldjah/2026/12/02/jon-ossoffs-curious-move-in-senate-leadership-vote-n2210026), 우, 논평, 헤드라인 수준) · 이월: 주는 11/20 인증했다. 인증된 상원 득표 수치는 미수집이다(【수집 필요】). 비공식 결과는 오소프 약 59–41 승이다.\n- **주 함의**: 인증이 끝난 의석이며 오늘 정보로 바뀌는 판단은 없다. 오소프의 기권은 의정 내 위상에 관한 사안이지 선거 결과와는 무관하다.",
+    "MI": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 트럼프가 예고한 트럼프–엘사예드 회동 날짜는 보도되지 않았다 · 이월: 엘사예드는 11/30 밴스 부통령과 만났고, 양측 모두 우호적이었다고 밝혔다([CBS Detroit](https://www.cbsnews.com/detroit/news/el-sayed-vance-meet-at-capitol-following-midterms/), 12/1). 그는 지도부 직책이 없다. 예비선거 때 그를 지지한 샌더스가 대외협력 위원장을 맡는다([Roll Call](https://rollcall.com/2026/12/03/senate-democrats-leadership-team-expands-with-new-faces-and-roles), 12/3) · 이월: 주는 11/23 인증했다([Detroit Free Press via Yahoo](https://www.yahoo.com/news/politics/articles/state-canvassers-certify-michigan-election-162158487.html), 중도좌). 인증된 상원 득표 수치는 미수집이다(【수집 필요】). 비공식 결과는 엘사예드 약 7%p 차 승리다.\n- **주 함의**: 인증이 끝났고 판단 변화는 없다.",
+    "NH": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 이월: 파파스는 12/1 인허가 법안에 찬성했다([보도자료](https://pappas.house.gov/media/press-releases/pappas-votes-to-lower-energy-bills-spur-new-clean-energy-development-and-hold-data-center-developers-accountable)). 이를 주 민주당과의 결별로 해석한 NH Journal(중도우) 기사는 읽지 못해 출처가 한쪽에 치우쳐 있다 · 이월: 원내대표 투표는 공개되지 않았다([NHPR](https://www.nhpr.org/nh-news/2026-11-16/hassan-and-pappas-newhampshire-senate-majority-leader-schumer-vanhollen), 중도좌, 공영, 11/16) · 상원 승리 격차는 미수집이다(【수집 필요】).\n- **주 함의**: 판단 변화는 없다.",
+    "ME": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 이월: 11/23 인증 결과는 잭슨 379,629표, 콜린스 338,596표다([Maine Morning Star, 좌, via Yahoo](https://www.yahoo.com/news/politics/articles/certified-election-results-affirm-record-220009744.html)). 원문의 자체 계산으로는 양자 득표율 52.9–47.1이다. 공식 수치지만 좌파 매체에서만 확인했다 · 이월: 잭슨은 11/25 원내대표로 밴 홀런 지지를 약속했다([Portland Press Herald](https://www.pressherald.com/2026/11/25/troy-jackson-endorses-chuck-schumers-challenger-for-senate-leader/), 중도좌). 지도부 직책은 없다.\n- **주 함의**: 인증이 끝난 의석이며 변동은 없다. 국무장관실 페이지로 교차 확인하는 일은 남아 있다.",
+    "NC": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 이월: 쿠퍼의 원내대표 투표는 여전히 공개되지 않았다([Carolina Journal](https://www.carolinajournal.com/coopers-senate-leadership-vote-undisclosed-as-schumer-wins/), 중도우, 12/1; [News & Observer via Yahoo](https://www.yahoo.com/news/politics/articles/schumer-elected-senate-leader-divided-190359041.html), 중도좌, 12/1) · 이월: 주 선관위는 11/24 인증했다. 인증된 상원 득표 수치는 미수집이다(【수집 필요】). 비공식 결과는 쿠퍼 약 59–39 승이다.\n- **주 함의**: 인증이 끝났고 판단 변화는 없다.",
+    "TX": "- [Roger Stone Calls for Federal Investigation Into Texas Midterm Election Results](https://yournews.com/2026/12/03/7291492/roger-stone-calls-for-federal-investigation-into-texas-midterm-election/) (YourNews, 12/3) — 헤드라인만 확인했고 본문은 읽지 못했다. 신뢰도가 낮은 매체여서 원문은 이를 결과에 대한 도전이 아니라 검증되지 않은 주장으로 취급한다.\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 주 개표 확정 기한은 12/7(월)이며 아직 실시 보도는 없다([Texas Secretary of State](https://www.sos.texas.gov/elections/laws/advisory2026-28.shtml)) · 주 최초의 전역 위험제한감사는 1라운드에서 10% 위험한도를 충족했다. 표본 1,200장 중 탈라리코 613장, 팩스턴 494장이었다([The Maverick Times](https://themavericktimesnews.com/2026/11/27/texas-risk-limiting-audit-talarico-us-senate-race/), 2차 출처, 11/27) · 이월: 탈라리코 인수팀은 8개 사무소 인력을 채용 중이다(Houston Chronicle, 중도좌, 11/30).\n- **주 함의**: 감사 결과로 단일 최대 역전 의석에 대한 이론적 의문 하나가 해소됐다. 부정 주장은 의석 수를 바꿀 수 없다.",
+    "OH": "- [Ohio county discovers uncounted ballots, changing state House race results after certification](https://www.democracydocket.com/?p=82728) (Democracy Docket, 좌, 12/1) — 루카스 카운티가 주 하원 44선거구에서 미개표 투표지를 발견했다. 인증 결과로는 공화당 쉼멜이 40표 앞섰지만, 지금은 민주당 푸르니에가 312표 앞서고 재검표가 진행 중이다. 기사는 연방 상원 개표에 미칠 영향은 언급하지 않는다.\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 주 전체 인증(12/4 예상)은 확인되지 않았다. 국무장관실 11/27 주간 리뷰에는 카운티 개표 확정을 마치고 주 전체 인증을 준비한다는 내용만 있고 날짜는 없다([Ohio Secretary of State](https://www.ohiosos.gov/office/media-center/categories/week-in-review/week-in-review-2026-11-27), 11/27). 12/4라는 날짜는 [NewsForce247](https://newsforce247.com/union-countys-certified-november-3-results-head-to-state-certification-december-4/)(2차 출처)에 근거한다 · 취임일은 위키백과 기준 12/15이고, NBC4 보도는 늦어도 12/16이라고 했다([NBC4 Columbus via Yahoo](https://www.yahoo.com/news/politics/articles/ohio-senator-elect-sherrod-brown-233000836.html), 11/12). 공식 출처로는 확인되지 않았다 · 이월: 비공식 결과는 브라운 2,301,042 – 허스테드 2,077,748이다([Ohio Capital Journal](https://ohiocapitaljournal.com/2026/11/13/ohios-u-s-senator-elect-sherrod-brown-could-get-an-early-start-in-washington/), 좌, 11/13).\n- **주 함의**: 모니터링 주 가운데 인증이 남은 두 곳 중 하나다. 다만 원문은 현재 정보로 의석 수가 바뀔 수 없다고 판단한다.",
+    "AK": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 이월: 선거소송 마감은 12/3(목)이었다([Newsweek](https://www.newsweek.com/dan-sullivan-concedes-alaska-senate-race-while-citing-election-probes-12765980), 11/25; [Democracy Docket](https://www.democracydocket.com/news-alerts/what-comes-next-in-alaska-after-state-certified-the-senate-results/), 좌, 11/24). 이틀째 검색에서도 소송·재검표 청구 보도는 없었다. 다만 '청구 없음'은 확인되지 않았다 · 이월: 군소 후보를 띄운 PAC를 둘러싼 컨설턴트 공방이 이어지고 있다. 주·연방 조사가 진행 중이라고 보도됐다([Anchorage Daily News](https://www.adn.com/politics/2026/11/26/national-gop-consultant-says-he-was-misled-into-boosting-minor-candidates-in-alaskas-us-senate-race/), 11/26) · 이월: 인증 결과는 펠톨라 144,583표(50.1%), 설리번 132,022표(45.8%)다([Anchorage Daily News](https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/), 11/23).\n- **주 함의**: 인증 결과는 그대로다. 마감이 청구 없이 지났는지는 선거관리국 확인이 필요하다.",
+    "IA": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 이월: 튜렉은 아이오와 육군 탄약공장의 아지드화납 처리 조사를 요구한 덕워스 서한에 동참했다([Radio Iowa](https://www.radioiowa.com/2026/12/01/turek-signs-onto-call-for-investigation-of-armys-handling-of-lead-azide-in-iowa/), 12/1). 원내대표 투표에서는 덕워스의 이름을 써넣었다([Des Moines Register via Yahoo](https://www.yahoo.com/news/politics/articles/why-josh-turek-voted-tammy-181712311.html), 12/1) · 이월: 11/24 인증 결과는 튜렉 688,613, 힌슨 631,276, 랜 41,829다([KCCI](https://www.kcci.com/article/iowa-certifies-november-election-results-with-higher-voter-turnout/74522089)).\n- **주 함의**: 인증이 끝났고 판단 변화는 없다.",
+    "NE": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 리케츠의 12/3 은행위원회 청문회 엔비디아 발언은 의정 활동으로, 선거 동향이 아니다 · 이월: 11/30 위원회가 4–1 표결로 인증했다([Nebraska Public Media](https://nebraskapublicmedia.org/en/news/news-articles/board-votes-4-1-to-certify-election-results/), 중도좌, 공영). 이의 제기 기간은 약 12/14까지다([Nebraska Examiner via Yahoo](https://www.yahoo.com/news/politics/articles/nebraska-officials-certify-2026-general-201151729.html), 좌). 상원 선거 소송 보도는 없다. 결과는 리케츠 382,401, 오스본 338,741이다.\n- **주 함의**: 공화 의석이 유지된다. 이의 제기 기간이 남아 있지만, 원문은 현재 정보로 의석 수가 바뀔 수 없다고 판단한다.",
+    "KS": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료).\n- **자금**: 없음\n- **로컬**: 이월: 12/1 인증 결과 해밀턴이 51.17%를 얻어 마셜에 6만 표 이상 앞섰다([Kansas Reflector via KMUW](https://www.kmuw.org/government/2026-12-02/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals), 좌, 12/2) · 이월: 그의 밴 홀런 투표를 두고 우파 [Sentinel](https://sentinelksmo.org/hamilton-votes-with-far-left-senators/)(우, 12/2)과 Kansas Reflector(좌)는 해석을 달리한다 · 마셜·그레이엄의 인증 득표율과 원 득표수는 미수집이다(【수집 필요】).\n- **주 함의**: 인증이 끝났고 판단 변화는 없다."
+   },
+   "extras": [],
+   "polls": "이번 회차 신규 본선 조사 없음.\n\n주목 기관(NYT/Siena·Fox News·Marist·AARP) 조사: 없음. 내부 조사: 없음.",
+   "watch": "- 텍사스 주 개표 확정이 12/7(월) 기한 안에 실시되는지\n- 오하이오 주 전체 인증 확인 여부(국무장관실 12/4 보도자료)\n- 네브래스카 이의 제기 기간(약 12/14까지) 중 상원 선거 관련 제기가 있는지\n- 알래스카 12/3 선거소송 마감이 청구 없이 지났는지 선거관리국 확인\n- 브라운 취임일 확정(위키백과 12/15 vs NBC4 \"늦어도 12/16\")\n- 로저 스톤 등의 텍사스 부정 주장을 §5.1 텍사스 매체가 보도하는지",
+   "gaps": "",
+   "national_money": "- 없음",
+   "national_legal": "- 없음"
+  },
   {
    "date": "2026-12-04",
    "source_file": "2026-12-04_site_KR.md",
