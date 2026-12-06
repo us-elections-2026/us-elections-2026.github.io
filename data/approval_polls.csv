@@ -1037,6 +1037,7 @@ date_end,date_start,pollster,sponsor,population,n,approve,disapprove,value,parti
 2026-11-08,2026-10-28,Global Strategy Group,Navigator Research,LV,3000,37.0,63.0,-26.0,,,appdonglob56ad910,https://navigatorresearch.org/trump-disapproval-and-regret-fueled-the-blue-wave
 2026-11-08,2026-11-06,Morning Consult,,RV,2200,40.0,57.0,-17.0,,,appdonmora140cb74,https://eyokley.com/read/outlook-2026-11-09
 2026-11-09,2026-11-06,Ipsos,Reuters,A,1705,32.0,65.0,-33.0,,,appdonips03a82cf3,https://www.ipsos.com/en-us/reutersipsos-post-election-survey
+2026-11-10,2026-11-05,Data for Progress,Jacobin; DSA Fund,LV,,37.0,61.0,-24.0,DEM,,appdondatbd1fe73a,https://media.jacobin.com/ebooks/188415003917/jacobindfpdsafund2026toplines.pdf
 2026-11-11,2026-11-09,YouGov,The Economist,A,1685,32.0,63.0,-31.0,,,appdonyou2d56a2c2,https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_9PIqjA0.pdf#page=27
 2026-11-12,2026-11-08,The Rainey Center,,LV,1001,39.0,60.0,-21.0,,,appdonthe9e7d6157,https://www.raineyfreedom.org/news-and-events/voter-priorities-post-election-cost-of-living-and-bipartisanship
 2026-11-13,2026-11-11,Verasight,Strength In Numbers,RV,1403,32.0,66.0,-34.0,,,appdonverd846e0e2,https://www.gelliottmorris.com/p/2026-11-18-november-strength-in-numbers-verasight-poll-release
@@ -1051,5 +1052,11 @@ date_end,date_start,pollster,sponsor,population,n,approve,disapprove,value,parti
 2026-11-21,2026-11-16,American Research Group,,RV,1001,30.0,70.0,-40.0,,,appdoname6dda3669,https://americanresearchgroup.com/economy#11-21-2026
 2026-11-21,2026-11-16,American Research Group,,A,1100,29.0,68.0,-39.0,,,appdoname2ee0c27a,https://americanresearchgroup.com/economy#11-21-2026
 2026-11-22,2026-11-20,Morning Consult,,RV,2201,40.0,57.0,-17.0,,,appdonmor6b7cbfe9,https://eyokley.com/read/outlook-2026-11-23/?return=%2Fread%2F%23archive
+2026-11-23,2026-11-20,HarrisX,Harvard CAPS,RV,2150,41.0,56.0,-15.0,,,appdonhar50f7c9aa,https://harvardharrispoll.com/assets/uploads/2026/09/HHP_Nov2026_KeyResults.pdf
 2026-11-23,2026-11-20,YouGov,The Economist,RV,1360,35.0,63.0,-28.0,,,appdonyoue3cb5b62,https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_6RSfRkJ.pdf#page=19
 2026-11-23,2026-11-20,YouGov,The Economist,A,1623,33.0,63.0,-30.0,,,appdonyouac048b90,https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_6RSfRkJ.pdf#page=19
+2026-11-29,2026-11-27,Morning Consult,,RV,2205,41.0,57.0,-16.0,,,appdonmorbbff626a,https://pro-assets.morningconsult.com/wp-uploads/2026/09/MCPI-PI-Weekly.html
+2026-11-30,2026-11-01,ActiVote,,RV,816,36.0,59.0,-23.0,,,appdonact6055f6e9,https://www.activote.net/analysis/trumps-approval-falls-to-a-new-second-term-low/
+2026-11-30,2026-11-27,YouGov,The Economist,A,1633,37.0,60.0,-23.0,,,appdonyoua1190ea0,https://d3nkl3psvxxpe9.cloudfront.net/documents/econtoplines_pJSTasF.pdf
+2026-12-01,2026-11-30,Prolific,,A,1509,33.0,65.0,-32.0,,,appdonpro1d2beb69,https://www.prolific.com/polling/tracker-president-trump-approval
+2026-12-01,2026-11-30,Prolific,,RV,,34.0,64.0,-30.0,,,appdonpro56066257,https://docs.google.com/spreadsheets/d/1ex0vIgoZnOdZSJEWesdk8IpJve2zysXCfbugtAr8Pdg/edit

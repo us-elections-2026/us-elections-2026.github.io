@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-07",
   "source_label": "FEC (api.open.fec.gov) — 분기 보고 기준, 단위 $M",
   "provenance_note": "coverage_end가 분기 마감일. 슈퍼팩 외부지출은 별도(independent expenditures) — 이 파일에 미포함.",
   "states": {
@@ -8,19 +8,19 @@
         "name": "OSSOFF, T. JONATHAN",
         "party": "DEM",
         "candidate_id": "S8GA00180",
-        "receipts": 136.61,
-        "disbursements": 125.81,
-        "cash_on_hand": 15.13,
-        "coverage_end": "2026-10-14"
+        "receipts": 144.55,
+        "disbursements": 146.5,
+        "cash_on_hand": 2.38,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "COLLINS, MICHAEL A JR",
         "party": "REP",
         "candidate_id": "S6GA00390",
-        "receipts": 10.69,
-        "disbursements": 10.18,
-        "cash_on_hand": 1.11,
-        "coverage_end": "2026-10-14"
+        "receipts": 11.67,
+        "disbursements": 11.97,
+        "cash_on_hand": 0.3,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "CARTER, EARL LEROY",
@@ -64,19 +64,19 @@
         "name": "EL-SAYED, ABDUL",
         "party": "DEM",
         "candidate_id": "S6MI00418",
-        "receipts": 53.83,
-        "disbursements": 51.1,
-        "cash_on_hand": 2.73,
-        "coverage_end": "2026-10-14"
+        "receipts": 71.77,
+        "disbursements": 70.41,
+        "cash_on_hand": 1.36,
+        "coverage_end": "2026-12-03"
       },
       {
         "name": "ROGERS, MICHAEL J",
         "party": "REP",
         "candidate_id": "S4MI00595",
-        "receipts": 23.02,
-        "disbursements": 19.37,
-        "cash_on_hand": 3.9,
-        "coverage_end": "2026-10-22"
+        "receipts": 25.54,
+        "disbursements": 25.18,
+        "cash_on_hand": 0.61,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "STEVENS, HALEY",
@@ -148,7 +148,7 @@
         "receipts": 0.01,
         "disbursements": 0.01,
         "cash_on_hand": 0.0,
-        "coverage_end": "2026-10-14"
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "STEPHENS, THOMAS WAYNE",
@@ -157,7 +157,7 @@
         "receipts": 0.0,
         "disbursements": 0.0,
         "cash_on_hand": 0.0,
-        "coverage_end": "2026-06-30"
+        "coverage_end": "2026-09-30"
       }
     ],
     "NH": [
@@ -165,19 +165,19 @@
         "name": "PAPPAS, CHRIS",
         "party": "DEM",
         "candidate_id": "S6NH00141",
-        "receipts": 23.7,
-        "disbursements": 22.13,
-        "cash_on_hand": 1.98,
-        "coverage_end": "2026-10-14"
+        "receipts": 26.37,
+        "disbursements": 26.65,
+        "cash_on_hand": 0.14,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "SUNUNU, JOHN E",
         "party": "REP",
         "candidate_id": "S6NH00208",
-        "receipts": 5.68,
-        "disbursements": 3.94,
-        "cash_on_hand": 1.71,
-        "coverage_end": "2026-10-14"
+        "receipts": 6.07,
+        "disbursements": 5.74,
+        "cash_on_hand": 0.3,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "BROWN, SCOTT P.",
@@ -239,19 +239,19 @@
         "name": "JACKSON, TROY DALE",
         "party": "DEM",
         "candidate_id": "S6ME00464",
-        "receipts": 26.87,
-        "disbursements": 25.28,
-        "cash_on_hand": 1.6,
-        "coverage_end": "2026-10-14"
+        "receipts": 33.26,
+        "disbursements": 32.58,
+        "cash_on_hand": 0.67,
+        "coverage_end": "2026-12-02"
       },
       {
         "name": "COLLINS, SUSAN M.",
         "party": "REP",
         "candidate_id": "S6ME00159",
-        "receipts": 25.23,
-        "disbursements": 23.83,
-        "cash_on_hand": 2.69,
-        "coverage_end": "2026-10-14"
+        "receipts": 27.05,
+        "disbursements": 27.37,
+        "cash_on_hand": 0.97,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "WOOD, JORDAN",
@@ -394,19 +394,19 @@
         "name": "COOPER, ROY",
         "party": "DEM",
         "candidate_id": "S6NC00407",
-        "receipts": 49.59,
-        "disbursements": 40.5,
-        "cash_on_hand": 9.09,
-        "coverage_end": "2026-10-14"
+        "receipts": 51.96,
+        "disbursements": 49.24,
+        "cash_on_hand": 2.72,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "WHATLEY, MICHAEL",
         "party": "REP",
         "candidate_id": "S6NC00415",
-        "receipts": 13.67,
-        "disbursements": 12.77,
-        "cash_on_hand": 0.9,
-        "coverage_end": "2026-10-14"
+        "receipts": 14.2,
+        "disbursements": 13.67,
+        "cash_on_hand": 0.53,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "NICKEL, WILEY",
@@ -433,7 +433,7 @@
         "receipts": 0.03,
         "disbursements": 0.03,
         "cash_on_hand": 0.0,
-        "coverage_end": "2026-10-14"
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "MORROW, MICHELE",
@@ -477,28 +477,28 @@
         "name": "TALARICO, JAMES",
         "party": "DEM",
         "candidate_id": "S6TX00479",
-        "receipts": 146.35,
-        "disbursements": 136.43,
-        "cash_on_hand": 9.92,
-        "coverage_end": "2026-10-14"
+        "receipts": 173.35,
+        "disbursements": 169.34,
+        "cash_on_hand": 4.01,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "PAXTON, WARREN KENNETH JR.",
         "party": "REP",
         "candidate_id": "S6TX00388",
-        "receipts": 22.33,
-        "disbursements": 17.54,
-        "cash_on_hand": 4.78,
-        "coverage_end": "2026-10-14"
+        "receipts": 25.94,
+        "disbursements": 25.55,
+        "cash_on_hand": 0.38,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "CORNYN, JOHN SEN",
         "party": "REP",
         "candidate_id": "S2TX00106",
         "receipts": 14.27,
-        "disbursements": 14.4,
-        "cash_on_hand": 0.5,
-        "coverage_end": "2026-10-14"
+        "disbursements": 14.42,
+        "cash_on_hand": 0.48,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "CROCKETT, JASMINE",
@@ -522,10 +522,10 @@
         "name": "HUNT, WESLEY",
         "party": "REP",
         "candidate_id": "S6TX00511",
-        "receipts": 2.15,
+        "receipts": 2.16,
         "disbursements": 4.64,
         "cash_on_hand": 0.0,
-        "coverage_end": "2026-09-30"
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "SIMMONS, JADE",
@@ -588,7 +588,7 @@
         "receipts": 0.01,
         "disbursements": 0.01,
         "cash_on_hand": 0.0,
-        "coverage_end": "2026-10-14"
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "SCHMOKER, TONY",
@@ -623,19 +623,19 @@
         "name": "BROWN, SHERROD",
         "party": "DEM",
         "candidate_id": "S6OH00163",
-        "receipts": 68.41,
-        "disbursements": 63.96,
-        "cash_on_hand": 4.45,
-        "coverage_end": "2026-10-14"
+        "receipts": 77.24,
+        "disbursements": 74.82,
+        "cash_on_hand": 2.42,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "HUSTED, JON",
         "party": "REP",
         "candidate_id": "S6OH00304",
-        "receipts": 19.89,
-        "disbursements": 15.66,
-        "cash_on_hand": 4.24,
-        "coverage_end": "2026-10-22"
+        "receipts": 21.31,
+        "disbursements": 19.94,
+        "cash_on_hand": 1.37,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "ODE, FREDERICK J",
@@ -644,25 +644,25 @@
         "receipts": 5.0,
         "disbursements": 4.98,
         "cash_on_hand": 0.02,
-        "coverage_end": "2026-10-14"
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "LEVY, GREGORY LEE",
         "party": "IND",
         "candidate_id": "S6OH00395",
-        "receipts": 0.13,
-        "disbursements": 0.11,
-        "cash_on_hand": 0.03,
-        "coverage_end": "2026-10-14"
+        "receipts": 0.14,
+        "disbursements": 0.13,
+        "cash_on_hand": 0.01,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "REDPATH, WILLIAM",
         "party": "LIB",
         "candidate_id": "S6OH00429",
         "receipts": 0.06,
-        "disbursements": 0.05,
-        "cash_on_hand": 0.01,
-        "coverage_end": "2026-10-14"
+        "disbursements": 0.06,
+        "cash_on_hand": 0.0,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "KINCAID, RONALD E JR",
@@ -676,7 +676,7 @@
       {
         "name": "VOLPE, CHRISTOPHER",
         "party": "DEM",
-        "candidate_id": "S6OH00346",
+        "candidate_id": "S6OH00353",
         "receipts": 0.0,
         "disbursements": 0.0,
         "cash_on_hand": 0.0,
@@ -685,7 +685,7 @@
       {
         "name": "VOLPE, CHRISTOPHER",
         "party": "DEM",
-        "candidate_id": "S6OH00353",
+        "candidate_id": "S6OH00346",
         "receipts": 0.0,
         "disbursements": 0.0,
         "cash_on_hand": 0.0,
@@ -698,7 +698,7 @@
         "receipts": 0.0,
         "disbursements": 0.0,
         "cash_on_hand": 0.0,
-        "coverage_end": "2026-10-14"
+        "coverage_end": "2026-11-23"
       }
     ],
     "AK": [
@@ -706,28 +706,28 @@
         "name": "PELTOLA, MARY",
         "party": "DEM",
         "candidate_id": "S6AK00276",
-        "receipts": 36.89,
-        "disbursements": 32.79,
-        "cash_on_hand": 4.1,
-        "coverage_end": "2026-10-14"
+        "receipts": 45.77,
+        "disbursements": 43.55,
+        "cash_on_hand": 2.22,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "SULLIVAN, DAN",
         "party": "REP",
         "candidate_id": "S4AK00214",
-        "receipts": 14.11,
-        "disbursements": 12.0,
-        "cash_on_hand": 2.84,
-        "coverage_end": "2026-10-14"
+        "receipts": 14.92,
+        "disbursements": 15.26,
+        "cash_on_hand": 0.39,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "SULLIVAN, DANIEL J",
         "party": "REP",
         "candidate_id": "S6AK00326",
-        "receipts": 0.03,
-        "disbursements": 0.03,
+        "receipts": 0.05,
+        "disbursements": 0.05,
         "cash_on_hand": 0.0,
-        "coverage_end": "2026-10-14"
+        "coverage_end": "2026-11-23"
       }
     ],
     "IA": [
@@ -735,19 +735,19 @@
         "name": "TUREK, JOSHUA",
         "party": "DEM",
         "candidate_id": "S6IA00298",
-        "receipts": 24.29,
-        "disbursements": 21.22,
-        "cash_on_hand": 3.07,
-        "coverage_end": "2026-10-14"
+        "receipts": 29.22,
+        "disbursements": 28.34,
+        "cash_on_hand": 0.88,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "ARENHOLZ, ASHLEY HINSON",
         "party": "REP",
         "candidate_id": "S6IA00314",
-        "receipts": 14.15,
-        "disbursements": 13.9,
-        "cash_on_hand": 2.17,
-        "coverage_end": "2026-10-14"
+        "receipts": 15.6,
+        "disbursements": 17.44,
+        "cash_on_hand": 0.09,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "SAGE, NATHAN",
@@ -790,9 +790,9 @@
         "party": "LIB",
         "candidate_id": "S6IA00181",
         "receipts": 0.08,
-        "disbursements": 0.07,
+        "disbursements": 0.08,
         "cash_on_hand": 0.01,
-        "coverage_end": "2026-10-14"
+        "coverage_end": "2026-11-23"
       }
     ],
     "NE": [
@@ -800,18 +800,18 @@
         "name": "RICKETTS, PETE",
         "party": "REP",
         "candidate_id": "S6NE00129",
-        "receipts": 14.55,
-        "disbursements": 13.82,
-        "cash_on_hand": 1.22,
-        "coverage_end": "2026-10-14"
+        "receipts": 15.59,
+        "disbursements": 15.95,
+        "cash_on_hand": 0.13,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "OSBORN, DAN",
         "party": "IND",
         "candidate_id": "S4NE00207",
-        "receipts": 11.03,
-        "disbursements": 9.14,
-        "cash_on_hand": 1.95,
+        "receipts": 12.78,
+        "disbursements": 12.31,
+        "cash_on_hand": 0.53,
         "coverage_end": "2026-11-23"
       },
       {
@@ -833,6 +833,15 @@
         "coverage_end": "2026-09-11"
       },
       {
+        "name": "CONBOY, CHARLES",
+        "party": "OTH",
+        "candidate_id": "S6NE00202",
+        "receipts": 0.01,
+        "disbursements": 0.01,
+        "cash_on_hand": 0.0,
+        "coverage_end": "2026-11-23"
+      },
+      {
         "name": "FORBES, WILLIAM",
         "party": "DEM",
         "candidate_id": "S6NE00160",
@@ -840,15 +849,6 @@
         "disbursements": 0.0,
         "cash_on_hand": 0.0,
         "coverage_end": "2026-05-21"
-      },
-      {
-        "name": "CONBOY, CHARLES",
-        "party": "OTH",
-        "candidate_id": "S6NE00202",
-        "receipts": 0.0,
-        "disbursements": 0.0,
-        "cash_on_hand": -0.0,
-        "coverage_end": "2026-10-14"
       }
     ],
     "KS": [
@@ -856,19 +856,19 @@
         "name": "HAMILTON, ADAM",
         "party": "DEM",
         "candidate_id": "S6KS00312",
-        "receipts": 19.18,
-        "disbursements": 16.3,
-        "cash_on_hand": 2.87,
-        "coverage_end": "2026-10-14"
+        "receipts": 24.94,
+        "disbursements": 24.43,
+        "cash_on_hand": 0.5,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "MARSHALL, ROGER W",
         "party": "REP",
         "candidate_id": "S0KS00315",
-        "receipts": 7.55,
-        "disbursements": 6.95,
-        "cash_on_hand": 0.81,
-        "coverage_end": "2026-10-14"
+        "receipts": 8.08,
+        "disbursements": 8.0,
+        "cash_on_hand": 0.28,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "SPIDEL NEUMANN, SANDY",
@@ -903,8 +903,8 @@
         "candidate_id": "S6KS00296",
         "receipts": 0.2,
         "disbursements": 0.19,
-        "cash_on_hand": 0.01,
-        "coverage_end": "2026-10-14"
+        "cash_on_hand": 0.0,
+        "coverage_end": "2026-11-23"
       },
       {
         "name": "DAVIS, CHRISTY",

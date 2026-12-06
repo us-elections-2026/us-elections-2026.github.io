@@ -1,12 +1,12 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-07",
  "source_label": "FEC Schedule E 독립지출 (api.open.fec.gov) — 본선(G2026) 신고분, 단위 $M",
  "provenance_note": "정기 보고 + 마지막 정기 보고 이후의 24/48시간 통지. 위원회×후보×지지(S)/반대(O) 집계. pro_D = 민주 지지+공화 반대, pro_R = 그 반대. 예비선거·메모·정정 전 행 제외. 광고 '예약'(AdImpact 등)이 아니라 신고된 '집행'이며, 단체가 신고를 늦추면 실제보다 작다.",
  "states": {
   "GA": {
    "pro_D": 20.45,
    "pro_R": 18.32,
-   "n_rows": 1048,
+   "n_rows": 1051,
    "last_date": "2026-11-03",
    "rows": [
     {
@@ -948,9 +948,9 @@
    ]
   },
   "MI": {
-   "pro_D": 94.7,
+   "pro_D": 94.73,
    "pro_R": 171.85,
-   "n_rows": 2445,
+   "n_rows": 2448,
    "last_date": "2026-11-09",
    "rows": [
     {
@@ -1760,6 +1760,19 @@
      "side": "D"
     },
     {
+     "committee_id": "C00718353",
+     "committee": "MILLIONS OF MICHIGANIANS",
+     "candidate_id": "S4MI00595",
+     "candidate": "ROGERS, MICHAEL J",
+     "party": "REP",
+     "so": "O",
+     "reported": 0.16,
+     "notice_recent": 0.05,
+     "last_date": "2026-10-28",
+     "total": 0.21,
+     "side": "D"
+    },
+    {
      "committee_id": "C00891549",
      "committee": "AMERICA FIRST ACTION FUND",
      "candidate_id": "S6MI00418",
@@ -1784,19 +1797,6 @@
      "last_date": "2026-10-14",
      "total": 0.2,
      "side": "R"
-    },
-    {
-     "committee_id": "C00718353",
-     "committee": "MILLIONS OF MICHIGANIANS",
-     "candidate_id": "S4MI00595",
-     "candidate": "ROGERS, MICHAEL J",
-     "party": "REP",
-     "so": "O",
-     "reported": 0.16,
-     "notice_recent": 0.03,
-     "last_date": "2026-10-28",
-     "total": 0.19,
-     "side": "D"
     },
     {
      "committee_id": "C00961193",
@@ -2475,6 +2475,32 @@
      "side": "D"
     },
     {
+     "committee_id": "C00899088",
+     "committee": "BUILDING FORWARD",
+     "candidate_id": null,
+     "candidate": "ROGERS, MICHAEL J",
+     "party": "REP",
+     "so": "O",
+     "reported": 0.0,
+     "notice_recent": 0.03,
+     "last_date": "2026-10-21",
+     "total": 0.03,
+     "side": "D"
+    },
+    {
+     "committee_id": "C00899088",
+     "committee": "BUILDING FORWARD",
+     "candidate_id": null,
+     "candidate": "EL-SAYED, ABDUL",
+     "party": "DEM",
+     "so": "S",
+     "reported": 0.0,
+     "notice_recent": 0.03,
+     "last_date": "2026-10-21",
+     "total": 0.03,
+     "side": "D"
+    },
+    {
      "committee_id": "C99002396",
      "committee": "AMERICAN POLITICAL ACTION COMMITTEE",
      "candidate_id": null,
@@ -2514,6 +2540,19 @@
      "side": "D"
     },
     {
+     "committee_id": "C00418897",
+     "committee": "VOTEVETS",
+     "candidate_id": "S6MI00418",
+     "candidate": "EL-SAYED, ABDUL",
+     "party": "DEM",
+     "so": "S",
+     "reported": 0.0,
+     "notice_recent": 0.02,
+     "last_date": "2026-11-01",
+     "total": 0.02,
+     "side": "D"
+    },
+    {
      "committee_id": "C00738237",
      "committee": "PEOPLE'S ACTION POWER",
      "candidate_id": "S6MI00418",
@@ -2535,19 +2574,6 @@
      "so": "S",
      "reported": 0.0,
      "notice_recent": 0.01,
-     "last_date": "2026-11-01",
-     "total": 0.02,
-     "side": "D"
-    },
-    {
-     "committee_id": "C00418897",
-     "committee": "VOTEVETS",
-     "candidate_id": "S6MI00418",
-     "candidate": "EL-SAYED, ABDUL",
-     "party": "DEM",
-     "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.02,
      "last_date": "2026-11-01",
      "total": 0.02,
      "side": "D"
@@ -2629,32 +2655,6 @@
      "last_date": "2026-10-21",
      "total": 0.02,
      "side": "R"
-    },
-    {
-     "committee_id": "C00899088",
-     "committee": "BUILDING FORWARD",
-     "candidate_id": null,
-     "candidate": "ROGERS, MICHAEL J",
-     "party": "REP",
-     "so": "O",
-     "reported": 0.0,
-     "notice_recent": 0.02,
-     "last_date": "2026-10-21",
-     "total": 0.02,
-     "side": "D"
-    },
-    {
-     "committee_id": "C00899088",
-     "committee": "BUILDING FORWARD",
-     "candidate_id": null,
-     "candidate": "EL-SAYED, ABDUL",
-     "party": "DEM",
-     "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.02,
-     "last_date": "2026-10-21",
-     "total": 0.02,
-     "side": "D"
     },
     {
      "committee_id": "C00540898",
@@ -3441,7 +3441,7 @@
   "NH": {
    "pro_D": 24.11,
    "pro_R": 39.29,
-   "n_rows": 719,
+   "n_rows": 720,
    "last_date": "2026-11-03",
    "rows": [
     {
@@ -4112,7 +4112,7 @@
   "ME": {
    "pro_D": 53.3,
    "pro_R": 89.0,
-   "n_rows": 1474,
+   "n_rows": 1478,
    "last_date": "2026-11-03",
    "rows": [
     {
@@ -4707,8 +4707,8 @@
      "candidate": "COLLINS, SUSAN SEN.",
      "party": "REP",
      "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.08,
+     "reported": 0.08,
+     "notice_recent": 0.0,
      "last_date": "2026-09-30",
      "total": 0.08,
      "side": "R"
@@ -5084,8 +5084,8 @@
      "candidate": "JACKSON, TROY DALE",
      "party": "DEM",
      "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.01,
+     "reported": 0.01,
+     "notice_recent": 0.0,
      "last_date": "2026-09-11",
      "total": 0.01,
      "side": "D"
@@ -5130,6 +5130,19 @@
      "side": "D"
     },
     {
+     "committee_id": "C00540898",
+     "committee": "TEA PARTY PATRIOTS CITIZENS FUND",
+     "candidate_id": "S6ME00159",
+     "candidate": "COLLINS, SUSAN M.",
+     "party": "REP",
+     "so": "S",
+     "reported": 0.0,
+     "notice_recent": 0.0,
+     "last_date": "2026-10-29",
+     "total": 0.0,
+     "side": "R"
+    },
+    {
      "committee_id": "C00930321",
      "committee": "NEIGHBOR VOICES PAC",
      "candidate_id": "S6ME00159",
@@ -5167,19 +5180,6 @@
      "last_date": "2026-10-29",
      "total": 0.0,
      "side": "D"
-    },
-    {
-     "committee_id": "C00540898",
-     "committee": "TEA PARTY PATRIOTS CITIZENS FUND",
-     "candidate_id": "S6ME00159",
-     "candidate": "COLLINS, SUSAN M.",
-     "party": "REP",
-     "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.0,
-     "last_date": "2026-10-29",
-     "total": 0.0,
-     "side": "R"
     },
     {
      "committee_id": "C00690867",
@@ -5535,9 +5535,9 @@
    ]
   },
   "NC": {
-   "pro_D": 29.3,
+   "pro_D": 29.29,
    "pro_R": 46.42,
-   "n_rows": 1346,
+   "n_rows": 1355,
    "last_date": "2026-11-05",
    "rows": [
     {
@@ -5924,8 +5924,8 @@
      "candidate": "COOPER, ROY",
      "party": "DEM",
      "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.05,
+     "reported": 0.02,
+     "notice_recent": 0.03,
      "last_date": "2026-10-21",
      "total": 0.05,
      "side": "D"
@@ -6087,8 +6087,8 @@
      "side": "D"
     },
     {
-     "committee_id": "C90021866",
-     "committee": "NEW RURAL PROJECT",
+     "committee_id": "C00418897",
+     "committee": "VOTEVETS",
      "candidate_id": "S6NC00407",
      "candidate": "COOPER, ROY",
      "party": "DEM",
@@ -6100,8 +6100,8 @@
      "side": "D"
     },
     {
-     "committee_id": "C00418897",
-     "committee": "VOTEVETS",
+     "committee_id": "C90021866",
+     "committee": "NEW RURAL PROJECT",
      "candidate_id": "S6NC00407",
      "candidate": "COOPER, ROY",
      "party": "DEM",
@@ -6334,6 +6334,19 @@
      "side": "D"
     },
     {
+     "committee_id": "C00742205",
+     "committee": "SURJ PAC",
+     "candidate_id": "S6NC00407",
+     "candidate": "COOPER, ROY",
+     "party": "DEM",
+     "so": "S",
+     "reported": 0.0,
+     "notice_recent": 0.0,
+     "last_date": "2026-10-14",
+     "total": 0.0,
+     "side": "D"
+    },
+    {
      "committee_id": "C00812479",
      "committee": "TOGETHER WE ELECT PAC",
      "candidate_id": "S6NC00407",
@@ -6375,19 +6388,6 @@
     {
      "committee_id": "C90023557",
      "committee": "NORTH CAROLINANS AGAINST GUN VIOLENCE ACTION FUND",
-     "candidate_id": "S6NC00407",
-     "candidate": "COOPER, ROY",
-     "party": "DEM",
-     "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.0,
-     "last_date": "2026-09-30",
-     "total": 0.0,
-     "side": "D"
-    },
-    {
-     "committee_id": "C00742205",
-     "committee": "SURJ PAC",
      "candidate_id": "S6NC00407",
      "candidate": "COOPER, ROY",
      "party": "DEM",
@@ -6585,7 +6585,7 @@
   "TX": {
    "pro_D": 109.56,
    "pro_R": 315.89,
-   "n_rows": 2003,
+   "n_rows": 2005,
    "last_date": "2026-11-05",
    "rows": [
     {
@@ -7246,9 +7246,9 @@
      "party": "REP",
      "so": "O",
      "reported": 0.0,
-     "notice_recent": 0.15,
+     "notice_recent": 0.14,
      "last_date": "2026-11-02",
-     "total": 0.15,
+     "total": 0.14,
      "side": "D"
     },
     {
@@ -7460,8 +7460,8 @@
      "side": "R"
     },
     {
-     "committee_id": "C00753277",
-     "committee": "BLACK VOTERS MATTER ACTION PAC",
+     "committee_id": "C00418897",
+     "committee": "VOTEVETS",
      "candidate_id": "S6TX00479",
      "candidate": "TALARICO, JAMES",
      "party": "DEM",
@@ -7473,8 +7473,8 @@
      "side": "D"
     },
     {
-     "committee_id": "C00418897",
-     "committee": "VOTEVETS",
+     "committee_id": "C00753277",
+     "committee": "BLACK VOTERS MATTER ACTION PAC",
      "candidate_id": "S6TX00479",
      "candidate": "TALARICO, JAMES",
      "party": "DEM",
@@ -7531,8 +7531,8 @@
      "candidate": "TALARICO, JAMES",
      "party": "DEM",
      "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.06,
+     "reported": 0.04,
+     "notice_recent": 0.03,
      "last_date": "2026-10-23",
      "total": 0.06,
      "side": "D"
@@ -8463,9 +8463,9 @@
    ]
   },
   "OH": {
-   "pro_D": 157.19,
+   "pro_D": 157.2,
    "pro_R": 224.08,
-   "n_rows": 1861,
+   "n_rows": 1862,
    "last_date": "2026-11-16",
    "rows": [
     {
@@ -9687,6 +9687,19 @@
      "reported": 0.0,
      "notice_recent": 0.0,
      "last_date": "2026-10-29",
+     "total": 0.01,
+     "side": "D"
+    },
+    {
+     "committee_id": "C00003632",
+     "committee": "INT'L UNION OF BRICKLAYERS AND ALLIED CRAFTWORKERS",
+     "candidate_id": "S6OH00163",
+     "candidate": "BROWN, SHERROD",
+     "party": "DEM",
+     "so": "S",
+     "reported": 0.0,
+     "notice_recent": 0.01,
+     "last_date": "2026-10-28",
      "total": 0.01,
      "side": "D"
     },
@@ -11038,12 +11051,12 @@
      "side": "D"
     },
     {
-     "committee_id": "C00742080",
-     "committee": "PLANNED PARENTHOOD ALLIANCE PAC , SERVING WA, AK, ID, HI, IN, KY",
-     "candidate_id": "S4AK00214",
-     "candidate": "SULLIVAN, DAN",
-     "party": "REP",
-     "so": "O",
+     "committee_id": "C00418897",
+     "committee": "VOTEVETS",
+     "candidate_id": "S6AK00276",
+     "candidate": "PELTOLA, MARY",
+     "party": "DEM",
+     "so": "S",
      "reported": 0.0,
      "notice_recent": 0.0,
      "last_date": "2026-11-01",
@@ -11051,12 +11064,12 @@
      "side": "D"
     },
     {
-     "committee_id": "C00418897",
-     "committee": "VOTEVETS",
-     "candidate_id": "S6AK00276",
-     "candidate": "PELTOLA, MARY",
-     "party": "DEM",
-     "so": "S",
+     "committee_id": "C00742080",
+     "committee": "PLANNED PARENTHOOD ALLIANCE PAC , SERVING WA, AK, ID, HI, IN, KY",
+     "candidate_id": "S4AK00214",
+     "candidate": "SULLIVAN, DAN",
+     "party": "REP",
+     "so": "O",
      "reported": 0.0,
      "notice_recent": 0.0,
      "last_date": "2026-11-01",
@@ -12699,9 +12712,9 @@
    ]
   },
   "NE": {
-   "pro_D": 37.3,
+   "pro_D": 37.17,
    "pro_R": 32.63,
-   "n_rows": 761,
+   "n_rows": 763,
    "last_date": "2026-11-05",
    "rows": [
     {
@@ -12874,19 +12887,6 @@
      "side": "D"
     },
     {
-     "committee_id": "C00960385",
-     "committee": "UNITED FUTURES PAC",
-     "candidate_id": "S4NE00207",
-     "candidate": "OSBORN, DAN",
-     "party": "IND",
-     "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.68,
-     "last_date": "2026-10-31",
-     "total": 0.68,
-     "side": "D"
-    },
-    {
      "committee_id": "C00571703",
      "committee": "SLF PAC",
      "candidate_id": "S6NE00129",
@@ -12898,6 +12898,19 @@
      "last_date": "2026-11-03",
      "total": 0.62,
      "side": "R"
+    },
+    {
+     "committee_id": "C00960385",
+     "committee": "UNITED FUTURES PAC",
+     "candidate_id": "S4NE00207",
+     "candidate": "OSBORN, DAN",
+     "party": "IND",
+     "so": "S",
+     "reported": 0.0,
+     "notice_recent": 0.54,
+     "last_date": "2026-10-31",
+     "total": 0.54,
+     "side": "D"
     },
     {
      "committee_id": "C00580068",
@@ -13173,6 +13186,19 @@
      "side": "R"
     },
     {
+     "committee_id": "C00960385",
+     "committee": "UNITED FUTURES PAC",
+     "candidate_id": "S6NE00129",
+     "candidate": "RICKETTS, PETE",
+     "party": "REP",
+     "so": "O",
+     "reported": 0.0,
+     "notice_recent": 0.03,
+     "last_date": "2026-10-10",
+     "total": 0.03,
+     "side": "D"
+    },
+    {
      "committee_id": "C00955138",
      "committee": "BUILDING TOGETHER",
      "candidate_id": "S6NE00129",
@@ -13223,19 +13249,6 @@
      "last_date": "2026-10-26",
      "total": 0.02,
      "side": "R"
-    },
-    {
-     "committee_id": "C00960385",
-     "committee": "UNITED FUTURES PAC",
-     "candidate_id": "S6NE00129",
-     "candidate": "RICKETTS, PETE",
-     "party": "REP",
-     "so": "O",
-     "reported": 0.0,
-     "notice_recent": 0.02,
-     "last_date": "2026-10-10",
-     "total": 0.02,
-     "side": "D"
     },
     {
      "committee_id": "C90020231",
@@ -13539,9 +13552,9 @@
    ]
   },
   "KS": {
-   "pro_D": 58.0,
+   "pro_D": 57.87,
    "pro_R": 35.86,
-   "n_rows": 531,
+   "n_rows": 529,
    "last_date": "2026-11-03",
    "rows": [
     {
@@ -13818,19 +13831,6 @@
      "side": "D"
     },
     {
-     "committee_id": "C00960385",
-     "committee": "UNITED FUTURES PAC",
-     "candidate_id": "S6KS00312",
-     "candidate": "HAMILTON, ADAM",
-     "party": "DEM",
-     "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.83,
-     "last_date": "2026-10-27",
-     "total": 0.83,
-     "side": "D"
-    },
-    {
      "committee_id": "C00571703",
      "committee": "SLF PAC",
      "candidate_id": "S0KS00315",
@@ -13842,6 +13842,19 @@
      "last_date": "2026-11-03",
      "total": 0.77,
      "side": "R"
+    },
+    {
+     "committee_id": "C00960385",
+     "committee": "UNITED FUTURES PAC",
+     "candidate_id": "S6KS00312",
+     "candidate": "HAMILTON, ADAM",
+     "party": "DEM",
+     "so": "S",
+     "reported": 0.0,
+     "notice_recent": 0.73,
+     "last_date": "2026-10-27",
+     "total": 0.73,
+     "side": "D"
     },
     {
      "committee_id": "C00963736",
@@ -13981,9 +13994,9 @@
      "party": "REP",
      "so": "O",
      "reported": 0.0,
-     "notice_recent": 0.11,
+     "notice_recent": 0.13,
      "last_date": "2026-10-27",
-     "total": 0.11,
+     "total": 0.13,
      "side": "D"
     },
     {
@@ -14048,19 +14061,6 @@
      "reported": 0.0,
      "notice_recent": 0.04,
      "last_date": "2026-10-28",
-     "total": 0.04,
-     "side": "D"
-    },
-    {
-     "committee_id": "C00960385",
-     "committee": "UNITED FUTURES PAC",
-     "candidate_id": "S6KS00318",
-     "candidate": "HAMILTON, ADAM",
-     "party": "DEM",
-     "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.04,
-     "last_date": "2026-09-16",
      "total": 0.04,
      "side": "D"
     },
