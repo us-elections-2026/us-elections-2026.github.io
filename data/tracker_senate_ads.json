@@ -1,11 +1,11 @@
 {
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "source_label": "선거운동 트래커 광고 페이지 — FEC Schedule E 독립지출 (api.open.fec.gov) — 2026 상원·하원 본선 신고분",
  "source_url": "https://woochangkang.github.io/campaign-tracker-2026-site/data/ads_fec.json",
  "provenance_note": "pro_D = 민주(무소속 포함, independent_note=true) 지지 + 공화 반대, pro_R = 그 반대. 단위 달러. 후보 캠프 자금이 아니라 외부 단체의 신고 집행액이다.",
  "races": {
   "AK": {
-   "pro_D": 48670041,
+   "pro_D": 48672932,
    "pro_R": 49523809,
    "ads_D": 41961621,
    "ads_R": 42977584,
@@ -488,9 +488,9 @@
    ]
   },
   "KS": {
-   "pro_D": 58001747,
+   "pro_D": 57874247,
    "pro_R": 35858701,
-   "ads_D": 55414118,
+   "ads_D": 55428558,
    "ads_R": 33331348,
    "last_date": "2026-11-03",
    "independent_note": false,
@@ -971,7 +971,7 @@
    ]
   },
   "NC": {
-   "pro_D": 29301253,
+   "pro_D": 29294878,
    "pro_R": 46421070,
    "ads_D": 24566972,
    "ads_R": 42938931,
@@ -1132,9 +1132,9 @@
    ]
   },
   "NE": {
-   "pro_D": 37224661,
+   "pro_D": 37092775,
    "pro_R": 32617789,
-   "ads_D": 33468236,
+   "ads_D": 33474811,
    "ads_R": 31060874,
    "last_date": "2026-11-05",
    "independent_note": true,
@@ -1271,16 +1271,6 @@
      "last_date": "2026-10-26"
     },
     {
-     "committee_id": "C00960385",
-     "committee": "UNITED FUTURES PAC",
-     "affiliate_of": null,
-     "candidate": "OSBORN, DAN",
-     "so": "S",
-     "side": "D",
-     "total": 682046,
-     "last_date": "2026-10-31"
-    },
-    {
      "committee_id": "C00571703",
      "committee": "SLF PAC",
      "affiliate_of": null,
@@ -1289,6 +1279,16 @@
      "side": "R",
      "total": 615498,
      "last_date": "2026-11-03"
+    },
+    {
+     "committee_id": "C00960385",
+     "committee": "UNITED FUTURES PAC",
+     "affiliate_of": null,
+     "candidate": "OSBORN, DAN",
+     "so": "S",
+     "side": "D",
+     "total": 537959,
+     "last_date": "2026-10-31"
     }
    ]
   },
@@ -1615,7 +1615,7 @@
    ]
   },
   "TX": {
-   "pro_D": 109266729,
+   "pro_D": 109272217,
    "pro_R": 315877276,
    "ads_D": 98117843,
    "ads_R": 262186667,
