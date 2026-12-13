@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-14",
   "series_start": "2026-01",
   "source_label": "FRED (St. Louis Fed) — BLS·미시간대 원자료",
   "provenance_note": "빌드 시점 스냅샷. null은 수집 실패 — 추정으로 채우지 않음.",
@@ -10,8 +10,8 @@
       "key": "cpi_yoy",
       "unit": "%",
       "value": 3.7,
-      "prev": 3.4,
-      "period": "2026-09",
+      "prev": 3.7,
+      "period": "2026-11",
       "election_note": "물가는 현 사이클 최대 악재"
     },
     {
@@ -19,9 +19,9 @@
       "series_id": "CPILFESL",
       "key": "cpi_core_yoy",
       "unit": "%",
-      "value": 2.6,
-      "prev": 2.4,
-      "period": "2026-09",
+      "value": 2.9,
+      "prev": 2.6,
+      "period": "2026-11",
       "election_note": "에너지·식품 제외 — 전쟁발 유가 충격과 기저 물가를 가른다"
     },
     {
@@ -82,6 +82,10 @@
       [
         "2026-09",
         3.7
+      ],
+      [
+        "2026-11",
+        3.7
       ]
     ],
     "cpi_core_yoy": [
@@ -120,6 +124,10 @@
       [
         "2026-09",
         2.6
+      ],
+      [
+        "2026-11",
+        2.9
       ]
     ],
     "unrate": [

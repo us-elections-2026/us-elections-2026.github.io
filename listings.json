@@ -1,7 +1,8 @@
 [
   {
-    "listing": "/index.html",
+    "listing": "/archive.html",
     "items": [
+      "/issues/2026-12-07.html",
       "/issues/2026-11-30.html",
       "/issues/2026-11-23.html",
       "/issues/2026-11-16.html",
@@ -41,8 +42,9 @@
     ]
   },
   {
-    "listing": "/archive.html",
+    "listing": "/index.html",
     "items": [
+      "/issues/2026-12-07.html",
       "/issues/2026-11-30.html",
       "/issues/2026-11-23.html",
       "/issues/2026-11-16.html",
