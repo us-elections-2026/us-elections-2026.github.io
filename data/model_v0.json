@@ -1,6 +1,6 @@
 {
   "version": "v0.1",
-  "run_date": "2026-12-07",
+  "run_date": "2026-12-14",
   "seed": 20261103,
   "n_sims": 10000,
   "assumptions": {
@@ -22,18 +22,18 @@
       "p_rating": 0.9,
       "p_market": 1,
       "poll_margin": 8.5,
-      "n_polls": 13,
+      "n_polls": 11,
       "p_poll": 0.921,
       "p_blend": 0.941
     },
     {
       "state": "MI",
       "defense": "D",
-      "rating": "**민주 수성, 약 +7**(AP 약 97% 개표, 비공식. 주초 이월치 52.2–45.8(92%)을 대체). 최종 등급 Cook Lean D / Sabato Lean D(피드 11/3)",
+      "rating": "**민주 수성, +7.1**(52.56–45.44, Fox 집계 100% 개표, 비공식 — 11/23 주 인증, 인증 득표수 미수집. 원천 12/13 상원 주간). 최종 등급 Cook Lean D / Sabato Lean D(피드 11/3)",
       "p_rating": 0.75,
       "p_market": 1,
       "poll_margin": 4.2,
-      "n_polls": 29,
+      "n_polls": 25,
       "p_poll": 0.757,
       "p_blend": 0.834
     },
@@ -44,25 +44,25 @@
       "p_rating": 0.75,
       "p_market": 1,
       "poll_margin": 7.2,
-      "n_polls": 12,
+      "n_polls": 10,
       "p_poll": 0.886,
       "p_blend": 0.886
     },
     {
       "state": "ME",
       "defense": "R",
-      "rating": "**민주 탈환, +5.6, 11/23 주 인증**(잭슨 379,629 대 콜린스 338,596. 양자 52.9–47.1은 원천 자체 계산, 인증 득표는 좌성향 매체 단독 — 원천 12/6 상원 주간) — RCV 불필요 · 최종 등급 Cook Toss-up / Sabato Lean D(피드 11/3)",
+      "rating": "**민주 탈환, +5.6, 11/23 주 인증**(잭슨 379,629 대 콜린스 338,596. 양자 52.9–47.1은 원천 자체 계산, 인증 득표는 Fox 결과 페이지로 교차 확인 — 원천 12/13 상원 주간) — RCV 불필요 · 최종 등급 Cook Toss-up / Sabato Lean D(피드 11/3)",
       "p_rating": 0.5,
       "p_market": 1,
       "poll_margin": 3.6,
-      "n_polls": 21,
+      "n_polls": 18,
       "p_poll": 0.725,
       "p_blend": 0.753
     },
     {
       "state": "NC",
       "defense": "R",
-      "rating": "**민주 탈환, 약 +20**(59–39, 비공식 — 11/24 주 선관위 전원일치 인증, 인증 득표수는 원천 미수집) · 최종 등급 Cook Likely D / Sabato Likely D(피드 11/3)",
+      "rating": "**민주 탈환, 약 +20**(58.8–39.1, NPR 99% 개표, 비공식 — 11/24 주 선관위 전원일치 인증, 인증 득표수는 원천 미수집) · 최종 등급 Cook Likely D / Sabato Likely D(피드 11/3)",
       "p_rating": 0.9,
       "p_market": 1,
       "poll_margin": 11.2,
@@ -73,11 +73,11 @@
     {
       "state": "TX",
       "defense": "R",
-      "rating": "**민주 탈환, +12**(55–43, 개표 99%, 비공식) · 최종 등급 Cook Toss-up / Sabato Lean D(피드 11/3)",
+      "rating": "**민주 탈환, 약 +12**(SOS 페이지 5,444,982 대 4,249,373, 약 55.1–43.0, 비공식 — 주 개표 확정(기한 12/7)은 미확인, Fox 집계 5,469,631과 약 2.5만 표 불일치 미해명. 위험제한감사는 SOS가 '측정 위험 1% 미만'으로 결과 정확을 공식 통보. 원천 12/13 상원 주간) · 최종 등급 Cook Toss-up / Sabato Lean D(피드 11/3)",
       "p_rating": 0.5,
       "p_market": 1,
       "poll_margin": 3.2,
-      "n_polls": 32,
+      "n_polls": 28,
       "p_poll": 0.701,
       "p_blend": 0.744
     },
@@ -88,7 +88,7 @@
       "p_rating": 0.5,
       "p_market": 1,
       "poll_margin": 3.7,
-      "n_polls": 23,
+      "n_polls": 21,
       "p_poll": 0.733,
       "p_blend": 0.757
     },
@@ -99,7 +99,7 @@
       "p_rating": 0.5,
       "p_market": 1,
       "poll_margin": 2,
-      "n_polls": 12,
+      "n_polls": 10,
       "p_poll": 0.631,
       "p_blend": 0.715
     },
@@ -110,7 +110,7 @@
       "p_rating": 0.5,
       "p_market": 1,
       "poll_margin": -0,
-      "n_polls": 20,
+      "n_polls": 18,
       "p_poll": 0.498,
       "p_blend": 0.662
     },
@@ -120,14 +120,14 @@
       "rating": "**공화 수성, 리케츠 R+5.7**(382,401 대 338,741, 주무장관실 집계 — 원천은 비공식 표기 유지. AP 11/4 새벽 확정). **11/30 주 개표위 인증(4–1, 폴리 감사관 반대 — 본인도 민원이 '근거 없다'고 인정)**, 이의 기한 약 12/14 · 최종 등급 Cook Lean R / Sabato Lean R(피드 11/3)",
       "p_rating": 0.25,
       "poll_margin": -2.5,
-      "n_polls": 8,
+      "n_polls": 7,
       "p_poll": 0.336,
       "p_blend": 0.302
     },
     {
       "state": "KS",
       "defense": "R",
-      "rating": "**민주 탈환, 12/1 주 인증 — 해밀턴 51.17%, 마셜에 6만 표 이상 차**(약 D+5.4는 원천 자체 계산, 3후보 득표수는 미수집. 비공식 50.9–46.1을 대체) — 1932년 이후 첫 캔자스 민주 상원의원 · 최종 등급 Cook Toss-up / Sabato Lean D(피드 11/3)",
+      "rating": "**민주 탈환, 12/1 주 인증 — 해밀턴 51.17%, 마셜에 6만 표 이상 차**(약 D+5.4는 원천 자체 계산. Fox 집계 해밀턴 571,573 대 마셜 511,360 — 원천 12/13 상원 주간. 비공식 50.9–46.1을 대체) — 1932년 이후 첫 캔자스 민주 상원의원 · 최종 등급 Cook Toss-up / Sabato Lean D(피드 11/3)",
       "p_rating": 0.5,
       "p_market": 1,
       "poll_margin": 4,
