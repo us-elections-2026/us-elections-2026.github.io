@@ -1,8 +1,56 @@
 {
- "as_of": "2026-12-12",
+ "as_of": "2026-12-13",
  "source_label": "_NIS 상원 일일 브리핑(KR) — Cowork 예약 작업 산출물을 scripts/ingest_senate_daily.py가 그대로 추출",
  "provenance_note": "본문은 원천 마크다운을 자르지 않고 전재한다(요약·재서술 없음). 종결체는 원천대로 다체. 【수집 필요】 표기도 원천 그대로 남긴다 — 빈 칸을 추정으로 채우지 않는 규약과 같은 이유. 같은 날짜 재실행은 덮어쓴다.",
  "days": [
+  {
+   "date": "2026-12-13",
+   "source_file": "2026-12-13_site_KR.md",
+   "source_kind": "digest",
+   "chars": 10150,
+   "source_validation": {
+    "source_file": "2026-12-13_일일브리핑_KR.md",
+    "checks": [
+     "A 주 소절 1~9 순서",
+     "B [유세] 줄 11/11",
+     "E self-audit 블록 있음(항목 0)",
+     "F EN/KR 주 소절 11개 일치"
+    ],
+    "warnings": [
+     "C §5.1 지정 지역매체 링크 미확인(4/11): ['미시간', '메인', '아이오와', '캔자스']",
+     "D 조사 불릿에 기간/격차 누락 2/2: ['신규 상원 여론조사는 없다. 선거가 끝났다.', '우선 조사기관(NYT/Siena, Fox, Marist, AARP): 없음. 내부 조사: 없음.']",
+     "주목 기관이 원문에는 있는데 정리본에 없음: aarp, marist, siena — 원문 대조 필요"
+    ],
+    "missing_local_states": [
+     "미시간",
+     "메인",
+     "아이오와",
+     "캔자스"
+    ],
+    "status": "경고 있음"
+   },
+   "lead": "원문: senate_daily/2026-12-13_일일브리핑_KR.md · 정리 원칙: 원문에 없는 사실·수치·링크를 더하지 않는다.",
+   "summary": "- **오하이오 브라운 취임이 12/15(화)로 확정됐다.** 브라운 측이 Cleveland Plain Dealer에 밝혔고, 샤츠와 머리, 모레노 의원이 단상까지 안내한다([cleveland.com](https://www.cleveland.com/news/2026/12/brown-swearing-in-set-for-dec-15-moreno-agrees-to-escort-him.html?outputType=amp), 중도좌). 오늘 의석이 바뀐 곳은 없다.\n- 트럼프는 12/12 3월 19일까지의 임시예산안에 서명했고, 상원은 12/14(월) 복귀한다([Yahoo/AP](https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html)). 브라운이 취임하면 레임덕 상원은 **공화 52–48**이 된다.\n- **텍사스 탈라리코가 12/11 시카고 '민주주의 포럼'에서 오바마와 한 무대에 섰다.** 그는 \"다수당이 통치할 수 있어야 한다\"며 필리버스터 폐지 요구를 되풀이했다([Dallas Morning News](https://www.dallasnews.com/news/politics/article/james-talarico-calls-for-ending-senate-filibuster-22576734.php), 중도우; 제목과 요약문만 확인).\n- 캔자스 해밀턴은 12/9 민주당이 2028년에 \"중도파\"를 지명해야 한다고 말했다([Yahoo/ABC News](https://www.yahoo.com/news/politics/articles/kansas-sen-adam-hamilton-wants-215921833.html)). 같은 날 '기독교 민족주의'가 자신이 공유하는 미국상이 아니라고도 했다([KZRG](https://www.newstalkkzrg.com/2026/12/09/kansas-senator-elect-adam-hamilton-pushes-back-against-christian-nationalism/)).\n- **미결 사항 셋이 남았다.** 텍사스 개표 확정(12/7 기한)을 확인한 출처가 아직 없다([Texas SOS](https://electionresults.sos.state.tx.us/results.html)). 네브래스카 이의 제기 기간(~12/14)이 끝나 가지만 소송 보도는 없다([Nebraska Examiner via Yahoo](https://www.yahoo.com/news/politics/articles/nebraska-officials-certify-2026-general-201151729.html), 좌). 알래스카에 소송이 없다는 점도 공식 확인되지 않았다.\n- 알래스카 수사는 새 보도가 없다. 법무부는 인증 저지 소송을 취하한 뒤 수사로 방향을 틀었고, 알래스카 수사국(ABI)은 수사가 계속된다고 밝혔다([Democracy Docket](https://www.democracydocket.com/news-alerts/trump-administration-shifts-to-criminal-probe-in-alaska-after-lawsuit-to-block-senate-race-results-flopped/), 좌).",
+   "states": {
+    "GA": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료로 신규 상원 조사 없음).\n- **자금**: 없음\n- **로컬**: 이월: 오소프는 12/1 원내대표 선출 투표에서 기권했다([AJC](https://www.ajc.com/politics/2026/12/senate-leadership-vote-revives-questions-about-jon-ossoffs-future/), 중도좌) · 이월: 조지아주는 11/20 인증했다. 상원 인증 득표수는 【수집 필요】.\n- **주 함의**: 판단을 바꿀 새 정보는 없다. 남은 일은 인증 득표수 확보뿐이다.",
+    "MI": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료로 신규 상원 조사 없음).\n- **자금**: 없음\n- **로컬**: 이월: 엘사예드는 12/8 AOC의 2028년 상원 출마를 환영하는 글을 올렸다([TNR](https://newrepublic.com/post/218794/aoc-senate-mainstream-democrats), 좌) · 이월: 엘사예드 2,521,908(52.56%) – 로저스 2,180,444(45.44%), 100% 개표([Fox News](https://www.foxnews.com/elections/2026/midterm-results/senate)). 미시간주는 11/23 인증했다([Detroit Free Press via Yahoo](https://www.yahoo.com/news/politics/articles/state-canvassers-certify-michigan-election-162158487.html), 중도좌).\n- **주 함의**: 결과는 인증으로 확정됐다. 새 변수는 없다.",
+    "NH": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료로 신규 상원 조사 없음).\n- **자금**: 없음\n- **로컬**: 이월: 격차는 여전히 부분 집계로, AP 기준 11/3 오후 9시 50분 파파스 57% – 수누누 40%다([NH Bulletin](https://newhampshirebulletin.com/2026/11/03/pappas-defeats-sununu-in-pivotal-u-s-senate-race/), 좌). 인증 득표수는 【수집 필요】 · 이월: 파파스의 원내대표 투표 내용은 공개되지 않았다([NHPR](https://www.nhpr.org/nh-news/2026-11-16/hassan-and-pappas-newhampshire-senate-majority-leader-schumer-vanhollen), 중도좌).\n- **주 함의**: 새 정보는 없다. 인증 득표수가 비어 있다.",
+    "ME": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료로 신규 상원 조사 없음).\n- **자금**: 없음\n- **로컬**: 이월: AOC 관련 항목([TNR](https://newrepublic.com/post/218794/aoc-senate-mainstream-democrats), 좌) · 이월: 11/23 인증, **잭슨 379,629, 콜린스 338,596**([Maine Morning Star via Yahoo](https://www.yahoo.com/news/politics/articles/certified-election-results-affirm-record-220009744.html), 좌).\n- **주 함의**: 인증이 끝났고 변동은 없다.",
+    "NC": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료로 신규 상원 조사 없음).\n- **자금**: 없음\n- **로컬**: 이월: 쿠퍼의 원내대표 투표 내용은 여전히 공개되지 않았다([Carolina Journal](https://www.carolinajournal.com/coopers-senate-leadership-vote-undisclosed-as-schumer-wins/), 중도우) · 이월: 주 선관위(NCSBE)는 11/24 인증했다. 쿠퍼 58.8% – 와틀리 39.1%, 99% 개표([NPR](https://apps.npr.org/2026-election-results/senate.html)). 인증 득표수는 【수집 필요】.\n- **주 함의**: 새 정보는 없다. 인증 득표수가 비어 있다.",
+    "TX": "- ['The majority should be able to govern': Talarico calls for ending Senate filibuster](https://www.dallasnews.com/news/politics/article/james-talarico-calls-for-ending-senate-filibuster-22576734.php) (Dallas Morning News, 중도우, 12/11) — 탈라리코 당선인은 시카고 오바마 재단 '민주주의 포럼'에서 오바마와 패널 토론을 했다. 그는 공화당 보안관과 국경 정책을 만든 일을 초당적 협력의 예로 들면서도 필리버스터 폐지를 지지했다. 본문 열람이 차단돼 제목과 요약문에 근거한다.\n- **여론조사**: 없음(선거 종료로 신규 상원 조사 없음).\n- **자금**: 없음\n- **로컬**: 이월: 개표 확정(12/7 기한)은 여전히 미확인이다. 국무장관실 페이지는 탈라리코 5,444,982 – 팩스턴 4,249,373 – 테드 브라운(자유당) 190,237을 보여줬다([Texas SOS](https://electionresults.sos.state.tx.us/results.html)). Fox News는 탈라리코 5,469,631로 표시하며 차이의 이유는 확인되지 않았다 · 이월: 위험제한감사 결과는 당선 결과를 뒷받침했다([Texas SOS](https://www.sos.state.tx.us/elections/laws/risk-limiting-audit-nov-3-2026-elec.shtml)).\n- **주 함의**: 당선 결과는 감사로 뒷받침됐고 판단은 바뀌지 않는다. 개표 확정 공지 확인이 남았다.",
+    "OH": "- [Brown swearing-in set for Dec. 15; Moreno agrees to escort him](https://www.cleveland.com/news/2026/12/brown-swearing-in-set-for-dec-15-moreno-agrees-to-escort-him.html?outputType=amp) (Cleveland Plain Dealer, 중도좌, 12/9) — 브라운 측이 12월 15일 취임 선서를 확인했다. 샤츠와 머리, 모레노 의원이 단상 안내 부탁을 모두 수락했다([Political Wire](https://politicalwire.com/2026/12/10/moreno-to-escort-sherrod-brown-at-senate-swearing-in)). Roll Call(12/11)도 허스테드의 임명 임기가 끝나는 화요일에 브라운이 취임한다고 보도했다([Roll Call](https://rollcall.com/2026/12/11/senators-governor-appointments-klobuchar-blackburn-tuberville)). 선서 시각은 보도되지 않았다.\n- **여론조사**: 없음(선거 종료로 신규 상원 조사 없음).\n- **자금**: 없음\n- **로컬**: 트럼프는 12/12 임시예산안에 서명했고 상원은 12/14(월) 오후 3시 복귀한다([Yahoo/AP](https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html)). 상원 최종 표결 결과는 확보하지 못했다 · 이월: 모레노와 브라운은 \"대화한 적이 없다\"([Washington Examiner](https://www.washingtonexaminer.com/news/senate/4825716/bernie-moreno-sherrod-brown-grudge-split-delegations/), 우; [WOSU](https://www.wosu.org/2026-12-07/ohios-new-delegation-in-the-us-senate-hasnt-yet-broken-any-ice), 중립) · 이월: 오하이오주는 12/4 인증했다.\n- **주 함의**: '예정'이던 취임이 확정으로 바뀌었다. 원문은 이 취임이 레임덕 막바지 며칠(공화 52–48)에만 영향을 준다고 본다.",
+    "AK": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료로 신규 상원 조사 없음).\n- **자금**: 없음\n- **로컬**: 이월: 선거 소송 기한(12/3)이 지났지만 소송 제기 보도는 없다. 공식 출처로는 확인되지 않았다 · 이월: 설리번은 11/24 패배를 인정했다([ADN](https://www.adn.com/politics/2026/11/24/sen-dan-sullivan-concedes-alaskas-us-senate-race-to-mary-peltola/), 중립) · 이월: 법무부 수사는 새 보도가 없다. Fox News는 11/18 법무부가 소환장 200건 이상을 발부했다고 보도했다([Fox News](https://foxnews.com/politics/hundreds-subpoenas-fly-doj-decoy-dan-probe-democrat-peltola-declared-winner-alaska)). 펠톨라 측과 DSCC는 관여를 부인한다 · 이월: 11/23 인증, 펠톨라 144,583(50.1%), 설리번 132,022([ADN](https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/)).\n- **주 함의**: 원문은 수사가 인증 결과에 영향이 없다고 본다. 소송이 없다는 점의 공식 확인만 남았다.",
+    "IA": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료로 신규 상원 조사 없음).\n- **자금**: 없음\n- **로컬**: 이월: 투렉은 그래슬리 의원과 만나 회동이 \"훌륭했다\"고 말했다([The National Desk via KUTV](https://kutv.com/news/nation-world/iowa-prepares-for-purple-senate-representation-democrat-josh-turek-republican-chuck-grassley-congress-rrt)) · 이월: 11/24 인증, 투렉 688,613, 힌슨 631,276, 랜 41,829([KCCI](https://www.kcci.com/article/iowa-certifies-november-election-results-with-higher-voter-turnout/74522089)).\n- **주 함의**: 인증이 끝났고 새 변수는 없다.",
+    "NE": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료로 신규 상원 조사 없음).\n- **자금**: 없음\n- **로컬**: 이월: 이의 제기 기간은 12/14께까지이고 소송 보도는 없다([Nebraska Examiner via Yahoo](https://www.yahoo.com/news/politics/articles/nebraska-officials-certify-2026-general-201151729.html), 좌) · 이월: 11/30 선관위가 4–1로 인증했다. 리케츠 382,401, 오스본 338,741([Nebraska Public Media](https://nebraskapublicmedia.org/en/news/news-articles/board-votes-4-1-to-certify-election-results/), 중도좌).\n- **주 함의**: 이 의석은 공화당으로 집계한다. 다음 회차에서 소송 없이 기간이 끝났는지 확인해야 한다.",
+    "KS": "- [New Kansas Sen. Adam Hamilton wants Dems to nominate 'centrist' in 2028](https://www.yahoo.com/news/politics/articles/kansas-sen-adam-hamilton-wants-215921833.html) (ABC News via Yahoo, 12/9) — 해밀턴은 2028년 민주당 후보가 \"중도에서 이끌며\" 좌우를 아울러야 한다고 말했다. 자신은 트럼프 지지 유권자를 포함해 \"기본적 품위\"에 호소해 이겼다고 했다.\n- [Kansas senator-elect Adam Hamilton pushes back against 'Christian nationalism'](https://www.newstalkkzrg.com/2026/12/09/kansas-senator-elect-adam-hamilton-pushes-back-against-christian-nationalism/) (KZRG, 12/9) — 그는 기자들에게 그 운동이 그리는 미국상은 \"내가 공유하는 그림이 아니다\"라고 말했다. 같은 간담회를 States Newsroom도 보도했다([News From the States](https://newsfromthestates.com/article/newly-elected-adam-hamilton-kansas-seeks-some-positive-change-us-senate), 좌).\n- **여론조사**: 없음(선거 종료로 신규 상원 조사 없음).\n- **자금**: 없음\n- **로컬**: The Sentinel(우)의 반응은 찾지 못했다 · 이월: 12/1 인증, 해밀턴 51.17%([Kansas Reflector via KMUW](https://www.kmuw.org/government/2026-12-02/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals), 좌). 그레이엄(자유당) 득표율은 【수집 필요】.\n- **주 함의**: 결과는 인증으로 확정됐다. 새 소식은 당선인의 노선 발언뿐이고 의석 판단에는 영향이 없다."
+   },
+   "extras": [],
+   "polls": "이번 회차 신규 본선 조사 없음.",
+   "watch": "- 12/14(월) 오후 3시 상원 복귀와 임시예산안 최종 표결 결과 확인\n- 12/15(화) 브라운 취임 선서와 선서 시각\n- 네브래스카 이의 제기 기간(12/14께) 종료와 소송 여부\n- 텍사스 개표 확정 공지 확인과 국무장관실, Fox News 득표수 차이\n- 알래스카 소송 미제기의 공식 확인과 수사 관련 새 보도",
+   "gaps": "",
+   "national_money": "- 없음",
+   "national_legal": "- 알래스카에서 법무부는 11/19께 인증 저지 소송을 '실익 없음'을 이유로 취하하고 수사로 방향을 틀었다. 알래스카 수사국(ABI)은 수사가 계속된다고 밝혔다([Democracy Docket](https://www.democracydocket.com/news-alerts/trump-administration-shifts-to-criminal-probe-in-alaska-after-lawsuit-to-block-senate-race-results-flopped/), 좌). 선거 소송 기한(12/3)이 지났지만 소송 제기 보도는 없다.\n- 네브래스카 상원 선거 결과에 대한 이의 제기 기간은 12/14께까지이며 소송 보도는 없다([Nebraska Examiner via Yahoo](https://www.yahoo.com/news/politics/articles/nebraska-officials-certify-2026-general-201151729.html), 좌).\n- 텍사스 개표 확정 기한(12/7)이 지났으나 국무장관실 공지를 찾지 못했다. 위험제한감사는 당선 결과를 뒷받침했다([Texas SOS](https://www.sos.state.tx.us/elections/laws/risk-limiting-audit-nov-3-2026-elec.shtml))."
+  },
   {
    "date": "2026-12-12",
    "source_file": "2026-12-12_site_KR.md",
