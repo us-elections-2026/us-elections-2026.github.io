@@ -33,3 +33,6 @@ data/governor_polls_candidates.csv
 data/votehub_senate_polls.json
 data/senate_polls_candidates_votehub.csv
 /status.json
+
+# FEC 수집이 바꿔치기 전에 쓰는 임시 파일(강제 종료 때만 남는다)
+data/fec_*.json.tmp

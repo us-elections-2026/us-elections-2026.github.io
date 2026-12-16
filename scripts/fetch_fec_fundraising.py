@@ -20,6 +20,9 @@ import urllib.parse
 import urllib.request
 from datetime import date
 
+sys.path.insert(0, os.path.dirname(__file__))
+import fec_store  # noqa: E402
+
 STATES = ["GA", "MI", "NH", "ME", "NC", "TX", "OH", "AK", "IA", "NE", "KS"]  # 감시 9주 (IA 2026-08-08 편입)
 API = "https://api.open.fec.gov/v1/candidates/totals/"
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "fec_fundraising.json")
@@ -33,10 +36,14 @@ def fetch_state(state: str, key: str):
     })
     try:
         with urllib.request.urlopen(f"{API}?{q}", timeout=30) as r:
-            res = json.load(r)["results"]
+            res = fec_store.results(json.load(r), "receipts")
+        return parse_rows(res)
     except Exception as e:  # noqa: BLE001
         print(f"[warn] {state}: {e}", file=sys.stderr)
         return None
+
+
+def parse_rows(res):
     rows = []
     for c in res:
         if not c.get("receipts"):
@@ -71,15 +78,20 @@ def main() -> int:
         "provenance_note": "coverage_end가 분기 마감일. 슈퍼팩 외부지출은 별도(independent expenditures) — 이 파일에 미포함.",
         "states": {},
     }
-    ok = 0
+    prev = fec_store.load_previous(OUT, "states")
+    ok, kept, missing = 0, [], []
     for st in STATES:
         rows = fetch_state(st, key)
-        out["states"][st] = rows  # 실패 시 null 그대로 — 추정 금지
-        ok += rows is not None
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2)
-    print(f"wrote {os.path.normpath(OUT)} ({ok}/{len(STATES)} states)")
-    return 0 if ok else 1
+        if rows is None:  # 실패 → 직전 값 유지(직전 값도 없으면 null — 추정 금지)
+            rows = prev["states"].get(st)
+            (missing if rows is None else kept).append(st)
+        else:
+            ok += 1
+        out["states"][st] = rows
+    rc = fec_store.save(OUT, out, prev, kept, missing, ok, indent=2)
+    if rc == 0:
+        print(f"wrote {os.path.normpath(OUT)} ({ok}/{len(STATES)} states)")
+    return rc
 
 
 if __name__ == "__main__":

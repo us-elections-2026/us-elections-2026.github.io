@@ -14,7 +14,7 @@ fetch_fec_fundraising.py(후보 계좌)의 짝. 기사가 전하는 '예약'과 
     통지는 그 위원회의 마지막 정기 보고 지출일 이후 것만 더한다(근사 — FEC도 같은 원칙으로 안내).
   - 정정 전 원본(most_recent=false)·메모 항목(memo_code=X)은 뺀다.
   - 집계: 위원회×후보×지지/반대. 주 요약은 '민주 우호'(민주 지지+공화 반대) 대 '공화 우호'.
-표준 라이브러리만 사용. 실패한 주는 null — 추정으로 채우지 않는다.
+표준 라이브러리만 사용. 실패한 주는 직전 값을 유지하고, 직전 값도 없으면 null — 추정으로 채우지 않는다.
 """
 from __future__ import annotations  # 호스트 python3(3.9)의 `X | None` 힌트 호환
 import json
@@ -24,6 +24,9 @@ import urllib.parse
 import urllib.request
 from collections import defaultdict
 from datetime import date
+
+sys.path.insert(0, os.path.dirname(__file__))
+import fec_store  # noqa: E402
 
 STATES = ["GA", "MI", "NH", "ME", "NC", "TX", "OH", "AK", "IA", "NE", "KS"]
 # candidate_party가 빈 신고(CLF 등 일부 위원회는 후보 ID·정당 없이 이름만 적는다 — 2026-10-09 실측)를
@@ -59,12 +62,13 @@ def fetch_rows(state: str, key: str) -> list[dict] | None:
         try:
             with urllib.request.urlopen(f"{API}?{urllib.parse.urlencode(q)}", timeout=60) as r:
                 d = json.load(r)
+            page = fec_store.results(d, "expenditure_amount", first_page=not rows)
+            li = (d.get("pagination") or {}).get("last_indexes") or {}
         except Exception as e:  # noqa: BLE001
             print(f"[warn] {state}: {e}", file=sys.stderr)
             return None
-        rows += d["results"]
-        li = d.get("pagination", {}).get("last_indexes") or {}
-        if not d["results"] or not li.get("last_index"):
+        rows += page
+        if not page or not li.get("last_index"):
             break
         last = {"last_index": li["last_index"], "last_expenditure_date": li.get("last_expenditure_date")}
     return rows
@@ -138,28 +142,37 @@ def main() -> int:
         "states": {}, "committees": [],
     }
     by_comm = defaultdict(lambda: {"total": 0.0, "by_state": {}})
-    ok = 0
+    prev = fec_store.load_previous(OUT, "states")
+    ok, kept, missing = 0, [], []
     for st in STATES:
         rows = fetch_rows(st, key)
-        if rows is None:
-            out["states"][st] = None
-            continue
-        agg = aggregate(rows, st)
+        agg = None
+        if rows is not None:
+            try:
+                agg = aggregate(rows, st)
+                ok += 1
+            except Exception as e:  # noqa: BLE001 — 값 형식이 깨진 응답도 취득 실패로 본다
+                print(f"[warn] {st}: 집계 실패 {e!r}", file=sys.stderr)
+        fresh = agg is not None
+        if not fresh:  # 실패 → 직전 값 유지(위원회 합계도 이 값으로 계산)
+            agg = prev["states"].get(st)
+            (missing if agg is None else kept).append(st)
         out["states"][st] = agg
-        ok += 1
+        if agg is None:
+            continue
         for a in agg["rows"]:
             c = by_comm[a["committee_id"]]
             c["name"] = a["committee"]; c["total"] += a["total"]
             s = c["by_state"].setdefault(st, {"D": 0.0, "R": 0.0})
             if a["side"]: s[a["side"]] = round(s[a["side"]] + a["total"], 2)
-        print(f"[ie] {st}: 행 {agg['n_rows']} · 민주 우호 {agg['pro_D']}M · 공화 우호 {agg['pro_R']}M · 최근 {agg['last_date']}")
+        if fresh: print(f"[ie] {st}: 행 {agg['n_rows']} · 민주 우호 {agg['pro_D']}M · 공화 우호 {agg['pro_R']}M · 최근 {agg['last_date']}")
     out["committees"] = sorted(
         ({"committee_id": k, "name": v["name"], "total": round(v["total"], 2), "by_state": v["by_state"]} for k, v in by_comm.items()),
         key=lambda c: -c["total"])[:40]
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=1)
-    print(f"wrote {os.path.normpath(OUT)} ({ok}/{len(STATES)} states)")
-    return 0 if ok else 1
+    rc = fec_store.save(OUT, out, prev, kept, missing, ok, indent=1)
+    if rc == 0:
+        print(f"wrote {os.path.normpath(OUT)} ({ok}/{len(STATES)} states)")
+    return rc
 
 
 if __name__ == "__main__":

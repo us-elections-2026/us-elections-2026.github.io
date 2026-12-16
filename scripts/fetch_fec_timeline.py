@@ -18,6 +18,7 @@ from collections import defaultdict
 from datetime import date, timedelta
 
 sys.path.insert(0, os.path.dirname(__file__))
+import fec_store  # noqa: E402
 from fetch_fec_independent_expenditures import fetch_rows, STATES  # noqa: E402
 
 API = "https://api.open.fec.gov/v1"
@@ -56,7 +57,7 @@ def receipts_steps(cid, key):
         return []
     d = get("/reports/house-senate/", key, candidate_id=cid, cycle=2026, is_amended="false", per_page=100, sort="coverage_end_date")
     steps, cum = [], 0.0
-    for r in sorted(d["results"], key=lambda r: r.get("coverage_end_date") or ""):
+    for r in sorted(fec_store.results(d, "total_receipts_period"), key=lambda r: r.get("coverage_end_date") or ""):
         if not r.get("coverage_end_date"):
             continue
         cum += float(r.get("total_receipts_period") or 0)
@@ -102,10 +103,10 @@ def main() -> int:
            "provenance_note": "후보 계단선은 2025-01-01 이후 정기 보고 합계라 현직 상원의원의 2021~24년 모금은 빠진다(펀드레이징 탭의 사이클 누적과 다름). 보고 마감일에만 오르며 마지막 보고 이후는 평평하다(3분기 보고 10/15). "
                               "독립지출은 신고된 집행만(광고 예약 아님). 민주 측 합계 = D 후보 누적 모금 + 민주 우호 독립지출.",
            "weeks": [w.isoformat() for w in weeks], "states": {}}
-    for st in STATES:
+    def build(st) -> bool:
         rows = fetch_rows(st, key)
         if rows is None:
-            out["states"][st] = None; continue
+            return False
         ie = ie_daily(rows)
         rec = {}
         for side in ("D", "R"):
@@ -128,10 +129,27 @@ def main() -> int:
                              **series}
         print(f"[timeline] {st}: D {series['total_D'][-1]}M (후보 {series['cand_D'][-1]} + IE {series['ie_D'][-1]}) · "
               f"R {series['total_R'][-1]}M (후보 {series['cand_R'][-1]} + IE {series['ie_R'][-1]})")
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False)
-    print(f"wrote {os.path.normpath(OUT)} — {len(weeks)}주")
-    return 0
+        return True
+
+    prev = fec_store.load_previous(OUT, "states")
+    ok, kept, missing = 0, [], []
+    for st in STATES:
+        try:
+            done = build(st)
+        except Exception as e:  # noqa: BLE001 — 후보 보고 취득·형식 오류
+            print(f"[warn] {st}: {e}", file=sys.stderr)
+            done = False
+        if done:
+            ok += 1
+            continue
+        # 실패 → 그 주 전체를 직전 값으로(계열 길이도 직전 주까지라 그래프 선이 거기서 끝난다)
+        old = prev["states"].get(st)
+        out["states"][st] = old
+        (missing if old is None else kept).append(st)
+    rc = fec_store.save(OUT, out, prev, kept, missing, ok)
+    if rc == 0:
+        print(f"wrote {os.path.normpath(OUT)} — {len(weeks)}주 ({ok}/{len(STATES)} states)")
+    return rc
 
 
 if __name__ == "__main__":

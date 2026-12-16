@@ -14,6 +14,7 @@ import urllib.request
 from datetime import date
 
 sys.path.insert(0, os.path.dirname(__file__))
+import fec_store  # noqa: E402
 from fetch_fec_independent_expenditures import aggregate  # noqa: E402  (같은 집계 규칙)
 
 DISTRICTS = [("NY", "17"), ("PA", "01")]
@@ -31,7 +32,7 @@ def totals(st, dist, key):
     d = get("/candidates/totals/", key, office="H", state=st, district=dist, cycle=2026, election_year=2026,
             sort="-receipts", per_page=20, is_active_candidate="true")
     rows = []
-    for c in d["results"]:
+    for c in fec_store.results(d, "receipts"):
         if not c.get("receipts"):
             continue
         coh = c.get("cash_on_hand_end_period")
@@ -48,9 +49,10 @@ def sched_e(st, dist, key):
     for _ in range(30):
         d = get("/schedules/schedule_e/", key, cycle=2026, candidate_office="H", candidate_office_state=st,
                 candidate_office_district=dist, per_page=100, sort="-expenditure_date", **last)
-        rows += d["results"]
-        li = d.get("pagination", {}).get("last_indexes") or {}
-        if not d["results"] or not li.get("last_index"):
+        page = fec_store.results(d, "expenditure_amount", first_page=not rows)
+        rows += page
+        li = (d.get("pagination") or {}).get("last_indexes") or {}
+        if not page or not li.get("last_index"):
             break
         last = {"last_index": li["last_index"], "last_expenditure_date": li.get("last_expenditure_date")}
     return aggregate(rows)
@@ -62,21 +64,24 @@ def main() -> int:
            "source_label": "FEC (api.open.fec.gov) — 후보 분기 보고 + Schedule E 독립지출(본선), 단위 $M",
            "provenance_note": "candidates 는 사이클 누적 모금·현금(coverage_end 기준). ie 는 상원 독립지출 파일과 같은 규칙(정기 보고 + 이후 통지, 예비선거 제외).",
            "districts": {}}
-    ok = 0
+    prev = fec_store.load_previous(OUT, "districts")
+    ok, kept, missing = 0, [], []
     for st, dist in DISTRICTS:
         k = f"{st}-{dist}"
+        old = prev["districts"].get(k)
         try:
             out["districts"][k] = {"candidates": totals(st, dist, key), "ie": sched_e(st, dist, key)}
             ok += 1
             ie = out["districts"][k]["ie"]
             print(f"[house] {k}: 후보 {len(out['districts'][k]['candidates'])} · IE 민주 우호 {ie['pro_D']}M · 공화 우호 {ie['pro_R']}M · 최근 {ie['last_date']}")
-        except Exception as e:  # noqa: BLE001
+        except Exception as e:  # noqa: BLE001 — 실패하면 지역구 단위로 직전 값 유지(모금과 독립지출의 시점을 섞지 않는다)
             print(f"[warn] {k}: {e}", file=sys.stderr)
-            out["districts"][k] = None
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=1)
-    print(f"wrote {os.path.normpath(OUT)} ({ok}/{len(DISTRICTS)})")
-    return 0 if ok else 1
+            out["districts"][k] = old
+            (missing if old is None else kept).append(k)
+    rc = fec_store.save(OUT, out, prev, kept, missing, ok, indent=1)
+    if rc == 0:
+        print(f"wrote {os.path.normpath(OUT)} ({ok}/{len(DISTRICTS)})")
+    return rc
 
 
 if __name__ == "__main__":
