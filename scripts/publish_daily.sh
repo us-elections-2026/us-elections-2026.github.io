@@ -212,7 +212,10 @@ Rscript scripts/validate_data.R || { step "✗ 데이터 검증 실패 — 발�
 # 3) 렌더 — 하드 게이트. 일일 로그는 states/ 9쪽 + dashboard 에만 실리지만,
 #    CI가 전체를 다시 렌더하므로 로컬도 전체를 돌려 깨진 곳이 없는지 본다.
 step "전체 렌더(quarto render) — 로컬 기준 약 70초"
-quarto render || { step "✗ 렌더 실패 — 발행 중단"; exit 1; }
+#    Dropbox 밖 임시 클론에서 렌더한다(render_gate.sh). 단독 실행은 아래 §4가 커밋하는 네 파일의 변경만 얹고,
+#    NO_COMMIT이면 주간 발행이 작업 트리째 커밋하므로 커밋 전 변경을 모두 얹는다.
+if [ "${NO_COMMIT:-0}" = "1" ]; then scripts/render_gate.sh
+else scripts/render_gate.sh "$LOG" "$POLLS" "$LEDGER" "$TRACKER"; fi || { step "✗ 렌더 실패 — 발행 중단"; exit 1; }
 fi
 
 if [ "${NO_COMMIT:-0}" = "1" ]; then

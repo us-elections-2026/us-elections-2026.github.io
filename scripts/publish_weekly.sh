@@ -110,28 +110,9 @@ echo "[weekly] 데이터 검증(validate_data.R)"
 Rscript scripts/validate_data.R || { echo "[weekly] 데이터 검증 실패 — 발행 중단"; exit 1; }
 
 # 4) 전체 렌더 — 하드 게이트(깨지면 발행 안 함)
-#    Dropbox(CloudStorage) 안에서는 quarto가 resources를 복사하다 PermissionDenied로 멈춘 적이 있다
-#    (2026-12-14, data/pollster_series.json). 그래서 Dropbox 밖 임시 클론에서 렌더한다.
-#    클론은 HEAD만 담으므로 커밋 전 변경(수정·삭제·추적 안 된 새 파일)을 그 위에 덮는다.
-#    gitignore 대상은 옮기지 않는다 — 렌더에 쓰이지 않고(CI도 없이 렌더한다) 커밋되지도 않는다.
-#    _site/·status.json도 클론 안에만 생기고 함께 지워진다.
+#    Dropbox 밖 임시 클론에 커밋 전 변경을 모두 얹어 렌더한다(이유와 방식은 render_gate.sh).
 echo "[weekly] 전체 렌더(quarto render) — 임시 클론"
-RENDER_TMP="$(mktemp -d "${TMPDIR:-/tmp}/us-elections-render.XXXXXX")" || { echo "[weekly] 임시 폴더 생성 실패 — 발행 중단"; exit 1; }
-trap 'rm -rf "$RENDER_TMP"' EXIT
-trap 'exit 129' HUP; trap 'exit 130' INT; trap 'exit 143' TERM
-# --shared: 객체를 복사하거나 하드링크하지 않고 원래 저장소의 것을 읽기만 한다.
-git clone -q --shared "$PWD" "$RENDER_TMP/repo" \
-  && git diff --name-only --no-renames -z HEAD > "$RENDER_TMP/changed" \
-  && git ls-files --others --exclude-standard -z >> "$RENDER_TMP/changed" \
-  || { echo "[weekly] 임시 클론 준비 실패 — 발행 중단"; exit 1; }
-while IFS= read -r -d '' f; do
-  dst="$RENDER_TMP/repo/$f"
-  if [ -f "$f" ] || [ -L "$f" ]; then mkdir -p "$(dirname "$dst")" && cp -pP "$f" "$dst"
-  else rm -f "$dst"; fi || { echo "[weekly] 임시 클론에 변경 반영 실패: $f — 발행 중단"; exit 1; }
-done < "$RENDER_TMP/changed"
-echo "[weekly] 커밋 전 변경 $(tr -cd '\0' < "$RENDER_TMP/changed" | wc -c | tr -d ' ')건을 클론에 반영"
-(cd "$RENDER_TMP/repo" && quarto render) || { echo "[weekly] 렌더 실패 — 발행 중단"; exit 1; }
-rm -rf "$RENDER_TMP"; trap - EXIT HUP INT TERM
+scripts/render_gate.sh || { echo "[weekly] 렌더 실패 — 발행 중단"; exit 1; }
 
 # 4.5) 주간 스냅샷 — 검증·렌더를 통과한 상태만 data/history/<날짜>/에 보관.
 #      편집 3원칙 ②(delta 추적)의 "지난 값"이 여기서 나온다. 다음 §5의 git add data/ 에 포함돼
