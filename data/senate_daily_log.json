@@ -1,8 +1,56 @@
 {
- "as_of": "2026-12-18",
+ "as_of": "2026-12-19",
  "source_label": "_NIS 상원 일일 브리핑(KR) — Cowork 예약 작업 산출물을 scripts/ingest_senate_daily.py가 그대로 추출",
  "provenance_note": "본문은 원천 마크다운을 자르지 않고 전재한다(요약·재서술 없음). 종결체는 원천대로 다체. 【수집 필요】 표기도 원천 그대로 남긴다 — 빈 칸을 추정으로 채우지 않는 규약과 같은 이유. 같은 날짜 재실행은 덮어쓴다.",
  "days": [
+  {
+   "date": "2026-12-19",
+   "source_file": "2026-12-19_site_KR.md",
+   "source_kind": "digest",
+   "chars": 9208,
+   "source_validation": {
+    "source_file": "2026-12-19_일일브리핑_KR.md",
+    "checks": [
+     "A 주 소절 1~9 순서",
+     "B [유세] 줄 11/11",
+     "E self-audit 블록 있음(항목 0)",
+     "F EN/KR 주 소절 11개 일치"
+    ],
+    "warnings": [
+     "C §5.1 지정 지역매체 링크 미확인(5/11): ['미시간', '오하이오', '텍사스', '아이오와', '캔자스']",
+     "D 조사 불릿에 기간/격차 누락 2/2: ['신규 상원 여론조사 없음(선거 종료).', '특별 추적 조사기관(NYT/Siena·Fox·Marist·AARP): 없음. 내부 조사: 없음.']"
+    ],
+    "missing_local_states": [
+     "미시간",
+     "오하이오",
+     "텍사스",
+     "아이오와",
+     "캔자스"
+    ],
+    "status": "경고 있음"
+   },
+   "lead": "원문: senate_daily/2026-12-19_일일브리핑_KR.md · 정리 원칙: 원문에 없는 사실·수치·링크를 더하지 않는다.",
+   "summary": "- **텍사스, 교황 면담 뒤 탈라리코 비판 확대.** 12/13 설교의 \"ICE가 성가족을 구금할 것\" 발언 이후 교황 레오 14세와 찍은 사진이 2차 비판을 불렀다. 올슨 포트워스 주교와 Texas Alliance for Life가 비판에 가세했고, 탈라리코의 대응은 보도되지 않았다 ([Newsweek via Yahoo](https://www.yahoo.com/news/politics/articles/james-talarico-blasted-pope-meeting-201822019.html)).\n- **텍사스, 앞선 반응도 출처 확보.** 릭 스콧 의원(공화·플로리다)과 칩 로이 하원의원(공화·텍사스)은 비판했고, 도밍고 가르시아 LULAC 회장은 옹호했다 ([News 4 San Antonio](https://news4sanantonio.com/news/local/talarico-calls-holy-family-refugees-and-immigrants-draws-criticism-support); [Washington Post](https://www.washingtonpost.com/politics/2026/12/16/sen-elect-talarico-revives-an-old-debate-was-jesus-an-immigrant/)).\n- **알래스카, 연방 수사 진행 여부를 1차 언론으로 확인.** 뉴욕타임스는 주 수사 종결 기사에서 \"A federal criminal investigation continues\"라고 명시했다. 법무부는 여전히 공식 언급이 없다 ([NYT via Philadelphia Inquirer](https://inquirer.com/politics/election/alaska-senate-investigation-closed-dan-sullivan-peltola-trump-20261216.html)).\n- **알래스카, 주 수사는 발표 약 한 달 전에 사실상 중단.** 정보공개청구 기록에 따르면 ABI는 FBI 요원들과의 \"final collaboration\" 회의를 끝으로 수사를 \"suspended pending new developments or leads\" 상태로 두었다 ([Alaska's News Source](https://www.alaskasnewssource.com/2026/12/16/investigation-into-alaskas-us-senate-race-closes/)).\n- **상원, 5년 농업법안 88–9로 통과(12/18).** 터렉 당선인(민주·아이오와)이 공약한 연중 E15 허용이 담겼다. 터렉은 아직 취임 전이라 표결권이 없었다 ([Farm Progress](https://www.farmprogress.com/farm-policy/senate-passes-farm-bill-88-9)).\n- **나머지 주는 조용하다.** GA, MI, ME, NC, OH, NH, NE, KS는 24시간 내 새 소식이 없었다. 가장 최근의 이월 소식은 메인 잭슨 당선인의 참모진 발표(12/16)다 ([Bangor Daily News](https://www.bangordailynews.com/2026/12/16/politics/washington/maine-troy-jackson-senate-staff/)).",
+   "states": {
+    "GA": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료)\n- **자금**: 없음\n- **로컬**: 이월: 오소프, 12/1 원내대표 선출 표결에서 기권 ([AJC](https://www.ajc.com/politics/2026/12/senate-leadership-vote-revives-questions-about-jon-ossoffs-future/), 중도좌) · 11/20 인증, 상원 인증 득표수 【수집 필요】\n- **주 함의**: 24시간과 7일 범위 모두 신규 사안이 없어 판단은 그대로다.",
+    "MI": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료)\n- **자금**: 없음\n- **로컬**: 가장 최근 엘사예드 보도는 12/3 미시간농민연합 방문 때 나온 보건·농업 우선과제 인터뷰로, 수집 범위 밖이다 ([Michigan Advance/States Newsroom via News From The States](https://www.newsfromthestates.com/node/440916), 좌) · 이월: 엘사예드 52.56% – 로저스 45.44%, 11/23 인증 ([Detroit Free Press via Yahoo](https://www.yahoo.com/news/politics/articles/state-canvassers-certify-michigan-election-162158487.html), 중도좌)\n- **주 함의**: 신규 사안이 없어 판단은 그대로다.",
+    "NH": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료)\n- **자금**: 없음\n- **로컬**: 이월: 파파스 55.93% – 스누누 42.17% ([Fox News](https://www.foxnews.com/elections/2026/midterm-results/senate)) · 이월: 파파스의 원내대표 표결은 비공개 ([NHPR](https://www.nhpr.org/nh-news/2026-11-16/hassan-and-pappas-newhampshire-senate-majority-leader-schumer-vanhollen), 중도좌, 공영) · 인증 득표수 【수집 필요】\n- **주 함의**: 신규 사안이 없어 판단은 그대로다.",
+    "ME": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료)\n- **자금**: 없음\n- **로컬**: 이월(12/16): 잭슨이 상원 참모진을 발표했고 비서실장은 케일라 밴위어링엔이다 ([Bangor Daily News](https://www.bangordailynews.com/2026/12/16/politics/washington/maine-troy-jackson-senate-staff/)) · 이월: 11/23 인증, 잭슨 379,629 – 콜린스 338,596 ([Maine Morning Star via Yahoo](https://www.yahoo.com/news/politics/articles/certified-election-results-affirm-record-220009744.html), 좌)\n- **주 함의**: 당선인의 취임 준비 외에는 신규 사안이 없어 판단은 그대로다.",
+    "NC": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료)\n- **자금**: 없음\n- **로컬**: 이월: 쿠퍼, 코디 킨슬리를 비서실장으로 지명(11/19, [WECT](https://www.wect.com/2026/11/19/senator-elect-roy-cooper-announces-new-leadership-team/)) · 이월: 틸리스 고별연설 12/9 ([WRAL](https://www.wral.com/video/tom-tillis-delivers-farewell-speech-12-years-senate-december-2026/), 중도좌) · 이월: 쿠퍼의 원내대표 투표 내용 비공개 ([Carolina Journal](https://www.carolinajournal.com/coopers-senate-leadership-vote-undisclosed-as-schumer-wins/), 중도우) · 인증 득표수 【수집 필요】\n- **주 함의**: 신규 사안이 없어 판단은 그대로다.",
+    "TX": "- [James Talarico blasted for Pope meeting days after Jesus ICE comments](https://www.yahoo.com/news/politics/articles/james-talarico-blasted-pope-meeting-201822019.html) (Newsweek, 12/17) — 탈라리코가 교황 레오 14세와의 사진을 올린 뒤 비판이 넓어졌다. 올슨 포트워스 주교가 낙태를 단죄하는 교회 가르침을 게시했고 Texas Alliance for Life가 동의했다. 레빗 전 백악관 대변인과 맥로플린 전 국토안보부 대변인도 비판했으며 탈라리코의 대응은 보도되지 않았다.\n- **여론조사**: 없음(선거 종료)\n- **자금**: 없음\n- **로컬**: 이월: 12/13 설교 반발, 릭 스콧 의원(공화·플로리다) 비판과 가르시아 LULAC 회장 옹호 ([News 4 San Antonio](https://news4sanantonio.com/news/local/talarico-calls-holy-family-refugees-and-immigrants-draws-criticism-support)) · 칩 로이 하원의원(공화·텍사스) \"theologically blasphemous and inaccurate\" ([Washington Post](https://www.washingtonpost.com/politics/2026/12/16/sen-elect-talarico-revives-an-old-debate-was-jesus-an-immigrant/)) · 이월: 득표수 불일치 미해소, 공식 개표 결과 【수집 필요】\n- **주 함의**: 메시지 차원의 사안이지 의석 위험은 아니다. 탈라리코의 임기는 2033년까지다. 텍사스 주 단위 공직자의 반응은 찾지 못했다.",
+    "OH": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료)\n- **자금**: 없음\n- **로컬**: 이월: 브라운 12/15 취임선서 ([Congressional Record Daily Digest](https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-dailydigest.pdf), 공식) · 이월: 허스테드 11/18 고별연설 ([Daily Signal](https://dailysignal.com/2026/11/20/jon-husted-emotional-floor-speech/), 전국지, 우) · 이월: 12/4 인증 ([Ohio SOS](https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04)), 인증 득표수 【수집 필요】\n- **주 함의**: 신규 사안이 없어 판단은 그대로다.",
+    "AK": "- [Alaska says Democrats broke no laws by recruiting second Dan Sullivan](https://inquirer.com/politics/election/alaska-senate-investigation-closed-dan-sullivan-peltola-trump-20261216.html) (NYT via Philadelphia Inquirer, 12/16) — NYT는 주 수사 종결을 전하며 \"A federal criminal investigation continues\"라고 명시했다. 대배심이나 DOJ 논평은 언급하지 않았다. 어제 애그리게이터로만 뒷받침했던 내용을 1차 언론으로 확인한 것이다.\n- ['The case is suspended': Unveiled documents say US Senate investigation wrapped a month ago](https://www.alaskasnewssource.com/2026/12/16/investigation-into-alaskas-us-senate-race-closes/) (Alaska's News Source, 12/16) — 정보공개청구 기록에 따르면 ABI 수사는 발표 약 한 달 전에 사실상 중단됐다. 혐의로는 선서 없는 허위진술(A급 경범죄)이 거론됐으나 주 당국은 이를 공개한 적이 없다. 펠톨라 측은 선거가 \"both fair and free\"였다고 했고, 설리번 의원은 논평을 거부했다.\n- **여론조사**: 없음(선거 종료)\n- **자금**: 없음\n- **로컬**: 24시간 내 DOJ나 연방검사의 새 발표는 없다 · 알래스카 우파 매체(Must Read Alaska, 우)의 기사와 설리번 측이나 알래스카 공화당의 반응도 없다 · 이월: 11/23 인증, 펠톨라 144,583(50.1%) – 설리번 132,022 ([ADN](https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/), 중립)\n- **주 함의**: 연방 수사가 계속된다는 점은 확인됐다. 다만 인증된 펠톨라 의석에 영향을 줄 기소나 법원 조치는 보도되지 않았다. 보도는 한쪽에 치우쳐 있다.",
+    "IA": "- [Farm Progress](https://www.farmprogress.com/farm-policy/senate-passes-farm-bill-88-9) (12/18) — 상원이 5년, 1.4조 달러 규모의 농업법안을 88–9로 통과시켰다. 법안은 트럼프에게 송부됐고 서명이 예상된다. 연중 E15 허용과 SNAP 삭감 유예가 담겼다 ([Capital Press](https://capitalpress.com/2026/12/18/u-s-senate-passes-farm-bill/)).\n- **여론조사**: 없음(선거 종료)\n- **자금**: 없음\n- **로컬**: 터렉은 연중 E15와 원산지 표시 의무화를 담은 농업법안 통과를 공약했었다 ([WOWT, 11/17](https://www.wowt.com/2026/11/17/iowa-sen-elect-josh-turek-returns-council-bluffs-discusses-priorities/)) · 터렉, 그래슬리, 어니스트의 성명은 찾지 못했고 아이오와 상원의원들의 표결 내역은 【수집 필요】 · 이월: 11/24 인증, 터렉 688,613 – 힌슨 631,276 ([KCCI](https://www.kcci.com/article/iowa-certifies-november-election-results-with-higher-voter-turnout/74522089))\n- **주 함의**: 터렉의 선거 우선과제가 취임 전에 처리됐다. 의석 판단에는 변동이 없다.",
+    "NE": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료)\n- **자금**: 없음\n- **로컬**: 이월: 11/30 인증, 리케츠 382,401 – 오스본 338,741 ([Nebraska Public Media](https://nebraskapublicmedia.org/en/news/news-articles/board-votes-4-1-to-certify-election-results/), 중도좌, 공영) · 이의 제기 보도 없음 ([Nebraska Examiner via Yahoo](https://www.yahoo.com/news/politics/articles/nebraska-officials-certify-2026-general-201151729.html), 좌, 한쪽 보도만 있음)\n- **주 함의**: 공화당이 의석을 유지했고 판단은 그대로다.",
+    "KS": "- **수집 구간 내 유의미한 신규 사안 없음.**\n- **여론조사**: 없음(선거 종료)\n- **자금**: 없음\n- **로컬**: 마셜의 고별연설은 찾지 못했다 · 이월: 해밀턴의 12/9 모니터 브렉퍼스트 발언 ([Kansas Reflector via News From The States](https://newsfromthestates.com/article/newly-elected-adam-hamilton-kansas-seeks-some-positive-change-us-senate), 좌, The Sentinel(우)의 반응은 찾지 못함) · 이월: 12/1 인증, 해밀턴 51.17% ([Kansas Reflector via KMUW](https://www.kmuw.org/government/2026-12-02/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals), 좌)\n- **주 함의**: 신규 사안이 없어 판단은 그대로다."
+   },
+   "extras": [],
+   "polls": "이번 회차 신규 본선 조사 없음.",
+   "watch": "- 알래스카 연방 수사에 대한 DOJ나 연방검사의 발표 여부\n- 탈라리코의 대응과 텍사스 주 단위 공직자의 반응\n- 트럼프의 농업법안 서명, 아이오와 상원의원들의 표결 내역과 터렉의 반응\n- GA, NC, OH, NH, TX의 인증 득표수 수집과 텍사스 득표수 불일치 해소",
+   "gaps": "",
+   "national_money": "- 없음",
+   "national_legal": "- 알래스카 주 당국이 민주당의 두 번째 '댄 설리번' 후보 영입이 법 위반이 아니라고 보고 수사를 종결했다(12/16). NYT는 \"A federal criminal investigation continues\"라고 전했으나 DOJ는 공식 언급이 없다 ([NYT via Philadelphia Inquirer](https://inquirer.com/politics/election/alaska-senate-investigation-closed-dan-sullivan-peltola-trump-20261216.html); [Alaska Beacon](https://alaskabeacon.com/2026/12/16/alaska-officials-end-criminal-investigation-into-u-s-senate-race/))."
+  },
   {
    "date": "2026-12-18",
    "source_file": "2026-12-18_site_KR.md",
