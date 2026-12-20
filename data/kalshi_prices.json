@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-13",
- "fetched_at_utc": "2026-12-13T21:51:33Z",
+ "as_of": "2026-12-20",
+ "fetched_at_utc": "2026-12-20T21:27:30Z",
  "type": "market",
  "source_label": "Kalshi (예측시장 가격)",
  "source_url": "https://kalshi.com/",
@@ -65,20 +65,6 @@
     "SENATEAR-26-D"
    ],
    "url": "https://kalshi.com/markets/senatear"
-  },
-  "CO": {
-   "dem": 99.9,
-   "rep": 0.2,
-   "dem_label": "John Hickenlooper",
-   "rep_label": "Mark Baisley",
-   "volume": 170498,
-   "open_interest": 144077,
-   "series": "SENATECO",
-   "tickers": [
-    "SENATECO-26-D",
-    "SENATECO-26-R"
-   ],
-   "url": "https://kalshi.com/markets/senateco"
   },
   "DE": {
    "dem": 99.9,
@@ -388,20 +374,6 @@
    ],
    "url": "https://kalshi.com/markets/senateok"
   },
-  "OR": {
-   "dem": 99.7,
-   "rep": 0.2,
-   "dem_label": "Jeff Merkley",
-   "rep_label": "David Brock Smith",
-   "volume": 116237,
-   "open_interest": 97847,
-   "series": "SENATEOR",
-   "tickers": [
-    "SENATEOR-26-R",
-    "SENATEOR-26-D"
-   ],
-   "url": "https://kalshi.com/markets/senateor"
-  },
   "RI": {
    "dem": 99.8,
    "rep": 0.1,
@@ -544,34 +516,6 @@
    ],
    "url": "https://kalshi.com/markets/govpartyal"
   },
-  "AR": {
-   "dem": 2.0,
-   "rep": 99.9,
-   "dem_label": "Fred Love",
-   "rep_label": "Sarah Huckabee Sanders",
-   "volume": 81638,
-   "open_interest": 44778,
-   "series": "GOVPARTYAR",
-   "tickers": [
-    "GOVPARTYAR-26-R",
-    "GOVPARTYAR-26-D"
-   ],
-   "url": "https://kalshi.com/markets/govpartyar"
-  },
-  "AZ": {
-   "dem": 99.8,
-   "rep": 0.1,
-   "dem_label": "Katie Hobbs",
-   "rep_label": "Andy Biggs",
-   "volume": 3235568,
-   "open_interest": 2116024,
-   "series": "GOVPARTYAZ",
-   "tickers": [
-    "GOVPARTYAZ-26-R",
-    "GOVPARTYAZ-26-D"
-   ],
-   "url": "https://kalshi.com/markets/govpartyaz"
-  },
   "CA": {
    "dem": 99.3,
    "rep": 0.8,
@@ -697,20 +641,6 @@
     "GOVPARTYIL-26-D"
    ],
    "url": "https://kalshi.com/markets/govpartyil"
-  },
-  "KS": {
-   "dem": 99.9,
-   "rep": 0.1,
-   "dem_label": "Cindy Holscher",
-   "rep_label": "Ty Masterson",
-   "volume": 4029792,
-   "open_interest": 1369853,
-   "series": "GOVPARTYKS",
-   "tickers": [
-    "GOVPARTYKS-27-R",
-    "GOVPARTYKS-27-D"
-   ],
-   "url": "https://kalshi.com/markets/govpartyks"
   },
   "MA": {
    "dem": 98.7,

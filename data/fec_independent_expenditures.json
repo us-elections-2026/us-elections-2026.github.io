@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-21",
  "source_label": "FEC Schedule E 독립지출 (api.open.fec.gov) — 본선(G2026) 신고분, 단위 $M",
  "provenance_note": "정기 보고 + 마지막 정기 보고 이후의 24/48시간 통지. 위원회×후보×지지(S)/반대(O) 집계. pro_D = 민주 지지+공화 반대, pro_R = 그 반대. 예비선거·메모·정정 전 행 제외. 광고 '예약'(AdImpact 등)이 아니라 신고된 '집행'이며, 단체가 신고를 늦추면 실제보다 작다.",
  "states": {
@@ -948,9 +948,9 @@
    ]
   },
   "MI": {
-   "pro_D": 94.73,
+   "pro_D": 94.75,
    "pro_R": 171.85,
-   "n_rows": 2448,
+   "n_rows": 2512,
    "last_date": "2026-11-09",
    "rows": [
     {
@@ -1025,8 +1025,8 @@
      "candidate": "EL-SAYED, ABDUL",
      "party": "DEM",
      "so": "O",
-     "reported": 0.3,
-     "notice_recent": 11.58,
+     "reported": 3.76,
+     "notice_recent": 8.12,
      "last_date": "2026-10-28",
      "total": 11.88,
      "side": "R"
@@ -1051,8 +1051,8 @@
      "candidate": "ROGERS, MICHAEL J",
      "party": "REP",
      "so": "S",
-     "reported": 2.06,
-     "notice_recent": 8.39,
+     "reported": 5.48,
+     "notice_recent": 4.98,
      "last_date": "2026-10-28",
      "total": 10.46,
      "side": "R"
@@ -1597,8 +1597,8 @@
      "candidate": "EL-SAYED, ABDUL",
      "party": "DEM",
      "so": "O",
-     "reported": 0.0,
-     "notice_recent": 0.35,
+     "reported": 0.35,
+     "notice_recent": 0.0,
      "last_date": "2026-10-08",
      "total": 0.35,
      "side": "R"
@@ -1654,6 +1654,19 @@
      "last_date": "2026-10-25",
      "total": 0.29,
      "side": "D"
+    },
+    {
+     "committee_id": "C99002396",
+     "committee": "AMERICAN POLITICAL ACTION COMMITTEE",
+     "candidate_id": "S6MI00418",
+     "candidate": "EL-SAYED, ABDUL",
+     "party": "DEM",
+     "so": "O",
+     "reported": 0.26,
+     "notice_recent": 0.0,
+     "last_date": "2026-10-07",
+     "total": 0.26,
+     "side": "R"
     },
     {
      "committee_id": "C00875039",
@@ -1732,19 +1745,6 @@
      "last_date": "2026-10-16",
      "total": 0.24,
      "side": "D"
-    },
-    {
-     "committee_id": "C99002396",
-     "committee": "AMERICAN POLITICAL ACTION COMMITTEE",
-     "candidate_id": "S6MI00418",
-     "candidate": "EL-SAYED, ABDUL",
-     "party": "DEM",
-     "so": "O",
-     "reported": 0.24,
-     "notice_recent": 0.0,
-     "last_date": "2026-09-16",
-     "total": 0.24,
-     "side": "R"
     },
     {
      "committee_id": "C00754051",
@@ -2034,7 +2034,7 @@
     },
     {
      "committee_id": "C00494021",
-     "committee": "CATHOLICVOTE.ORG CANDIDATE FUND",
+     "committee": "CATHOLICVOTE SUPER PAC",
      "candidate_id": "S6MI00418",
      "candidate": "EL-SAYED, ABDUL",
      "party": "DEM",
@@ -2151,7 +2151,7 @@
     },
     {
      "committee_id": "C00494021",
-     "committee": "CATHOLICVOTE.ORG CANDIDATE FUND",
+     "committee": "CATHOLICVOTE SUPER PAC",
      "candidate_id": "S4MI00595",
      "candidate": "ROGERS, MICHAEL J",
      "party": "REP",
@@ -2364,8 +2364,8 @@
      "candidate": "ROGERS, MIKE J.",
      "party": "REP",
      "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.05,
+     "reported": 0.05,
+     "notice_recent": 0.0,
      "last_date": "2026-09-18",
      "total": 0.05,
      "side": "R"
@@ -2501,19 +2501,6 @@
      "side": "D"
     },
     {
-     "committee_id": "C99002396",
-     "committee": "AMERICAN POLITICAL ACTION COMMITTEE",
-     "candidate_id": null,
-     "candidate": "EL-SAYED, ABDUL",
-     "party": "DEM",
-     "so": "O",
-     "reported": 0.0,
-     "notice_recent": 0.03,
-     "last_date": "2026-10-21",
-     "total": 0.03,
-     "side": "R"
-    },
-    {
      "committee_id": "C00833566",
      "committee": "CONSTITUTIONAL CONSERVATIVES FUND",
      "candidate_id": "S6MI00418",
@@ -2640,6 +2627,19 @@
      "reported": 0.0,
      "notice_recent": 0.02,
      "last_date": "2026-10-22",
+     "total": 0.02,
+     "side": "D"
+    },
+    {
+     "committee_id": "C90018367",
+     "committee": "MOMSRISING TOGETHER",
+     "candidate_id": "S6MI00418",
+     "candidate": "EL-SAYED, ABDUL",
+     "party": "DEM",
+     "so": "S",
+     "reported": 0.0,
+     "notice_recent": 0.02,
+     "last_date": "2026-10-21",
      "total": 0.02,
      "side": "D"
     },
@@ -2889,6 +2889,19 @@
      "last_date": "2026-10-21",
      "total": 0.01,
      "side": "D"
+    },
+    {
+     "committee_id": "C99002396",
+     "committee": "AMERICAN POLITICAL ACTION COMMITTEE",
+     "candidate_id": null,
+     "candidate": "EL-SAYED, ABDUL",
+     "party": "DEM",
+     "so": "O",
+     "reported": 0.0,
+     "notice_recent": 0.01,
+     "last_date": "2026-10-21",
+     "total": 0.01,
+     "side": "R"
     },
     {
      "committee_id": "C90018904",
@@ -3255,6 +3268,19 @@
      "side": "D"
     },
     {
+     "committee_id": "C00741041",
+     "committee": "END THE OCCUPATION",
+     "candidate_id": "S6MI00418",
+     "candidate": "EL-SAYED, ABDUL",
+     "party": "DEM",
+     "so": "S",
+     "reported": 0.0,
+     "notice_recent": 0.0,
+     "last_date": "2026-09-30",
+     "total": 0.0,
+     "side": "D"
+    },
+    {
      "committee_id": "C00740514",
      "committee": "CONCERNED CITIZEN",
      "candidate_id": "S6MI00418",
@@ -3441,7 +3467,7 @@
   "NH": {
    "pro_D": 24.11,
    "pro_R": 39.29,
-   "n_rows": 720,
+   "n_rows": 759,
    "last_date": "2026-11-03",
    "rows": [
     {
@@ -3490,8 +3516,8 @@
      "candidate": "PAPPAS, CHRIS",
      "party": "DEM",
      "so": "O",
-     "reported": 0.0,
-     "notice_recent": 4.91,
+     "reported": 1.51,
+     "notice_recent": 3.39,
      "last_date": "2026-10-30",
      "total": 4.91,
      "side": "R"
@@ -3503,8 +3529,8 @@
      "candidate": "SUNUNU, JOHN E",
      "party": "REP",
      "so": "S",
-     "reported": 0.0,
-     "notice_recent": 3.41,
+     "reported": 1.36,
+     "notice_recent": 2.05,
      "last_date": "2026-10-30",
      "total": 3.41,
      "side": "R"
@@ -3828,8 +3854,8 @@
      "candidate": "PAPPAS, CHRIS",
      "party": "DEM",
      "so": "O",
-     "reported": 0.0,
-     "notice_recent": 0.04,
+     "reported": 0.04,
+     "notice_recent": 0.0,
      "last_date": "2026-10-08",
      "total": 0.04,
      "side": "R"
@@ -4112,7 +4138,7 @@
   "ME": {
    "pro_D": 53.3,
    "pro_R": 89.0,
-   "n_rows": 1478,
+   "n_rows": 1480,
    "last_date": "2026-11-03",
    "rows": [
     {
@@ -4798,8 +4824,8 @@
      "candidate": "COLLINS, SUSAN SEN.",
      "party": "REP",
      "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.05,
+     "reported": 0.05,
+     "notice_recent": 0.0,
      "last_date": "2026-09-18",
      "total": 0.05,
      "side": "R"
@@ -4876,8 +4902,8 @@
      "candidate": "JACKSON, TROY DALE",
      "party": "DEM",
      "so": "O",
-     "reported": 0.0,
-     "notice_recent": 0.04,
+     "reported": 0.04,
+     "notice_recent": 0.0,
      "last_date": "2026-10-08",
      "total": 0.04,
      "side": "R"
@@ -5537,7 +5563,7 @@
   "NC": {
    "pro_D": 29.29,
    "pro_R": 46.42,
-   "n_rows": 1355,
+   "n_rows": 1357,
    "last_date": "2026-11-05",
    "rows": [
     {
@@ -5586,9 +5612,9 @@
      "candidate": "WHATLEY, MICHAEL",
      "party": "REP",
      "so": "S",
-     "reported": 2.54,
+     "reported": 2.55,
      "notice_recent": 0.0,
-     "last_date": "2026-09-01",
+     "last_date": "2026-09-04",
      "total": 2.55,
      "side": "R"
     },
@@ -5937,8 +5963,8 @@
      "candidate": "WHATLEY, MICHAEL",
      "party": "REP",
      "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.05,
+     "reported": 0.05,
+     "notice_recent": 0.0,
      "last_date": "2026-09-18",
      "total": 0.05,
      "side": "R"
@@ -6585,7 +6611,7 @@
   "TX": {
    "pro_D": 109.56,
    "pro_R": 315.89,
-   "n_rows": 2005,
+   "n_rows": 2027,
    "last_date": "2026-11-05",
    "rows": [
     {
@@ -6647,8 +6673,8 @@
      "candidate": "TALARICO, JAMES",
      "party": "DEM",
      "so": "O",
-     "reported": 0.0,
-     "notice_recent": 30.12,
+     "reported": 22.92,
+     "notice_recent": 7.2,
      "last_date": "2026-10-28",
      "total": 30.12,
      "side": "R"
@@ -6725,8 +6751,8 @@
      "candidate": "PAXTON, WARREN KENNETH JR.",
      "party": "REP",
      "so": "S",
-     "reported": 0.0,
-     "notice_recent": 7.53,
+     "reported": 7.5,
+     "notice_recent": 0.03,
      "last_date": "2026-10-28",
      "total": 7.53,
      "side": "R"
@@ -7513,7 +7539,7 @@
     },
     {
      "committee_id": "C00494021",
-     "committee": "CATHOLICVOTE.ORG CANDIDATE FUND",
+     "committee": "CATHOLICVOTE SUPER PAC",
      "candidate_id": "S6TX00479",
      "candidate": "TALARICO, JAMES",
      "party": "DEM",
@@ -7713,8 +7739,8 @@
      "candidate": "TALARICO, JAMES",
      "party": "DEM",
      "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.03,
+     "reported": 0.02,
+     "notice_recent": 0.01,
      "last_date": "2026-10-30",
      "total": 0.03,
      "side": "D"
@@ -8071,8 +8097,8 @@
      "side": "D"
     },
     {
-     "committee_id": "C00528455",
-     "committee": "INTERNATIONAL ALLIANCE OF THEATRICAL STAGE EMPLOYEES FEDERAL SPEECH PAC",
+     "committee_id": "C00299396",
+     "committee": "ITALIAN AMERICAN DEMOCRATIC LEADERSHIP COUNCIL",
      "candidate_id": "S6TX00479",
      "candidate": "TALARICO, JAMES",
      "party": "DEM",
@@ -8084,14 +8110,14 @@
      "side": "D"
     },
     {
-     "committee_id": "C00299396",
-     "committee": "ITALIAN AMERICAN DEMOCRATIC LEADERSHIP COUNCIL",
+     "committee_id": "C00528455",
+     "committee": "INTERNATIONAL ALLIANCE OF THEATRICAL STAGE EMPLOYEES FEDERAL SPEECH PAC",
      "candidate_id": "S6TX00479",
      "candidate": "TALARICO, JAMES",
      "party": "DEM",
      "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.01,
+     "reported": 0.01,
+     "notice_recent": 0.0,
      "last_date": "2026-10-06",
      "total": 0.01,
      "side": "D"
@@ -8465,7 +8491,7 @@
   "OH": {
    "pro_D": 157.2,
    "pro_R": 224.08,
-   "n_rows": 1862,
+   "n_rows": 1920,
    "last_date": "2026-11-16",
    "rows": [
     {
@@ -8553,8 +8579,8 @@
      "candidate": "BROWN, SHERROD",
      "party": "DEM",
      "so": "O",
-     "reported": 1.77,
-     "notice_recent": 10.92,
+     "reported": 5.09,
+     "notice_recent": 7.61,
      "last_date": "2026-10-28",
      "total": 12.7,
      "side": "R"
@@ -8566,8 +8592,8 @@
      "candidate": "HUSTED, JON",
      "party": "REP",
      "so": "S",
-     "reported": 3.07,
-     "notice_recent": 7.61,
+     "reported": 6.33,
+     "notice_recent": 4.35,
      "last_date": "2026-10-28",
      "total": 10.68,
      "side": "R"
@@ -9463,8 +9489,8 @@
      "candidate": "HUSTED, JON SEN.",
      "party": "REP",
      "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.05,
+     "reported": 0.05,
+     "notice_recent": 0.0,
      "last_date": "2026-09-29",
      "total": 0.05,
      "side": "R"
@@ -9990,6 +10016,19 @@
      "side": "D"
     },
     {
+     "committee_id": "C00003590",
+     "committee": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+     "candidate_id": "S6OH00163",
+     "candidate": "BROWN, SHERROD SEN.",
+     "party": "DEM",
+     "so": "S",
+     "reported": 0.0,
+     "notice_recent": 0.0,
+     "last_date": "2026-09-30",
+     "total": 0.0,
+     "side": "D"
+    },
+    {
      "committee_id": "C00899088",
      "committee": "BUILDING FORWARD",
      "candidate_id": "S6OH00163",
@@ -10240,8 +10279,8 @@
   },
   "AK": {
    "pro_D": 49.59,
-   "pro_R": 49.52,
-   "n_rows": 1090,
+   "pro_R": 49.53,
+   "n_rows": 1141,
    "last_date": "2026-11-03",
    "rows": [
     {
@@ -10355,10 +10394,10 @@
      "candidate": "PELTOLA, MARY",
      "party": "DEM",
      "so": "O",
-     "reported": 0.17,
-     "notice_recent": 3.66,
+     "reported": 1.22,
+     "notice_recent": 2.62,
      "last_date": "2026-10-29",
-     "total": 3.83,
+     "total": 3.84,
      "side": "R"
     },
     {
@@ -10381,8 +10420,8 @@
      "candidate": "SULLIVAN, DAN",
      "party": "REP",
      "so": "S",
-     "reported": 0.3,
-     "notice_recent": 2.94,
+     "reported": 1.56,
+     "notice_recent": 1.69,
      "last_date": "2026-10-29",
      "total": 3.25,
      "side": "R"
@@ -10862,8 +10901,8 @@
      "candidate": "PELTOLA, MARY",
      "party": "DEM",
      "so": "O",
-     "reported": 0.0,
-     "notice_recent": 0.03,
+     "reported": 0.03,
+     "notice_recent": 0.01,
      "last_date": "2026-10-28",
      "total": 0.03,
      "side": "R"
@@ -11302,7 +11341,7 @@
   "IA": {
    "pro_D": 104.43,
    "pro_R": 96.48,
-   "n_rows": 1475,
+   "n_rows": 1520,
    "last_date": "2026-11-05",
    "rows": [
     {
@@ -11377,8 +11416,8 @@
      "candidate": "ARENHOLZ, ASHLEY HINSON",
      "party": "REP",
      "so": "S",
-     "reported": 3.12,
-     "notice_recent": 4.56,
+     "reported": 4.99,
+     "notice_recent": 2.69,
      "last_date": "2026-10-29",
      "total": 7.68,
      "side": "R"
@@ -11390,8 +11429,8 @@
      "candidate": "TUREK, JOSHUA",
      "party": "DEM",
      "so": "O",
-     "reported": 0.2,
-     "notice_recent": 6.07,
+     "reported": 1.9,
+     "notice_recent": 4.37,
      "last_date": "2026-10-29",
      "total": 6.27,
      "side": "R"
@@ -11897,8 +11936,8 @@
      "candidate": "TUREK, JOSHUA",
      "party": "DEM",
      "so": "O",
-     "reported": 0.0,
-     "notice_recent": 0.19,
+     "reported": 0.19,
+     "notice_recent": 0.0,
      "last_date": "2026-10-28",
      "total": 0.19,
      "side": "R"
@@ -12144,8 +12183,8 @@
      "candidate": "HINSON, ASHLEY REP.",
      "party": "REP",
      "so": "S",
-     "reported": 0.0,
-     "notice_recent": 0.05,
+     "reported": 0.05,
+     "notice_recent": 0.0,
      "last_date": "2026-09-18",
      "total": 0.05,
      "side": "R"
@@ -12641,6 +12680,19 @@
      "reported": 0.0,
      "notice_recent": 0.0,
      "last_date": "2026-09-25",
+     "total": 0.0,
+     "side": "D"
+    },
+    {
+     "committee_id": "C00003590",
+     "committee": "UNITED STEELWORKERS POLITICAL ACTION FUND",
+     "candidate_id": "S6IA00298",
+     "candidate": "TUREK, JOSHUA",
+     "party": "DEM",
+     "so": "S",
+     "reported": 0.0,
+     "notice_recent": 0.0,
+     "last_date": "2026-09-18",
      "total": 0.0,
      "side": "D"
     },
@@ -14462,7 +14514,7 @@
   {
    "committee_id": "C00687103",
    "name": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
-   "total": 82.32,
+   "total": 82.33,
    "by_state": {
     "MI": {
      "D": 0.0,
@@ -14482,7 +14534,7 @@
     },
     "AK": {
      "D": 0.0,
-     "R": 7.08
+     "R": 7.09
     },
     "IA": {
      "D": 0.0,
