@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "source_label": "상원 일일 정리본(senate_daily/site)의 주별 태그 줄 — scripts/ingest_senate_daily.py build_ledger()",
  "provenance_note": "여론조사·자금·로컬·주 함의 네 항목. 같은 문장은 처음 본 날짜로 한 번만 싣고 last 에 마지막 언급일. 원문 전재(정리본 이전) 날짜는 제외. states.US.money 는 정리본 v1.2의 「전국 자금」 절, states.US.legal 은 v1.3의 「법·제도」 절.",
  "states": {
@@ -429,6 +429,15 @@
     }
    ],
    "local": [
+    {
+     "date": "2026-12-21",
+     "text": "이월: 오소프는 12/1 원내대표 선출 투표에서 기권했다 ([AJC](https://www.ajc.com/politics/2026/12/senate-leadership-vote-revives-questions-about-jon-ossoffs-future/), 중도좌) · 이월: 보도된 결과는 오소프 59.0% – 콜린스 41.0%, 100% 개표다 ([MS NOW 결과](https://www.ms.now/elections/2026-general/senate-election-results-uk8p)). 주 인증 득표수는 아직 【수집 필요】.",
+     "urls": [
+      "https://www.ajc.com/politics/2026/12/senate-leadership-vote-revives-questions-about-jon-ossoffs-future/",
+      "https://www.ms.now/elections/2026-general/senate-election-results-uk8p"
+     ],
+     "last": "2026-12-21"
+    },
     {
      "date": "2026-12-20",
      "text": "이월: 오소프는 12/1 원내대표 선출 투표에서 기권 ([AJC](https://www.ajc.com/politics/2026/12/senate-leadership-vote-revives-questions-about-jon-ossoffs-future/), 중도좌) · 이월: 주 인증 득표수 【수집 필요】.",
@@ -1113,6 +1122,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-21",
+     "text": "24시간과 7일 범위 모두 특이사항이 없어 판단은 바뀌지 않는다. 남은 확인 사항은 주 인증 득표수다.",
+     "urls": [],
+     "last": "2026-12-21"
+    },
     {
      "date": "2026-12-20",
      "text": "새 정보가 없어 판단 변동은 없다. 인증 득표수 확인만 남아 있다.",
@@ -2161,6 +2176,14 @@
    ],
    "local": [
     {
+     "date": "2026-12-21",
+     "text": "위 기사는 이스라엘·가자 문제를 둘러싼 페터먼 의원과의 갈등도 짚었다 · 우파 전국 매체(Washington Free Beacon, Daily Wire)는 11월 초 압델올 기용을 그의 2002년 발언을 중심으로 비판적으로 보도했다. 수집 기간 밖이며 균형 차원에서만 적는다 · 이월: 엘사예드 52.56% – 로저스 45.44%, 11/23 인증 ([디트로이트 프리프레스/Yahoo](https://www.yahoo.com/news/politics/articles/state-canvassers-certify-michigan-election-162158487.html), 중도좌).",
+     "urls": [
+      "https://www.yahoo.com/news/politics/articles/state-canvassers-certify-michigan-election-162158487.html"
+     ],
+     "last": "2026-12-21"
+    },
+    {
      "date": "2026-12-19",
      "text": "가장 최근 엘사예드 보도는 12/3 미시간농민연합 방문 때 나온 보건·농업 우선과제 인터뷰로, 수집 범위 밖이다 ([Michigan Advance/States Newsroom via News From The States](https://www.newsfromthestates.com/node/440916), 좌) · 이월: 엘사예드 52.56% – 로저스 45.44%, 11/23 인증 ([Detroit Free Press via Yahoo](https://www.yahoo.com/news/politics/articles/state-canvassers-certify-michigan-election-162158487.html), 중도좌)",
      "urls": [
@@ -2895,6 +2918,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-21",
+     "text": "결과는 이미 인증됐고 이번 보도는 취임 준비에 관한 것이어서 판단은 바뀌지 않는다. 기간 중 미시간 지역 매체의 보도는 없었고, 프로필 기사는 좌파 성향 전국 잡지에서 나왔다.",
+     "urls": [],
+     "last": "2026-12-21"
+    },
     {
      "date": "2026-12-20",
      "text": "새 정보가 없어 판단 변동은 없다.",
@@ -3936,6 +3965,15 @@
    ],
    "local": [
     {
+     "date": "2026-12-21",
+     "text": "이월: 파파스 55.93% – 스누누 42.17% ([폭스뉴스 결과](https://www.foxnews.com/elections/2026/midterm-results/senate)). 인증 득표수는 【수집 필요】 · 이월: 파파스의 원내대표 투표 내용은 공개되지 않았다 ([NHPR](https://www.nhpr.org/nh-news/2026-11-16/hassan-and-pappas-newhampshire-senate-majority-leader-schumer-vanhollen), 중도좌, 공영).",
+     "urls": [
+      "https://www.foxnews.com/elections/2026/midterm-results/senate",
+      "https://www.nhpr.org/nh-news/2026-11-16/hassan-and-pappas-newhampshire-senate-majority-leader-schumer-vanhollen"
+     ],
+     "last": "2026-12-21"
+    },
+    {
      "date": "2026-12-20",
      "text": "이월: 파파스의 원내대표 투표는 비공개 ([NHPR](https://www.nhpr.org/nh-news/2026-11-16/hassan-and-pappas-newhampshire-senate-majority-leader-schumer-vanhollen), 중도좌, 공영) · 이월: 인증 득표수 【수집 필요】.",
      "urls": [
@@ -4605,6 +4643,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-21",
+     "text": "24시간과 7일 범위 모두 특이사항이 없어 판단은 바뀌지 않는다. 남은 확인 사항은 인증 득표수다.",
+     "urls": [],
+     "last": "2026-12-21"
+    },
     {
      "date": "2026-12-20",
      "text": "새 정보가 없어 판단 변동은 없다.",
@@ -5642,6 +5686,16 @@
    ],
    "local": [
     {
+     "date": "2026-12-21",
+     "text": "이월: 잭슨은 취임을 앞두고 노동 옹호자 이미지를 내세웠다 ([Local 12, TNND/싱클레어 배포 기사, 12/16](https://local12.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt)) · 이월: 케일라 밴위어링겐을 비서실장으로 임명했다 ([뱅고어 데일리 뉴스, 12/16](https://www.bangordailynews.com/2026/12/16/politics/washington/maine-troy-jackson-senate-staff/)) · 이월: 11/23 인증 결과는 잭슨 379,629 – 콜린스 338,596이다 ([Maine Morning Star/Yahoo](https://www.yahoo.com/news/politics/articles/certified-election-results-affirm-record-220009744.html), 좌).",
+     "urls": [
+      "https://local12.com/news/nation-world/maine-democrat-troy-jackson-maintains-image-as-labor-leader-ahead-of-senate-entrance-congress-unions-rrt",
+      "https://www.bangordailynews.com/2026/12/16/politics/washington/maine-troy-jackson-senate-staff/",
+      "https://www.yahoo.com/news/politics/articles/certified-election-results-affirm-record-220009744.html"
+     ],
+     "last": "2026-12-21"
+    },
+    {
      "date": "2026-12-20",
      "text": "이월: 잭슨이 수석 참모진을 발표했고 비서실장은 케일라 반위어링겐이다 ([Bangor Daily News](https://www.bangordailynews.com/2026/12/16/politics/washington/maine-troy-jackson-senate-staff/)).",
      "urls": [
@@ -6343,6 +6397,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-21",
+     "text": "결과가 인증됐고 24시간 내 새 소식이 없어 판단은 바뀌지 않는다. 이월 보도는 모두 잭슨의 취임 준비에 관한 것이다.",
+     "urls": [],
+     "last": "2026-12-21"
+    },
     {
      "date": "2026-12-20",
      "text": "잭슨은 취임 전 노동 의제를 앞세우고 있다. 의석 판단에는 변동이 없다.",
@@ -7432,6 +7492,15 @@
    ],
    "local": [
     {
+     "date": "2026-12-21",
+     "text": "이월: 쿠퍼의 원내대표 투표 내용은 공개되지 않았다 ([Carolina Journal](https://www.carolinajournal.com/coopers-senate-leadership-vote-undisclosed-as-schumer-wins/), 중도우) · 이월: 보도된 결과는 쿠퍼 58.8% – 와틀리 39.1%, 99% 개표다 ([MS NOW 결과](https://www.ms.now/elections/2026-general/senate-election-results-uk8p)). 인증 득표수는 아직 【수집 필요】.",
+     "urls": [
+      "https://www.carolinajournal.com/coopers-senate-leadership-vote-undisclosed-as-schumer-wins/",
+      "https://www.ms.now/elections/2026-general/senate-election-results-uk8p"
+     ],
+     "last": "2026-12-21"
+    },
+    {
      "date": "2026-12-20",
      "text": "이월: 킨슬리가 쿠퍼 비서실장으로 임명됨 ([WECT](https://www.wect.com/2026/11/19/senator-elect-roy-cooper-announces-new-leadership-team/)) · 이월: 쿠퍼의 원내대표 투표는 비공개 ([Carolina Journal](https://www.carolinajournal.com/coopers-senate-leadership-vote-undisclosed-as-schumer-wins/), 중도우) · 이월: 인증 득표수 【수집 필요】.",
      "urls": [
@@ -8118,6 +8187,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-21",
+     "text": "24시간과 7일 범위 모두 특이사항이 없어 판단은 바뀌지 않는다. 남은 확인 사항은 인증 득표수다.",
+     "urls": [],
+     "last": "2026-12-21"
+    },
     {
      "date": "2026-12-20",
      "text": "새 정보가 없어 판단 변동은 없다.",
@@ -9304,6 +9379,14 @@
    ],
    "local": [
     {
+     "date": "2026-12-21",
+     "text": "이월: AP와 텍사스 방송사들은 방문을 중립적으로 보도했다 ([KSAT/AP, 12/18](https://ksat.com/news/world/2026/12/18/talarico-meets-with-pope-leo-at-the-vatican-and-praises-his-leadership-on-migrants)) · 탈라리코는 여전히 비판에 답하지 않았다 · 텍사스 트리뷴·옵저버(좌)와 스코어카드(우)의 방문 기사는 찾지 못했다 · 이월: 출처 간 득표수 불일치는 해소되지 않았고, 공식 집계는 【수집 필요】.",
+     "urls": [
+      "https://ksat.com/news/world/2026/12/18/talarico-meets-with-pope-leo-at-the-vatican-and-praises-his-leadership-on-migrants"
+     ],
+     "last": "2026-12-21"
+    },
+    {
      "date": "2026-12-20",
      "text": "Catholic World Report와 EWTN News(12/17)는 ICE가 성가족을 구금할 것이라는 그의 앞선 발언을 중심으로 보도했고, 게시물이 논란을 다루지 않았다고 지적했다 ([Catholic World Report](https://www.catholicworldreport.com/2026/12/17/texas-sen-elect-james-talarico-meets-with-pope-leo-days-after-saying-ice-would-detain-holy-family/); [EWTN News](https://www.ewtnnews.com/vatican/texas-sen-elect-james-talarico-meets-with-pope-leo-days-after-saying-ice-would-detain-holy)) · 텍사스 방송은 스트레이트 뉴스로, 반발 프레임은 전국 매체와 가톨릭 매체에서 나왔다 · 올슨 주교, 릭 스콧 의원 등에 대한 탈라리코의 응답과 Texas Tribune, Texas Observer(좌), Texas Scorecard(우) 기사는 찾지 못했다.",
      "urls": [
@@ -10029,6 +10112,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-21",
+     "text": "새로 더해진 것은 바티칸 방문을 둘러싼 길 의원의 비판이며, 의석 판단은 바뀌지 않는다. 남은 확인 사항은 공식 집계다.",
+     "urls": [],
+     "last": "2026-12-21"
+    },
     {
      "date": "2026-12-20",
      "text": "보도는 지역과 전국 매체로 갈렸지만 메시지 차원의 이야기이며 의석 위험은 아니다.",
@@ -11116,6 +11205,17 @@
    ],
    "local": [
     {
+     "date": "2026-12-21",
+     "text": "이월: 브라운은 12/15부터 의원직을 수행 중이다 ([의회 의사록 일일 요약](https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-dailydigest.pdf); [Ohio Capital Journal/News From The States](https://www.newsfromthestates.com/node/442539), 좌) · 부결된 국방수권법 절차 표결(56–42)과 FISA 연장 표결(73–25)에서 그가 어떻게 투표했는지는 【수집 필요】 · 이월: 브라운 50.24% – 허스티드 44.90% ([폭스뉴스 결과](https://www.foxnews.com/elections/2026/midterm-results/senate)), 12/4 인증 ([오하이오 주무장관실](https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04)).",
+     "urls": [
+      "https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-dailydigest.pdf",
+      "https://www.newsfromthestates.com/node/442539",
+      "https://www.foxnews.com/elections/2026/midterm-results/senate",
+      "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04"
+     ],
+     "last": "2026-12-21"
+    },
+    {
      "date": "2026-12-20",
      "text": "폭스뉴스는 브라운의 12/15 취임을 공화당 레임덕 다수 의석이 줄어든 일로 다뤘다. 차기 NRSC 위원장인 버니 모레노 의원(공화·오하이오)이 브라운을 에스코트했고 2028년 브라운 낙선을 핵심 목표로 삼고 있다고 보도했다 ([Fox News](https://foxnews.com/politics/schumer-gets-early-christmas-gift-gops-senate-majority-shrinks), 전국지, 우) · 이월: 12/15 취임 ([Congressional Record Daily Digest](https://www.govinfo.gov/content/pkg/CREC-2026-12-15/pdf/CREC-2026-12-15-dailydigest.pdf); [Ohio Capital Journal via News From The States](https://www.newsfromthestates.com/node/442539), 좌) · 취임 이후 브라운의 표결 기록은 【수집 필요】.",
      "urls": [
@@ -11818,6 +11918,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-21",
+     "text": "결과가 인증됐고 브라운이 이미 의원직을 수행 중이어서 판단은 바뀌지 않는다. 남은 확인 사항은 두 표결에서 그가 던진 표다.",
+     "urls": [],
+     "last": "2026-12-21"
+    },
     {
      "date": "2026-12-20",
      "text": "공화당은 이미 2028년 오하이오 탈환을 목표로 내걸었다. 이번 의석 판단에는 변동이 없다.",
@@ -12740,6 +12846,14 @@
    ],
    "local": [
     {
+     "date": "2026-12-21",
+     "text": "12/7 취임한 민주당 크라이스-톰킨스 주지사는 KTUU 보도 전까지 수사 상황을 몰랐다며, 수사의 발단에 \"정치적 측면이 있었다\"고 했다 · 댄 J. 설리번은 \"펠톨라 캠프와 접촉한 적이 없다\"고 말했다 · 이월: 7월에 시작된 FBI 수사는 진행 중이며, 중개인 제리드 커츠에 대한 소환장 취소 신청은 봉인돼 있다 · Must Read Alaska(우)의 기사와 설리번 의원, 알래스카 공화당의 반응은 찾지 못했다 · 이월: 11/23 인증 결과는 펠톨라 144,583 (50.1%) – 설리번 132,022다 ([ADN](https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/), 중립).",
+     "urls": [
+      "https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/"
+     ],
+     "last": "2026-12-21"
+    },
+    {
      "date": "2026-12-20",
      "text": "이월: 주 수사국(ABI)은 12/16 \"no evidence of violations of Alaska's criminal laws\"라며 사건을 종결했다 ([Alaska Beacon](https://alaskabeacon.com/2026/12/16/alaska-officials-end-criminal-investigation-into-u-s-senate-race/), 좌; [NBC News](https://www.nbcnews.com/politics/2026-election/alaska-authorities-end-probe-senate-race-no-crime-evidence-peltola-rcna615013); [Washington Times](https://www.washingtontimes.com/news/2026/dec/16/alaska-officials-close-criminal-investigation-us-senate-race-find-no/), 전국지, 우) · 이월: 연방 수사는 계속 중인 것으로 보도됐고, 수사가 펠톨라 캠프, DSCC, 외부 컨설턴트 쪽으로 옮겨갔다는 가장 최근 상세 보도는 CNN 11/20 기사다 ([CNN via KEYT](https://keyt.com/politics/cnn-us-politics/2026/11/20/doj-alaska-senate-race-investigation-shifts-focus-toward-peltola-campaign-and-democratic-operatives/)) · 법무부, 연방검사, 설리번의 새 발표는 찾지 못했다 · Must Read Alaska(우) 기사와 설리번, 알래스카 공화당의 반응은 여전히 없다.",
      "urls": [
@@ -13543,6 +13657,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-21",
+     "text": "이번 기록 공개로 펠톨라 의석에 대한 주 차원의 법적 문제 제기 가능성은 더 낮아졌다. **남은 변수는 연방 수사뿐이다.** 기간 중 법무부나 연방검사의 새 발표는 없었다.",
+     "urls": [],
+     "last": "2026-12-21"
+    },
     {
      "date": "2026-12-20",
      "text": "펠톨라의 인증된 의석에 영향을 주는 기소나 법원 조치는 보도되지 않았다. 연방 수사의 향방이 유일한 미결 변수다.",
@@ -14566,6 +14686,17 @@
    ],
    "local": [
     {
+     "date": "2026-12-21",
+     "text": "이월: 상원은 농업법안을 88–9로 통과시켰다 ([Transport Topics, 12/18](https://ttnews.com/articles/senate-passes-farm-bill)) · 이월: 아이오와 언론은 공을 그래슬리와 언스트에게 돌렸다 ([KWQC, 12/18](https://www.kwqc.com/2026/12/18/iowa-leaders-welcome-farm-bill-headed-trumps-desk/)) · 이월: 법안은 아직 트럼프의 서명을 기다린다 ([IPR/NPR Illinois, 12/18](https://www.nprillinois.org/2026-12-18/farm-bill-agriculture-conservation-rural-communities), 중도좌, 공영) · 이월: 11/24 인증 결과는 터렉 688,613 – 힌슨 631,276이다 ([KCCI](https://www.kcci.com/article/iowa-certifies-november-election-results-with-higher-voter-turnout/74522089)).",
+     "urls": [
+      "https://ttnews.com/articles/senate-passes-farm-bill",
+      "https://www.kwqc.com/2026/12/18/iowa-leaders-welcome-farm-bill-headed-trumps-desk/",
+      "https://www.nprillinois.org/2026-12-18/farm-bill-agriculture-conservation-rural-communities",
+      "https://www.kcci.com/article/iowa-certifies-november-election-results-with-higher-voter-turnout/74522089"
+     ],
+     "last": "2026-12-21"
+    },
+    {
      "date": "2026-12-20",
      "text": "농민 단체들은 그래슬리와 언스트의 공을 언급했다 ([KXEL](https://kxel.com/news/2026/12/18/ag-industry-reacts-to-senate-passage-of-new-farm-bill)) · 터렉의 최종 통과 성명은 찾지 못했다. 선거 기간 그는 농업법안과 E15 지연을 들어 힌슨과 자당을 공격했다 ([터렉 캠프, 4/29](https://turek4iowa.com/news/josh-turek-slams-ashley-hinson-for-breaking-her-promise-to-iowans-failing-to-secure-year-round-e15-and-delaying-the-farm-bill)) · 트럼프 서명 여부는 【수집 필요】.",
      "urls": [
@@ -15248,6 +15379,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-21",
+     "text": "정정으로 달라지는 것은 농업법안에 대한 터렉의 입장이며, 인증된 결과에 대한 판단은 바뀌지 않는다. 통과 이후 그의 성명과 트럼프의 서명 소식은 찾지 못했다.",
+     "urls": [],
+     "last": "2026-12-21"
+    },
     {
      "date": "2026-12-20",
      "text": "아이오와 보도에서 법안의 공은 공화당 상원의원 2명에게 돌아가고 있다. 메시지 차원의 일이며 의석 위험은 아니다.",
@@ -15960,6 +16097,14 @@
    "local": [],
    "insight": [],
    "legal": [
+    {
+     "date": "2026-12-21",
+     "text": "트럼프는 12/20 \"선거 부정 및 외국 선거개입 보고서\"가 제출됐으며 \"일시적으로 기밀\"이라고 밝혔다. 특정 선거구를 지목하지 않았고 밝혀진 내용도 없다. 인증된 결과에 대한 법원이나 상원의 조치는 보도되지 않았다 ([Political.org](https://political.org/2026/12/20/trump-says-election-fraud-and-foreign-interference-report-has-been-submitted-remains-classified/)).",
+     "urls": [
+      "https://political.org/2026/12/20/trump-says-election-fraud-and-foreign-interference-report-has-been-submitted-remains-classified/"
+     ],
+     "last": "2026-12-21"
+    },
     {
      "date": "2026-12-19",
      "text": "알래스카 주 당국이 민주당의 두 번째 '댄 설리번' 후보 영입이 법 위반이 아니라고 보고 수사를 종결했다(12/16). NYT는 \"A federal criminal investigation continues\"라고 전했으나 DOJ는 공식 언급이 없다 ([NYT via Philadelphia Inquirer](https://inquirer.com/politics/election/alaska-senate-investigation-closed-dan-sullivan-peltola-trump-20261216.html); [Alaska Beacon](https://alaskabeacon.com/2026/12/16/alaska-officials-end-criminal-investigation-into-u-s-senate-race/)).",
@@ -16934,6 +17079,14 @@
    ],
    "local": [
     {
+     "date": "2026-12-21",
+     "text": "이월: 11/30 인증 결과는 리케츠 382,401 – 오스본 338,741이다 ([Nebraska Public Media](https://nebraskapublicmedia.org/en/news/news-articles/board-votes-4-1-to-certify-election-results/), 중도좌, 공영) · 오스본의 향후 계획에 관한 발언은 찾지 못했다.",
+     "urls": [
+      "https://nebraskapublicmedia.org/en/news/news-articles/board-votes-4-1-to-certify-election-results/"
+     ],
+     "last": "2026-12-21"
+    },
+    {
      "date": "2026-12-20",
      "text": "가장 최근 분석은 Courier Nebraska 12/2 기사로, 오스본의 무소속 도전이 실패한 이유와 재도전 여부를 다뤘다(수집 기간 밖, [Courier Nebraska](https://couriernebraska.com/news/politics/osborn-ricketts-nebraska-lessons/), 성향 미평가).",
      "urls": [
@@ -17426,6 +17579,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-21",
+     "text": "의석은 공화당이 유지한다. 결과가 인증됐고 새 소식이 없어 판단은 바뀌지 않는다.",
+     "urls": [],
+     "last": "2026-12-21"
+    },
     {
      "date": "2026-12-20",
      "text": "의석은 공화 유지이며 판단 변동은 없다.",
@@ -18128,6 +18287,16 @@
    ],
    "local": [
     {
+     "date": "2026-12-21",
+     "text": "이월: 12/14 시작된 경청 투어 일정에 대한 독립 매체 보도는 찾지 못했다 ([Little Apple Post](https://littleapplepost.com/posts/b29d9930-21cd-4b9d-ac98-0039142875e9), 캠프 보도자료) · 하이플레인스 공영라디오가 12/14 KCUR의 12/12 모니터 조찬 기사를 재게재했다 ([HPPR/KCUR](https://www.hppr.org/hppr-news/2026-12-14/kansas-incoming-sen-adam-hamilton-looks-to-end-ice-arrest-quotas-doubts-medicare-for-all), 중도좌, 공영) · The Sentinel(우)의 반응은 찾지 못했다 · 이월: 12/1 인증, 해밀턴 51.17% ([Kansas Reflector/KMUW](https://www.kmuw.org/government/2026-12-02/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals), 좌).",
+     "urls": [
+      "https://littleapplepost.com/posts/b29d9930-21cd-4b9d-ac98-0039142875e9",
+      "https://www.hppr.org/hppr-news/2026-12-14/kansas-incoming-sen-adam-hamilton-looks-to-end-ice-arrest-quotas-doubts-medicare-for-all",
+      "https://www.kmuw.org/government/2026-12-02/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals"
+     ],
+     "last": "2026-12-21"
+    },
+    {
      "date": "2026-12-20",
      "text": "해밀턴이 취임 전 경청 투어를 12/14 시작해 살라이나, 맨해튼, 토피카를 방문했다는 캠프 보도자료가 전재됐고 독립 보도는 찾지 못했다 ([Little Apple Post](https://littleapplepost.com/posts/b29d9930-21cd-4b9d-ac98-0039142875e9)) · 이월: 12/9 모니터 조찬에서 ICE 체포 할당제 폐지를 약속하고 메디케어 포 올에는 회의적 입장을 보였다 ([KCUR/States Newsroom](https://www.kcur.org/politics-elections-and-government/2026-12-12/kansas-incoming-sen-adam-hamilton-looks-to-end-ice-arrest-quotas-doubts-medicare-for-all), 중도좌, 공영) · The Sentinel(우)의 반응은 찾지 못했다.",
      "urls": [
@@ -18665,6 +18834,12 @@
     }
    ],
    "insight": [
+    {
+     "date": "2026-12-21",
+     "text": "결과가 인증됐고 24시간 내 새 소식이 없어 판단은 바뀌지 않는다. 경청 투어에 관한 정보는 캠프 보도자료뿐이다.",
+     "urls": [],
+     "last": "2026-12-21"
+    },
     {
      "date": "2026-12-20",
      "text": "해밀턴은 취임 전 지역 행보를 하고 있다. 의석 판단에는 변동이 없다.",
