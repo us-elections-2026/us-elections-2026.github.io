@@ -1,15 +1,158 @@
 <style>
+/* 미국 연구 사이트 공통 요소. 정본은 projects/US_Congress/site_common/u-common.css 이고 사이트마다 복사해 쓴다. 이름은 모두 u- 로 시작해 사이트 고유 CSS와 겹치지 않는다.
+   사이트마다 바꿀 값은 --u-bg, --u-card, --u-fg, --u-muted, --u-line, --u-accent 여섯 개뿐이다.
+   상태색(--s-*)은 조기경보 화면의 값을 그대로 옮겼고 사이트에서 바꾸지 않는다. */
 :root{--u-bg:#fafaf7;--u-card:#fff;--u-fg:#1f2328;--u-muted:#5b6470;--u-line:#dcdfe3;--u-accent:#2f4b7c;--u-ctl:#7b8490;--mix:9%;
  --s-pres:#6d28d9;--s-one:#15803d;--s-fail:#b42318;--s-live:#4c51bf;--s-stale:#6b5a4a;--s-end:#3d6059}
+.s-pres{--c:var(--s-pres)}.s-one{--c:var(--s-one)}.s-fail{--c:var(--s-fail)}.s-live{--c:var(--s-live)}.s-stale{--c:var(--s-stale)}.s-end{--c:var(--s-end)}.s-none{--c:var(--u-accent)}
 /* 1 허브로 돌아가는 줄. 모든 쪽의 맨 위 */
 .u-hub{font-size:13px;line-height:1.4;padding:5px 16px;background:var(--u-hub-bg,var(--u-bg));color:var(--u-hub-fg,var(--u-muted))}
 .u-hub a{color:inherit;text-decoration:none}.u-hub a:hover{text-decoration:underline}.u-hub>*{display:block;max-width:var(--u-w,1120px);margin:0 auto}
-
+/* 2 기준일. 제목 바로 옆이나 아래 한 줄 */
+.u-asof{color:var(--u-muted);font-size:14px;font-weight:400;margin:4px 0 14px}.u-asof b{color:var(--u-fg);font-weight:600}
+/* 3 건수 단추와 거르기 */
+.u-chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 8px}
+.u-chips button{font:inherit;font-size:14px;min-height:34px;border:1.5px solid var(--c);background:var(--u-card);color:var(--u-fg);border-radius:17px;padding:3px 12px;cursor:pointer}
+.u-chips i{font-style:normal;font-weight:700;color:var(--c);margin-right:5px}.u-chips button[aria-pressed=true]{background:var(--c);color:var(--u-card)}.u-chips button[aria-pressed=true] i{color:inherit}
+.u-chips button:disabled{opacity:.55;cursor:default}
+.u-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.u-filters input,.u-filters select{font:inherit;font-size:15px;min-height:36px;border:1px solid var(--u-ctl);border-radius:6px;padding:4px 9px;background:var(--u-card);color:var(--u-fg)}
+.u-filters input{flex:1 1 280px;min-width:0}.u-n{font-size:13px;color:var(--u-muted);margin:0 0 10px}
+/* 4 묶음 띠와 펼치는 행 */
+.u-sec{border:1px solid var(--c);border-radius:9px;background:color-mix(in srgb,var(--c) var(--mix),var(--u-bg));padding:0 6px 4px;margin:0 0 20px}
+.u-band{position:sticky;top:var(--hd,0px);z-index:3;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;background:var(--c);color:var(--u-card);margin:0 -6px;padding:7px 14px;border-radius:8px 8px 0 0}
+.u-band i{font-style:normal;font-weight:700;font-size:17px;min-width:1.1em;text-align:center}.u-band h2,.u-band h3{margin:0;padding:0;border:0;font-family:inherit;font-size:17px;font-weight:700;line-height:1.5;color:inherit}.u-band span{font-size:14px}
+details.u-sec{border-style:dashed;padding-bottom:0;margin-bottom:12px}details.u-sec[open]{padding-bottom:4px}
+details.u-sec>.u-band{background:color-mix(in srgb,var(--c) 14%,var(--u-bg));color:var(--u-fg);cursor:pointer;list-style:none;border-radius:8px}
+details.u-sec>.u-band::-webkit-details-marker{display:none}details.u-sec>.u-band::after{content:"펼치기";margin-left:auto;font-size:14px;color:var(--u-accent);text-decoration:underline}details.u-sec[open]>.u-band::after{content:"접기"}
+.u-row{background:var(--u-card);color:var(--u-fg);border:1px solid var(--u-line);border-left:5px solid var(--c);border-radius:7px;margin:5px 0;scroll-margin-top:calc(var(--hd,0px) + 50px)}
+.u-row>summary{list-style:none;color:var(--u-fg);cursor:pointer;padding:9px 13px;display:grid;grid-template-columns:minmax(0,1fr) var(--u-side,220px);gap:4px 22px;align-items:center}
+.u-row>summary::-webkit-details-marker{display:none}.u-row>summary:hover .u-nm{text-decoration:underline}.u-row:target{outline:3px solid var(--u-accent);outline-offset:1px}
+.u-row>summary>*{min-width:0;overflow-wrap:anywhere}.u-list{scroll-margin-top:calc(var(--hd,0px) + 12px)}
+.u-nm{word-break:keep-all;font-size:16px;font-weight:700;line-height:1.45}.u-one{display:block;font-size:15px;line-height:1.55;margin-top:1px}.u-sub{display:block;font-size:13px;color:var(--u-muted);line-height:1.5}
+.u-tag{display:inline-block;font-size:12.5px;font-weight:600;line-height:1.5;padding:0 7px;border-radius:4px;border:1px solid var(--u-line);background:var(--u-bg);color:var(--u-fg);margin-right:6px;vertical-align:1px}
+.u-meta{font-size:13.5px;line-height:1.6;color:var(--u-muted)}.u-meta b{color:var(--u-fg);font-weight:600}
+.u-dt{border-top:1px solid var(--u-line);padding:8px 15px 12px;font-size:15px;line-height:1.65;overflow-wrap:anywhere}.u-dt p{margin:6px 0;font-size:inherit}.u-dt ul{margin:6px 0;padding-left:1.2em}
+/* 5 단계 진행선 */
+.u-tr{display:grid;grid-template-columns:repeat(var(--n),1fr);font-size:12.5px;line-height:1.35;text-align:center;color:var(--u-muted)}
+.u-tr>span{position:relative;padding-top:27px}.u-tr>span::before{content:attr(data-m);position:absolute;left:50%;top:2px;transform:translateX(-50%);width:20px;height:20px;box-sizing:border-box;border-radius:50%;background:var(--u-card);border:1.5px solid var(--u-ctl);z-index:1;font-size:11.5px;font-weight:700;line-height:17px;color:var(--u-card)}
+.u-tr>span:not(:first-child)::after{content:"";position:absolute;right:50%;width:100%;top:11px;border-top:1.5px dotted var(--u-ctl)}
+.u-tr .on::before{background:var(--u-accent);border-color:var(--u-accent)}.u-tr .on:not(:first-child)::after{border-top:3px solid var(--u-accent);top:10.5px}
+.u-tr .now{color:var(--u-fg);font-weight:700}.u-tr .now::before{background:var(--c);border-color:var(--c);box-shadow:0 0 0 2px var(--u-card),0 0 0 4px var(--c)}
+.u-tr .no::before{background:var(--s-fail);border-color:var(--s-fail)}.u-tr .na::before{border-style:dotted}
+/* 6 바닥글 한 줄 */
+.u-foot{border-top:1px solid var(--u-line);margin-top:36px;padding:14px 0 30px;font-size:13px;color:var(--u-muted);display:flex;flex-wrap:wrap;gap:4px 18px}.u-foot a{color:inherit}
+.u-main [hidden],.u-list [hidden]{display:none!important}
+@media(max-width:900px){.u-row>summary{grid-template-columns:minmax(0,1fr);padding:9px 11px}.u-filters select{flex:1 1 40%;min-width:0}.u-band span{flex-basis:100%;padding-left:calc(1.1em + 14px)}.u-sec{margin-bottom:16px}
+ .u-row:not([open]) .u-one{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}}
+/* 글 칸 너비 */
+.u-prose{max-width:800px}
+/* 7 Quarto 사이트. 위 막대가 스크롤에 따라 숨으면 묶음 띠를 맨 위에 붙인다 */
+:root:has(#quarto-header.headroom--unpinned){--hd:0px!important}
+main .u-band h2,main .u-band h3{margin:0!important;opacity:1}.u-band .anchorjs-link{display:none}
 #quarto-header .u-hub{border-bottom:1px solid var(--u-line)}
+.nav-footer,.nav-footer .nav-footer-center,.nav-footer p{font-size:13px!important}
+
+/* 미국 연구 쪽 공통 부품. 정본은 projects/US_Congress/site_common/r-common.css 이고 각 저장소에는 사본을 둔다. 허브(hub.html)의 색과 모양을 옮겼고 이름은 모두 r- 로 시작한다. */
+:root{--ink:#17243b;--soft:#52627a;--page:#f4f6fa;--paper:#fff;--card2:#f8fafc;--edge:#c6d1e0;--hair:#dde4ee;--link:#1f4fa3;--c:#0d6356;--tint:#dff0ec;--cl:#a5d0c7;--on:#fff}
+.congress{--c:#0d6356;--tint:#dff0ec;--cl:#a5d0c7}.y2028{--c:#673a99;--tint:#eee6f8;--cl:#cfbbe6}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body.r{margin:0;background:var(--page);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.r main{max-width:1240px;margin:0 auto;padding:0 16px 40px}.r a{color:var(--link)}
+.r :focus-visible{outline:3px solid #2457ba;outline-offset:2px}
+.r-hub{max-width:1240px;margin:0 auto;padding:7px 16px;font-size:13px}.r-hub a{color:var(--soft);text-decoration:none}.r-hub a:hover{text-decoration:underline}
+/* 제목 띠. 허브의 큰 묶음 머리와 같은 색, 같은 둥글기 */
+.r-head{background:var(--c);color:var(--on);border-radius:16px 16px 0 0;padding:11px 16px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px}
+.r-head h1{font-size:1.5rem;line-height:1.3;letter-spacing:-.02em;margin:0;font-weight:750}.r-head p{margin:0;font-size:.9rem;flex:1 1 auto}.r-head .r-asof{flex:none;font-weight:700}
+.r-nav{margin-top:0;display:flex;flex-wrap:wrap;gap:0 4px;background:var(--paper);border:1px solid var(--cl);border-top:0;border-radius:0 0 10px 10px;padding:0 8px;margin-bottom:14px}
+.r-nav a{display:inline-flex;align-items:center;min-height:40px;padding:0 9px;font-size:.88rem;color:var(--ink);text-decoration:none}.r-nav a:hover{text-decoration:underline}.r-nav a[aria-current]{font-weight:750;color:var(--c)}
+.r-note{margin:0 0 12px;font-size:.92rem}.r-note b{color:var(--c)}
+/* 구역 상자. 허브의 작은 묶음과 같이 위쪽 테두리만 굵다 */
+.r-two{display:grid;grid-template-columns:minmax(0,1fr) 392px;gap:14px;align-items:start}
+.r-box{min-width:0;background:var(--paper);border:2px solid var(--cl);border-top:5px solid var(--c);border-radius:10px;padding:10px 14px 12px;margin:0 0 14px;scroll-margin-top:12px}
+.r-bh{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;margin-bottom:6px}.r-bh h2{margin:0;padding:0;border:0;font-size:1.18rem;line-height:1.4;color:var(--c);font-weight:750}.r-bh span{font-size:.86rem;color:var(--soft)}.r-bh .r-end{margin-left:auto}
+/* 소식. 왼쪽에 날짜, 오른쪽에 그날의 일 */
+.r-day{display:grid;grid-template-columns:74px minmax(0,1fr);gap:0 12px;border-top:1px solid var(--hair);padding:9px 0}.r-day:first-of-type{border-top:0;padding-top:4px}
+.r-date{font-size:.98rem;font-weight:750;line-height:1.45}.r-date small{display:block;font-weight:400;font-size:.8rem;color:var(--soft)}
+.r-it+.r-it{margin-top:10px;padding-top:10px;border-top:1px dotted var(--edge)}
+.r-more{font:inherit;font-size:.9rem;font-weight:600;color:var(--c);background:var(--card2);border:1px solid var(--cl);border-radius:8px;min-height:40px;padding:5px 14px;cursor:pointer;width:100%;text-align:left}
+.r-more::before{content:"＋ ";font-weight:700}.r-more[aria-expanded=true]::before{content:"－ "}.r-more:hover{border-color:var(--c)}.r-more+.r-more,.r-days+.r-more,.r-hid+.r-more{margin-top:8px}
+.r-min{font-size:.9rem;list-style:none;margin:6px 0 2px;padding:0}.r-min li{display:grid;grid-template-columns:74px minmax(0,1fr);gap:0 12px;padding:4px 0}.r-min time{color:var(--soft)}
+/* 상태 부품. 네모 하나가 한 건이다 */
+.r-st{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:0 8px;width:100%;text-align:left;font:inherit;color:inherit;text-decoration:none;background:none;border:0;border-top:1px solid var(--hair);padding:7px 2px;cursor:pointer}
+.r-st:first-of-type{border-top:0}.r-st:hover b{text-decoration:underline}.r-st>i{font-style:normal;font-weight:700;color:var(--sc);text-align:center}.r-st b{font-size:.96rem}.r-st strong{font-size:1.2rem;line-height:1.3;color:var(--sc)}
+.r-sq{grid-column:2/4;display:flex;flex-wrap:wrap;gap:3px;margin-top:2px}.r-sq u{width:12px;height:12px;border-radius:2px;border:1.5px solid var(--sc);text-decoration:none}.r-sq u.k{background:var(--sc)}
+.r-key{font-size:.82rem;color:var(--soft);display:flex;flex-wrap:wrap;gap:2px 14px;margin:6px 0 0}.r-key u{display:inline-block;width:11px;height:11px;border:1.5px solid var(--soft);border-radius:2px;margin-right:5px;vertical-align:-1px}.r-key u.k{background:var(--soft)}
+.s-pres{--sc:#6d28d9}.s-both{--sc:#9d1c8f}.s-one{--sc:#15803d}.s-fail{--sc:#b42318}.s-live{--sc:#4c51bf}.s-moved{--sc:#0e7490}.s-stale{--sc:#6b5a4a}.s-intro{--sc:#525c67}.s-end{--sc:#3d6059}
+/* 바로가기 카드 */
+.r-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px}.r-card{display:block;background:var(--card2);border:1px solid var(--edge);border-radius:10px;padding:10px 12px;color:inherit!important;text-decoration:none}.r-card:hover{border-color:var(--c)}.r-card b{display:block}.r-card span{font-size:.88rem;color:var(--soft)}
+.r-foot{font-size:.84rem;color:var(--soft);border-top:1px solid var(--edge);padding-top:12px;margin-top:24px;display:flex;flex-wrap:wrap;gap:2px 18px}
+.r [hidden]{display:none!important}
+#r-tip{position:fixed;z-index:20;pointer-events:none;background:#17243b;color:#fff;font-size:13px;line-height:1.45;padding:5px 9px;border-radius:6px;max-width:260px}
+@media(max-width:1000px){.r-two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.r main{padding:0 12px 32px}.r-hub{padding:7px 12px}.r-head{border-radius:14px 14px 0 0;padding:10px 13px}.r-head h1{font-size:1.3rem}.r-head p{flex-basis:100%;order:3}.r-nav{padding:0 4px;margin-bottom:12px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.r-nav a{white-space:nowrap;flex:none}.r-nav a{padding:0 7px}.r-box{padding:9px 11px 11px}.r-day,.r-min li{grid-template-columns:52px minmax(0,1fr);gap:0 8px}.r-bh .r-end{margin-left:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Quarto 쪽에 r- 부품을 얹을 때 맞추는 것. 쪽마다 맨 위에 .r-hub와 .r-top(제목 띠와 메뉴)을 적고 Quarto의 막대와 제목은 숨긴다. */
+html{font-size:16px}
+body.r p,body.r li,body.r td,body.r th,body.r summary,body.r h1,body.r h2,body.r h3,body.r h4{font-family:inherit}
+.r-top{max-width:1240px;margin:0 auto;padding:0 16px}body.r #title-block-header,body.r .nav-footer{display:none}
+body.r #quarto-content .r-top,body.r #quarto-content>.r-hub{padding-left:0;padding-right:0}body.r #quarto-content>*{padding-top:0}
+body.r #quarto-content{display:block;max-width:1240px;margin:0 auto;padding:0 16px 8px}body.r #quarto-content>main{margin:0;padding:0 0 8px;max-width:none}
+body.r main h2{color:var(--c);font-size:1.3rem;font-weight:750;border:0;padding:0;margin:24px 0 8px;scroll-margin-top:12px}body.r main h3{font-size:1.08rem;font-weight:700;margin:18px 0 6px}body.r main h4{font-size:1rem;font-weight:700;margin:14px 0 4px}
+body.r main p,body.r main li{font-size:1rem;line-height:1.7}body.r .r-head h1{font-family:inherit;color:inherit}body.r .r-head p{font-size:.9rem;line-height:1.6}
+body.r .r-bh h2{margin:0!important;font-size:1.18rem}body.r main .u-band h2,body.r main .u-band h3{margin:0;font-size:17px;color:inherit}body.r td,body.r th,body.r main td a{overflow-wrap:break-word!important;word-break:keep-all!important}body.r .r-foot{max-width:1208px;margin-left:auto;margin-right:auto;padding-bottom:28px}
+body.r details>summary{color:inherit}
+body.r .nav-tabs .nav-link{color:var(--ink)}body.r .nav-tabs .nav-link.active{color:var(--c);font-weight:700}
+@media(max-width:600px){.r-top,body.r #quarto-content{padding-left:12px;padding-right:12px}body.r .r-head h1{font-size:1.3rem}body.r .r-foot{margin-left:12px;margin-right:12px}}
+/* 목차가 있는 쪽은 오른쪽에 두고 띠는 두 칸에 걸친다. 좁은 화면에서는 숨긴다 */
+body.r #quarto-margin-sidebar{display:none}
+@media(min-width:1000px){body.r #quarto-content:has(#TOC){display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:0 32px;align-content:start}body.r #quarto-content:has(#TOC)>*{grid-column:1/-1}body.r #quarto-content:has(#TOC)>main{grid-column:1}
+body.r #quarto-content:has(#TOC)>#quarto-margin-sidebar{display:block;grid-column:2;position:sticky;top:12px;align-self:start;max-height:calc(100vh - 24px);overflow-y:auto;margin:132px 0 0;padding:8px 0 0;width:auto;height:auto;font-size:13px}body.r #quarto-content:has(#TOC) :is(.r-hub,.r-top){margin-right:-242px}body.r #TOC a{font-size:13px;line-height:1.45}}
+/* 2026 선거 사이트 네 곳이 함께 쓰는 것. 색은 허브의 2026 선거 묶음과 같다. quarto_look.py가 얹는 쪽에서만 쓴다 */
+.election{--c:#1f4fa3;--tint:#e4ecfa;--cl:#b4c8eb;--dem:#1b5fae;--rep:#b3261e}:root{color-scheme:light}
+body.r{padding-top:0!important}body.r #quarto-content{min-height:0}
+.r-hub{display:flex;gap:4px 18px}body.r main a:not(.r-card):not(.r-st){color:var(--link)}
+body.r .r-nav #quarto-search{margin-left:auto;display:flex;align-items:center}.r-nav .aa-DetachedSearchButton{min-height:34px;border:0;background:none;color:var(--ink)}.r-nav .aa-SubmitIcon,.r-nav svg{color:var(--c)!important;opacity:1}
+body.r .r-head p{flex-basis:100%;order:3}body.r .r-head .r-asof{margin-left:auto;font-size:.88rem}
+body.r #quarto-content:has(#TOC)>#quarto-margin-sidebar{margin-top:0;grid-row:1}body.r #quarto-content:has(#TOC)>main{grid-row:1}body.r #TOC .nav-link{color:var(--soft)}body.r #TOC .nav-link.active{color:var(--c);border-left-color:var(--c)}
+/* 모든 쪽 목록 */
+.r-all{margin:-6px 0 14px;font-size:.88rem}.r-all summary{cursor:pointer;display:inline-flex;align-items:center;min-height:34px;padding:0 9px;color:var(--c)!important;font-weight:600}.r-all>div{columns:4 210px;column-gap:20px;background:var(--paper);border:1px solid var(--cl);border-radius:10px;padding:12px 16px}
+.r-all>div>div{break-inside:avoid;margin-bottom:10px}.r-all b{display:block;color:var(--c)}.r-all a{display:block;padding:3px 0;color:var(--ink);text-decoration:none}.r-all a:hover{text-decoration:underline}.r-all a[aria-current]{font-weight:750;color:var(--c)}
+.r-ended{margin:0 0 14px!important;padding:10px 14px;border-radius:10px;border:2px solid #6b5a4a;background:#f6f1ea;color:#3f342a;font-size:.95rem!important}.r-ended b{margin-right:8px}
+/* 선거 결과. 파랑이 민주, 빨강이 공화 */
+.e-res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 26px}.e-res h3{margin:0!important;font-size:.95rem!important;font-weight:650!important}
+.e-n{display:flex;justify-content:space-between;align-items:baseline}.e-n b{font-size:1.85rem;line-height:1.3;font-weight:780;letter-spacing:-.03em}.e-n small{font-size:.84rem;font-weight:600;letter-spacing:0;margin:0 3px}.e-n b:first-child{color:var(--dem)}.e-n b:last-child{color:var(--rep)}
+.e-bar{position:relative;display:flex;height:14px;gap:2px;margin:2px 0 4px}.e-bar i{border-radius:2px}.e-bar i:first-child{background:var(--dem)}.e-bar i:last-child{background:var(--rep);flex:1}.e-bar::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;border-left:2px solid var(--ink)}
+.e-res p{margin:0!important;font-size:.86rem!important;line-height:1.5!important;color:var(--soft)}
+/* 좁은 화면의 표 */
+.r-wide{overflow-x:auto;max-width:100%}body.r .r-wide table{margin-bottom:.6rem}
+@media(max-width:700px){.e-res{grid-template-columns:minmax(0,1fr);gap:12px}.r-all>div{columns:2 140px}
+body.r table.r-stack,body.r .r-stack tbody,body.r .r-stack tr,body.r .r-stack td{display:block;width:auto!important;text-align:left!important}body.r .r-stack thead,body.r .r-stack colgroup{display:none}
+body.r .r-stack tr{border:1px solid var(--edge);border-radius:8px;background:var(--paper);padding:6px 11px;margin:0 0 8px}body.r .r-stack td{border:0!important;padding:3px 0!important;background:none!important;box-shadow:none!important;white-space:normal!important;min-width:0!important}
+.r-stack td::before{content:attr(data-l);display:block;font-size:.8rem;font-weight:600;color:var(--soft)}.r-stack td:first-child::before{display:none}.r-stack td:first-child{font-weight:700;font-size:1.02rem}.r-stack td:empty{display:none}}
+body.r main .r-key{font-size:.84rem;line-height:1.6;margin:8px 0 0}body.r main .r-note{font-size:.98rem;line-height:1.65;margin:0 0 12px}body.r main .r-key a{color:var(--link)}
 /* 이 사이트 값 */
-/* 이 사이트 값. u-head.html은 projects/US_Congress/site_common/mk_quarto.py가 이 파일로 만든다 */
-:root{--u-bg:#fcfcf9;--u-hub-bg:#f3f3ec}
-.navbar .nav-link{color:#3d4653!important}.navbar .nav-link:hover,.navbar .nav-link.active{color:#1f3a5f!important}.navbar .nav-link.active{font-weight:700}
-.navbar .navbar-brand,.navbar .navbar-title{color:#1f3a5f!important}.navbar-toggler{border-color:#7b8490!important}.navbar-toggler-icon{filter:invert(1) brightness(.4)}
-#quarto-search .aa-DetachedSearchButtonIcon,#quarto-search .aa-DetachedSearchButtonIcon svg,#quarto-search .aa-SubmitIcon{color:#3d4653!important}
+/* 이 사이트 값. u-head.html은 projects/US_Congress/site_common/mk_quarto.py theme theme/u-site.css --list --r --elect 가 이 파일로 만든다 */
+:root{--u-bg:#f4f6fa;--u-card:#fff;--u-fg:#17243b;--u-muted:#52627a;--u-line:#c6d1e0;--u-accent:#1f4fa3;--muted:#52627a}
+/* 첫 화면. 선거 결과와 지금 상태 */
+.m-r{display:grid;grid-template-columns:104px 116px minmax(0,1fr) auto;gap:2px 10px;align-items:center;border-top:1px solid var(--hair);padding:7px 2px;font-size:.95rem}.m-r:first-of-type{border-top:0}.m-r a{font-weight:650}.m-r>span,.m-r em{color:var(--soft);font-style:normal;font-size:.9rem}
+.m-r>div{display:flex;align-items:center;gap:7px;padding-right:74px}.m-r i{height:12px;border-radius:2px;background:var(--dem);flex:none}.m-r>div em{margin-right:-74px}.m-r i.R{background:var(--rep)}.m-r em{white-space:nowrap}.m-r>b{font-weight:700;color:var(--dem);white-space:nowrap}.m-r>b.R{color:var(--rep)}.m-g{grid-template-columns:86px minmax(0,1fr) auto 76px}.m-g em{text-align:right}
+body.r .m-is{font-weight:650;margin:0 0 2px}body.r .m-now{list-style:none;padding:0;margin:0}body.r .m-now li{border-top:1px solid var(--hair);padding:8px 0;font-size:.96rem;line-height:1.6}body.r .m-p{font-size:.96rem;line-height:1.65;margin:0 0 9px}body.r .r-box h3{font-size:.95rem!important;margin:12px 0 4px!important}
+body.r .m-was{background:var(--card2);border:1px solid var(--edge);border-left:5px solid var(--c);border-radius:8px;padding:9px 14px}
+@media(max-width:700px){.m-r{grid-template-columns:minmax(0,1fr) auto}.m-r>b{grid-column:2;grid-row:1}.m-r:not(.m-g)>div{grid-column:1/-1}.m-g em{grid-column:2;grid-row:2}}
+/* 옛 custom.scss와 표에서 명도 대비가 4.5에 못 미치거나 12px보다 작던 글자 */
+body.r .muted,body.r .text-muted,body.r .tm-key,body.r .tilemap-legend,body.r .tilemap-cap,body.r .rt-src,body.r .cook-src,body.r .rcard-mu,body.r .rcard-lk,body.r .kpi-sub,body.r .kpi-label,body.r .rmx-mon,body.r .rmx-note,body.r .rmx-legend,body.r .rmx-note b,body.r .rmx-legend b,body.r .rmx-drv-m,body.r .spec-sub,body.r .spec-axis,body.r .spec-axis span,body.r .spec-name,body.r .sc-name span,body.r .sc-desc,body.r .mkt-note,body.r .mkt-src,body.r .pt-empty,body.r .pt-thin,body.r .pt-sub,body.r .cand-credit,body.r .cand-credit a,body.r .cand-en,body.r .cand-name em,body.r .rmx-unk{color:var(--soft)!important}
+body.r .tilemap-legend,body.r .tilemap-cap,body.r .rt-src,body.r .cook-src,body.r .rcard-mu,body.r .rcard-lk,body.r .kpi-sub,body.r .rmx-mon,body.r .rmx-note,body.r .rmx-legend,body.r .state-note,body.r .state-note *,body.r .state-rating,body.r .sc-desc,body.r .rmx-cell,body.r .rmx-state,body.r .rmx-drv-m,body.r .spec-axis,body.r .spec-name,body.r .mkt-note,body.r .mkt-src,body.r .mkt-flag,body.r .cand-credit,body.r .bd,body.r .rt-hold,body.r .rt-div,body.r .kp-legend,body.r .ledger-ft,body.r .ledger-st,body.r .hist-ft,body.r main sub,body.r main sup{font-size:12px!important}
+body.r main code{font-size:max(12px,.87em)}body.r .rt-div{color:#8f3f05}.r .rt-tu .rt-div{color:#7a3503}body.r .kpi-value[style*="245, 158, 11"],body.r .kpi-value[style*=f59e0b]{color:#8f5a00!important}
+body.r .rmx-kd{background:#3a78b5}body.r .rmx-kr{background:#b8472f}body.r .page-item.active .page-link{background:var(--c);border-color:var(--c);color:#fff!important}
+/* 넓은 그림과 격자는 그 칸 안에서만 옆으로 민다 */
+body.r .rcard,body.r .tilemap,body.r .rmx-grid,body.r .cook-bar-wrap{overflow-x:auto}.r .pt-svg{min-width:900px;max-height:none}.r .tilemap svg{min-width:540px}.r .rmx-grid{grid-template-columns:42px repeat(var(--rmx-cols,5),minmax(58px,1fr))}.r .rmx-wrap{grid-template-columns:minmax(0,1fr)}.r .pt-ax,.r .pt-zlab{font-size:11.5px;fill:var(--soft)}.r .pt-lab-m{fill:var(--soft)}
+/* 요약과 안내 상자 */
+body.r .summary{background:var(--card2);border:1px solid var(--edge);border-left:5px solid var(--c)}body.r .takeaway{background:var(--tint);color:var(--ink);border-radius:10px;padding:1.1rem 1.2rem;text-align:left}body.r .takeaway .tk-kicker,body.r .takeaway .tk-sub{color:var(--soft);letter-spacing:0;font-size:.88rem}body.r .takeaway .tk-big{font-family:inherit;font-size:1.45rem}body.r .takeaway a{color:var(--link)}body.r .kw-theme,body.r .kr-box::before{color:#a33c06}
+body.r h1,body.r h2,body.r h3,body.r .title,body.r .listing-title{font-family:inherit}
+body.r main :has(> svg[aria-label^="재획정"]),body.r main :has(> svg[aria-label^="지역구 2024"]),body.r main :has(> .hist-svg),body.r .cook-bar-wrap{overflow-x:auto}
+body.r svg[aria-label^="재획정"]{min-width:690px;max-width:690px!important}body.r svg[aria-label^="지역구 2024"]{min-width:820px;max-width:820px!important}.r .hist-svg{min-width:1010px;max-height:none}.r .hist-nm{font-size:8.7px;fill:var(--ink)}.r .cook-bar-wrap svg{min-width:860px}
+body.r td[style*="#577CCC" i]{color:#000!important}body.r td[style*="#244999" i],body.r td[style*="#D22532" i]{color:#fff!important}
+body.r .cand-fact b.t-str,body.r .t-str{color:#1f6b2f}body.r sub,body.r sup{font-size:12px!important}
+body.r main :has(> svg[aria-labelledby^="rd-title"]){overflow-x:auto}body.r svg[aria-labelledby^="rd-title"]{min-width:875px;max-width:875px!important}
 </style>

@@ -19,6 +19,7 @@ project:
     - "!*conflicted copy*"
     - "!*충돌*사본*"
   pre-render: scripts/write_status.py   # 허브가 읽는 status.json (자료 기준일)
+  post-render: scripts/look_site.py    # 제목 띠와 메뉴 (scripts/look_site.py의 ENDED로 보관 띠를 켠다)
   resources:
     - status.json
     - hub.html

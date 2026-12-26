@@ -1,5 +1,23 @@
-/* 이 사이트 값. u-head.html은 projects/US_Congress/site_common/mk_quarto.py가 이 파일로 만든다 */
-:root{--u-bg:#fcfcf9;--u-hub-bg:#f3f3ec}
-.navbar .nav-link{color:#3d4653!important}.navbar .nav-link:hover,.navbar .nav-link.active{color:#1f3a5f!important}.navbar .nav-link.active{font-weight:700}
-.navbar .navbar-brand,.navbar .navbar-title{color:#1f3a5f!important}.navbar-toggler{border-color:#7b8490!important}.navbar-toggler-icon{filter:invert(1) brightness(.4)}
-#quarto-search .aa-DetachedSearchButtonIcon,#quarto-search .aa-DetachedSearchButtonIcon svg,#quarto-search .aa-SubmitIcon{color:#3d4653!important}
+/* 이 사이트 값. u-head.html은 projects/US_Congress/site_common/mk_quarto.py theme theme/u-site.css --list --r --elect 가 이 파일로 만든다 */
+:root{--u-bg:#f4f6fa;--u-card:#fff;--u-fg:#17243b;--u-muted:#52627a;--u-line:#c6d1e0;--u-accent:#1f4fa3;--muted:#52627a}
+/* 첫 화면. 선거 결과와 지금 상태 */
+.m-r{display:grid;grid-template-columns:104px 116px minmax(0,1fr) auto;gap:2px 10px;align-items:center;border-top:1px solid var(--hair);padding:7px 2px;font-size:.95rem}.m-r:first-of-type{border-top:0}.m-r a{font-weight:650}.m-r>span,.m-r em{color:var(--soft);font-style:normal;font-size:.9rem}
+.m-r>div{display:flex;align-items:center;gap:7px;padding-right:74px}.m-r i{height:12px;border-radius:2px;background:var(--dem);flex:none}.m-r>div em{margin-right:-74px}.m-r i.R{background:var(--rep)}.m-r em{white-space:nowrap}.m-r>b{font-weight:700;color:var(--dem);white-space:nowrap}.m-r>b.R{color:var(--rep)}.m-g{grid-template-columns:86px minmax(0,1fr) auto 76px}.m-g em{text-align:right}
+body.r .m-is{font-weight:650;margin:0 0 2px}body.r .m-now{list-style:none;padding:0;margin:0}body.r .m-now li{border-top:1px solid var(--hair);padding:8px 0;font-size:.96rem;line-height:1.6}body.r .m-p{font-size:.96rem;line-height:1.65;margin:0 0 9px}body.r .r-box h3{font-size:.95rem!important;margin:12px 0 4px!important}
+body.r .m-was{background:var(--card2);border:1px solid var(--edge);border-left:5px solid var(--c);border-radius:8px;padding:9px 14px}
+@media(max-width:700px){.m-r{grid-template-columns:minmax(0,1fr) auto}.m-r>b{grid-column:2;grid-row:1}.m-r:not(.m-g)>div{grid-column:1/-1}.m-g em{grid-column:2;grid-row:2}}
+/* 옛 custom.scss와 표에서 명도 대비가 4.5에 못 미치거나 12px보다 작던 글자 */
+body.r .muted,body.r .text-muted,body.r .tm-key,body.r .tilemap-legend,body.r .tilemap-cap,body.r .rt-src,body.r .cook-src,body.r .rcard-mu,body.r .rcard-lk,body.r .kpi-sub,body.r .kpi-label,body.r .rmx-mon,body.r .rmx-note,body.r .rmx-legend,body.r .rmx-note b,body.r .rmx-legend b,body.r .rmx-drv-m,body.r .spec-sub,body.r .spec-axis,body.r .spec-axis span,body.r .spec-name,body.r .sc-name span,body.r .sc-desc,body.r .mkt-note,body.r .mkt-src,body.r .pt-empty,body.r .pt-thin,body.r .pt-sub,body.r .cand-credit,body.r .cand-credit a,body.r .cand-en,body.r .cand-name em,body.r .rmx-unk{color:var(--soft)!important}
+body.r .tilemap-legend,body.r .tilemap-cap,body.r .rt-src,body.r .cook-src,body.r .rcard-mu,body.r .rcard-lk,body.r .kpi-sub,body.r .rmx-mon,body.r .rmx-note,body.r .rmx-legend,body.r .state-note,body.r .state-note *,body.r .state-rating,body.r .sc-desc,body.r .rmx-cell,body.r .rmx-state,body.r .rmx-drv-m,body.r .spec-axis,body.r .spec-name,body.r .mkt-note,body.r .mkt-src,body.r .mkt-flag,body.r .cand-credit,body.r .bd,body.r .rt-hold,body.r .rt-div,body.r .kp-legend,body.r .ledger-ft,body.r .ledger-st,body.r .hist-ft,body.r main sub,body.r main sup{font-size:12px!important}
+body.r main code{font-size:max(12px,.87em)}body.r .rt-div{color:#8f3f05}.r .rt-tu .rt-div{color:#7a3503}body.r .kpi-value[style*="245, 158, 11"],body.r .kpi-value[style*=f59e0b]{color:#8f5a00!important}
+body.r .rmx-kd{background:#3a78b5}body.r .rmx-kr{background:#b8472f}body.r .page-item.active .page-link{background:var(--c);border-color:var(--c);color:#fff!important}
+/* 넓은 그림과 격자는 그 칸 안에서만 옆으로 민다 */
+body.r .rcard,body.r .tilemap,body.r .rmx-grid,body.r .cook-bar-wrap{overflow-x:auto}.r .pt-svg{min-width:900px;max-height:none}.r .tilemap svg{min-width:540px}.r .rmx-grid{grid-template-columns:42px repeat(var(--rmx-cols,5),minmax(58px,1fr))}.r .rmx-wrap{grid-template-columns:minmax(0,1fr)}.r .pt-ax,.r .pt-zlab{font-size:11.5px;fill:var(--soft)}.r .pt-lab-m{fill:var(--soft)}
+/* 요약과 안내 상자 */
+body.r .summary{background:var(--card2);border:1px solid var(--edge);border-left:5px solid var(--c)}body.r .takeaway{background:var(--tint);color:var(--ink);border-radius:10px;padding:1.1rem 1.2rem;text-align:left}body.r .takeaway .tk-kicker,body.r .takeaway .tk-sub{color:var(--soft);letter-spacing:0;font-size:.88rem}body.r .takeaway .tk-big{font-family:inherit;font-size:1.45rem}body.r .takeaway a{color:var(--link)}body.r .kw-theme,body.r .kr-box::before{color:#a33c06}
+body.r h1,body.r h2,body.r h3,body.r .title,body.r .listing-title{font-family:inherit}
+body.r main :has(> svg[aria-label^="재획정"]),body.r main :has(> svg[aria-label^="지역구 2024"]),body.r main :has(> .hist-svg),body.r .cook-bar-wrap{overflow-x:auto}
+body.r svg[aria-label^="재획정"]{min-width:690px;max-width:690px!important}body.r svg[aria-label^="지역구 2024"]{min-width:820px;max-width:820px!important}.r .hist-svg{min-width:1010px;max-height:none}.r .hist-nm{font-size:8.7px;fill:var(--ink)}.r .cook-bar-wrap svg{min-width:860px}
+body.r td[style*="#577CCC" i]{color:#000!important}body.r td[style*="#244999" i],body.r td[style*="#D22532" i]{color:#fff!important}
+body.r .cand-fact b.t-str,body.r .t-str{color:#1f6b2f}body.r sub,body.r sup{font-size:12px!important}
+body.r main :has(> svg[aria-labelledby^="rd-title"]){overflow-x:auto}body.r svg[aria-labelledby^="rd-title"]{min-width:875px;max-width:875px!important}
