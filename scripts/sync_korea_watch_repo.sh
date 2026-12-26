@@ -1,6 +1,6 @@
 #!/bin/zsh
 # Korea Watch 독립 사이트(woochangkang/korea-watch-2026)에 동향 DB를 동기화하고 push한다.
-#   _NIS korea_watch_db.csv → korea-watch-2026/data/korea_watch.csv → 한국어 제목 → 검사 → 커밋 → push
+#   _NIS korea_watch_db.csv → korea-watch-2026/data/korea_watch.csv → 한국어 제목 → 별 → 검사 → 커밋 → push
 #   push하면 그 저장소의 publish.yml이 렌더·배포한다.
 #
 # 배경(2026-12-01): 11-09 사이트 분리 뒤 publish_weekly.sh §2는 이 저장소(us_elections)의
@@ -25,7 +25,10 @@ python3 scripts/sync_korea_watch.py || { echo "[kw-repo] 동기화 실패 — �
 # 새 영어 기록에 한국어 제목을 붙인다(2026-12-26). 실패하거나 5분을 넘기면 영어로 두고 계속한다.
 python3 scripts/title_ko.py || echo "[kw-repo] ! 한국어 제목 단계 실패(영어로 두고 계속)"
 
-FILES=(data/korea_watch.csv data/korea_watch_ko.csv data/korea_watch_skip.csv)
+# 새 기록에 별 셋 여부를 매긴다(2026-12-26). 실패하거나 4분 30초를 넘기면 수집 값을 쓰고 계속한다.
+python3 scripts/stars.py || echo "[kw-repo] ! 별 매기기 단계 실패(수집 값을 쓰고 계속)"
+
+FILES=(data/korea_watch.csv data/korea_watch_ko.csv data/korea_watch_star.csv data/korea_watch_skip.csv)
 if git diff --quiet -- $FILES; then
   echo "[kw-repo] 변경 없음"
   exit 0
