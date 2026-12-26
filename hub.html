@@ -3,28 +3,169 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="미국 정치와 선거 연구 허브. 2026 중간선거, 미국과 한국, 미국 의회, 2028 대선을 다루는 사이트와 공개 저장소 바로가기">
+<meta name="description" content="미국 정치와 선거 연구 허브. 미국 의회와 미국 선거(2028 대선, 2026 중간선거)를 다루는 사이트와 공개 저장소 바로가기">
 <meta name="theme-color" content="#f4f6fa">
 <title>미국 정치와 선거 연구 허브</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#17243b;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.6}main{max-width:860px;margin:auto;padding:clamp(24px,5vw,56px) max(20px,env(safe-area-inset-left)) 32px}header{margin-bottom:28px}.eyebrow{font-size:.8rem;letter-spacing:.12em;color:#4a607c;font-weight:700}h1{font-size:clamp(2rem,5vw,2.8rem);line-height:1.2;margin:10px 0 14px;letter-spacing:-.04em}header p,footer{color:#52627a;margin:0}nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}a.card{display:flex;gap:16px;align-items:center;min-height:132px;padding:22px;background:#fff;border:1px solid #d7dfeb;border-radius:18px;text-decoration:none;color:inherit;box-shadow:0 3px 14px #17243b06}a.card:hover{border-color:#345cb1;background:#fafdff}a:focus-visible{outline:3px solid #2457ba;outline-offset:4px}.icon{display:grid;place-items:center;flex:none;width:44px;height:44px;background:#edf2fb;border-radius:13px;font-size:1.4rem}.copy{flex:1;min-width:0}.title{display:block;font-size:1.16rem;font-weight:750}.description{display:block;font-size:.92rem;color:#52627a;margin-top:5px;word-break:keep-all}.arrow{color:#52627a;font-size:1.3rem}.badge{display:inline-block;font-size:.72rem;font-weight:600;border-radius:6px;padding:2px 6px;margin-left:6px;background:#f0ede6;color:#685329}section{margin-bottom:30px}h2{font-size:1.1rem;letter-spacing:.02em;color:#2b3d5c;margin:0 0 12px;padding-left:4px}a.card{position:relative}.card .links{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap}.links a,.repo{font-size:.8rem;font-weight:600;color:#345cb1;text-decoration:none;border:1px solid #c9d6ec;border-radius:999px;padding:2px 10px;background:#f6f9fe}.links a:hover,.repo:hover{background:#e8f0fc}.cardwrap{display:flex;flex-direction:column;gap:0}footer{font-size:.84rem;margin-top:26px}footer p{margin:8px 0} @media(max-width:600px){nav{grid-template-columns:1fr}a.card{min-height:116px;padding:20px}header{margin-bottom:22px}}@media(prefers-reduced-motion:no-preference){a.card{transition:background .15s,border-color .15s}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f4f6fa;color:#17243b;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.6}
+main{max-width:1440px;margin:auto;padding:18px max(16px,env(safe-area-inset-left)) 24px}
+a:focus-visible{outline:3px solid #2457ba;outline-offset:3px}
+.eyebrow{font-size:.7rem;letter-spacing:.12em;color:#4a607c;font-weight:700}
+h1{font-size:1.7rem;line-height:1.2;margin:4px 0 6px;letter-spacing:-.04em}
+header p{font-size:.85rem;color:#52627a;margin:0}
 
-/* Compact shortcuts: two columns on phones, three to four on larger screens. */
-main{max-width:1200px;padding:24px max(12px,env(safe-area-inset-left)) 20px}header{margin-bottom:18px}.eyebrow{font-size:.7rem}h1{font-size:1.7rem;margin:4px 0 6px}header p{font-size:.85rem}section{margin-bottom:22px}h2{font-size:1rem;margin-bottom:9px}nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cardwrap{min-width:0}a.card{min-height:0;height:100%;align-items:flex-start;gap:9px;padding:12px;border-radius:12px}.icon{width:30px;height:30px;border-radius:8px;font-size:1.15rem}.title{font-size:.95rem;line-height:1.45;overflow-wrap:anywhere}.description{font-size:.76rem;line-height:1.45;margin-top:4px}.arrow,.repo-note{display:none}.badge{font-size:.66rem;margin:4px 0 0;padding:1px 5px}.card .links{display:none}.cardwrap>.links{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0!important}.repo{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:5px 8px;font-size:.74rem;border-radius:8px}.cardwrap>.links>.repo{flex:1}footer{margin-top:12px;font-size:.75rem}footer p{margin:4px 0}
-@media(max-width:600px){main{padding-top:16px}header{margin-bottom:14px}h1{font-size:1.5rem}a.card{flex-direction:column;gap:6px;padding:10px}.description{display:none}.title{font-size:.86rem}.badge{display:block;width:fit-content}.cardwrap{display:grid;grid-template-rows:1fr auto}.repo{font-size:.7rem;padding:4px 6px}}
-@media(min-width:720px){nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(min-width:1100px){nav{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.status{display:block;font-size:.72rem;line-height:1.4;margin-top:6px;color:#52627a}.status::before{content:"●";margin-right:4px;color:#9aa6b8}.status.ok::before,.summary.ok::before{color:#1f8a4c}.status.recent::before{color:#345cb1}.status.idle::before{color:#b8a27a}.status.late,.summary.late{color:#b3261e;font-weight:600}.status.late::before,.summary.late::before{color:#b3261e}.summary{font-size:.8rem;margin-top:6px!important}.summary::before{content:"●";margin-right:5px}.summary:empty{display:none}@media(max-width:600px){.status{font-size:.66rem}}
-.note{display:block;font-size:.72rem;line-height:1.4;margin-top:6px;color:#52627a}@media(max-width:600px){.note{font-size:.66rem}}
+/* 묶음 색: 진한 색(--c)은 제목 띠, 옅은 색(--bg)은 구역 배경, --line은 테두리 */
+.election{--c:#1f4fa3;--bg:#e4ecfa;--line:#b4c8eb}
+.congress{--c:#0d6356;--bg:#dff0ec;--line:#a5d0c7}
+.y2028{--c:#673a99;--bg:#eee6f8;--line:#cfbbe6}
+
+/* 목차 */
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
+.toc-group{display:flex;flex-wrap:wrap;align-items:center;gap:0 2px;background:#fff;border:1px solid var(--line);border-left:6px solid var(--c);border-radius:8px;padding:0 6px}
+.toc a{display:inline-flex;align-items:center;min-height:40px;padding:0 8px;font-size:.82rem;color:#33445f;text-decoration:none}
+.toc a.top{font-weight:750;font-size:.9rem;color:var(--c)}
+.toc a:hover{text-decoration:underline}
+
+/* 큰 묶음 */
+.columns{display:grid;gap:16px;align-items:start;margin-bottom:24px}
+.group{min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:16px;overflow:hidden;scroll-margin-top:12px}
+.group-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;background:var(--c);color:#fff;padding:9px 14px}
+h2{font-size:1.4rem;line-height:1.3;letter-spacing:-.02em;margin:0}
+.group-head p{margin:0;font-size:.84rem;flex:1}
+.count{font-size:.8rem;font-weight:700;white-space:nowrap}
+.group-body{padding:10px}
+
+/* 큰 묶음 안의 작은 묶음. 2028 대선 상자는 .y2028 색을 쓴다 */
+.subs{display:grid;gap:10px}
+.sub{background:#fff;border:1px solid var(--line);border-top:4px solid var(--c);border-radius:10px;padding:9px 10px 10px;scroll-margin-top:12px;min-width:0}
+.election .sub{border-width:2px;border-top-width:6px;border-color:var(--c)}
+.sub-head{display:flex;align-items:center;gap:8px;margin-bottom:8px;color:var(--c)}
+.num{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--c);color:#fff;font-size:.85rem;font-weight:750}
+h3{font-size:1.1rem;line-height:1.3;margin:0;flex:1}
+
+/* 카드: 제목 링크가 ::after로 카드 전체를 덮고, GitHub 링크만 그 위에 놓인다 */
+.cards{display:flex;flex-wrap:wrap;gap:8px}
+.card{position:relative;flex:1 1 190px;min-width:0;display:flex;gap:8px;padding:10px;background:#fff;border:1px solid #c6d1e0;border-radius:10px}
+.sub .card{background:#f8fafc}
+.card:hover{border-color:var(--c);box-shadow:0 0 0 1px var(--c)}
+.icon{display:grid;place-items:center;flex:none;width:30px;height:30px;background:var(--bg);border-radius:8px;font-size:1.15rem}
+.copy{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.title{font-size:.95rem;font-weight:750;line-height:1.45;overflow-wrap:anywhere;word-break:keep-all;color:inherit;text-decoration:none}
+.title::after{content:"";position:absolute;inset:0;border-radius:10px}
+.title:focus-visible{outline:none}
+.title:focus-visible::after{outline:3px solid #2457ba;outline-offset:2px}
+.badge{font-size:.66rem;font-weight:600;border-radius:6px;padding:1px 5px;margin-top:3px;background:#f0ede6;color:#685329}
+.description{font-size:.76rem;line-height:1.45;color:#52627a;margin-top:5px;word-break:keep-all}
+.note{font-size:.72rem;line-height:1.4;color:#52627a;margin-top:6px}
+.status{font-size:.72rem;line-height:1.4;color:#52627a;margin-top:6px;word-break:keep-all}
+.repo{position:relative;z-index:1;margin:auto 0 -6px -6px;padding:8px 6px 6px;font-size:.7rem;line-height:1.4;color:#4a607c;text-decoration:underline;text-underline-offset:2px}
+.repo:hover{color:var(--c)}
+
+.status::before,.summary::before{content:"●";margin-right:4px;color:#9aa6b8}
+.status.ok::before,.summary.ok::before{color:#1f8a4c}
+.status.recent::before{color:#345cb1}
+.status.idle::before{color:#b8a27a}
+.status.late,.summary.late{color:#b3261e;font-weight:600}
+.status.late::before,.summary.late::before{color:#b3261e}
+header .summary{font-size:.8rem;margin-top:6px}
+.summary:empty{display:none}
+footer{color:#52627a;font-size:.75rem}
+footer p{margin:4px 0}
+
+/* 넓은 화면은 의회와 선거를 두 열로, 760px보다 좁으면 한 열로 */
+@media(min-width:760px){.columns{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1200px){.columns{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+@media(max-width:600px){
+main{padding-top:16px;padding-left:12px;padding-right:12px}
+h1{font-size:1.5rem}
+.columns{gap:28px}
+.toc-group{width:100%}
+.group-head{padding:10px 14px}
+.group-head p{flex-basis:100%;order:3}
+h2{font-size:1.3rem;flex:1}
+.card{flex:1 1 calc(50% - 4px);flex-direction:column;gap:6px;padding:10px}
+.description{display:none}
+.title{font-size:.86rem}
+.status,.note{font-size:.7rem}
+.repo{padding-top:12px;padding-bottom:10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <main>
-<header><div class="eyebrow">US POLITICS &amp; ELECTIONS</div><h1>미국 정치와 선거 연구 허브</h1><p>2026 중간선거, 미국과 한국, 미국 의회, 2028 대선을 다루는 사이트 바로가기입니다. 카드를 누르면 페이지로, GitHub 단추를 누르면 공개 저장소로 갑니다.</p><p id="hub-summary" class="summary" aria-live="polite"></p></header>
-<section aria-labelledby="s1"><h2 id="s1">2026 중간선거</h2><nav aria-label="2026 중간선거"><div class="cardwrap"><a class="card" href="https://us-elections-2026.github.io/"><span class="icon" aria-hidden="true">🗳️</span><span class="copy"><span class="title">미국 선거</span><span class="description">2026 중간선거 전망과 한국어 브리핑</span><span class="status" data-repo="us-elections-2026/us-elections-2026.github.io" data-status-url="https://us-elections-2026.github.io/status.json">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/us-elections-2026/us-elections-2026.github.io" aria-label="미국 선거 — 공개 GitHub 저장소">GitHub 저장소</a></span></div><div class="cardwrap"><a class="card" href="https://us-elections-2026.github.io/redistricting-2026/"><span class="icon" aria-hidden="true">🗺️</span><span class="copy"><span class="title">선거구 재획정</span><span class="description">2026 재획정 상세 트래커 — 주별 지도 변화와 영향 지역구</span><span class="status" data-repo="us-elections-2026/redistricting-2026">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/us-elections-2026/redistricting-2026" aria-label="선거구 재획정 — 공개 GitHub 저장소">GitHub 저장소</a></span></div><div class="cardwrap"><a class="card" href="https://woochangkang.github.io/election-law-tracker-2026/"><span class="icon" aria-hidden="true">⚖️</span><span class="copy"><span class="title">선거법</span><span class="description">2026 미국 선거 법·제도 분쟁 트래커</span><span class="status" data-repo="woochangkang/election-law-tracker-2026" data-status-url="https://woochangkang.github.io/election-law-tracker-2026/status.json">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/woochangkang/election-law-tracker-2026" aria-label="선거법 — 공개 GitHub 저장소">GitHub 저장소</a></span></div><div class="cardwrap"><a class="card" href="https://woochangkang.github.io/campaign-tracker-2026-site/"><span class="icon" aria-hidden="true">📣</span><span class="copy"><span class="title">선거운동 추적<span class="badge">암호 필요</span></span><span class="description">2026 미국 선거운동 트래커 — 유세·토론·광고 · 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/campaign-tracker-2026-site" data-status-url="https://woochangkang.github.io/campaign-tracker-2026-site/status.json" data-ended>상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/woochangkang/campaign-tracker-2026-site" aria-label="선거운동 추적 — 공개 GitHub 저장소">GitHub 저장소</a></span></div><div class="cardwrap"><a class="card" href="https://woochangkang.github.io/gas-prices-2026/"><span class="icon" aria-hidden="true">⛽</span><span class="copy"><span class="title">유가</span><span class="description">미국 주별 휘발유·디젤 가격 트래커(AAA 일일·EIA 주간)</span><span class="status" data-repo="woochangkang/gas-prices-2026" data-status-url="https://woochangkang.github.io/gas-prices-2026/status.json">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/woochangkang/gas-prices-2026" aria-label="유가 — 공개 GitHub 저장소">GitHub 저장소</a></span></div></nav></section>
-<section aria-labelledby="s2"><h2 id="s2">미국과 한국</h2><nav aria-label="미국과 한국"><div class="cardwrap"><a class="card" href="https://woochangkang.github.io/korea-watch-2026/"><span class="icon" aria-hidden="true">🇰🇷</span><span class="copy"><span class="title">Korea Watch</span><span class="description">미국 정치권의 한국 관련 동향, 한미 조인트 팩트시트, 한국 기업 미국 공장과 선거</span><span class="status" data-repo="woochangkang/korea-watch-2026" data-status-url="https://woochangkang.github.io/korea-watch-2026/status.json">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/woochangkang/korea-watch-2026" aria-label="Korea Watch — 공개 GitHub 저장소">GitHub 저장소</a></span></div><div class="cardwrap"><a class="card" href="https://us-congress-watch.github.io/early-warning/"><span class="icon" aria-hidden="true">🚨</span><span class="copy"><span class="title">한국 관련 미 의회 조기경보<span class="badge">암호 필요</span></span><span class="description">한국과 관련된 미 의회 법안과 움직임 조기경보 · 매일 갱신 · 접속 후 암호 입력</span><span class="status" data-repo="us-congress-watch/early-warning">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/us-congress-watch/early-warning" aria-label="한국 관련 미 의회 조기경보 — 공개 GitHub 저장소">GitHub 저장소</a></span></div><div class="cardwrap"><a class="card" href="https://woochangkang.github.io/us_legislature/ndaa_korea/"><span class="icon" aria-hidden="true">🛡️</span><span class="copy"><span class="title">NDAA 한국<span class="badge">암호 필요</span></span><span class="description">미국 입법 아틀라스의 NDAA 한국 관련 페이지, 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/us_legislature">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/woochangkang/us_legislature" aria-label="NDAA 한국 — 공개 GitHub 저장소">GitHub 저장소</a></span></div><div class="cardwrap"><a class="card" href="https://woochangkang.github.io/us_legislature/ira/"><span class="icon" aria-hidden="true">📜</span><span class="copy"><span class="title">IRA 전기차 최종 조립 요건<span class="badge">암호 필요</span></span><span class="description">IRA 전기차 최종 조립 요건의 조문 변화·원문 PDF·근거 · 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/us_legislature">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/woochangkang/us_legislature" aria-label="IRA 전기차 최종 조립 요건 — 공개 GitHub 저장소">GitHub 저장소</a></span></div><div class="cardwrap"><a class="card" href="https://woochangkang.github.io/coupang-atlas/"><span class="icon" aria-hidden="true">🏛️</span><span class="copy"><span class="title">쿠팡 입법 증거 아틀라스<span class="badge">암호 필요</span></span><span class="description">쿠팡의 미국 로비와 의회 대응 · 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/coupang-atlas">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/woochangkang/coupang-atlas" aria-label="쿠팡 입법 증거 아틀라스 — 공개 GitHub 저장소">GitHub 저장소</a></span></div><div class="cardwrap"><a class="card" href="https://claude.ai/artifact/X2iRJU58cUmY4yMKMvkqE9"><span class="icon" aria-hidden="true">🌏</span><span class="copy"><span class="title">한·일·대만 미국 로비 아틀라스<span class="badge">claude.ai 계정 필요</span></span><span class="description">한국 관련 미국 로비 기록(LDA, FARA, FEC, LD-203, 규제 의견서) 대시보드</span><span class="note">claude.ai 아티팩트라 소유자 계정에서만 열리고, 다른 사람에게는 로그인 화면이 나옵니다.</span></span><span class="arrow" aria-hidden="true">→</span></a></div></nav></section>
-<section aria-labelledby="s3"><h2 id="s3">미국 의회</h2><nav aria-label="미국 의회"><div class="cardwrap"><a class="card" href="https://us-elections-2026.github.io/us-congress-weekly/"><span class="icon" aria-hidden="true">🏛️</span><span class="copy"><span class="title">US Congress 주간호</span><span class="description">미국 의회 주간 동향 정리 · 매주 토요일 갱신</span><span class="status" data-repo="us-elections-2026/us-congress-weekly">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/us-elections-2026/us-congress-weekly" aria-label="US Congress 주간호 — 공개 GitHub 저장소">GitHub 저장소</a></span></div><div class="cardwrap"><a class="card" href="https://woochangkang.github.io/us_committee_membership/"><span class="icon" aria-hidden="true">🪑</span><span class="copy"><span class="title">미 의회 위원회 구성<span class="badge">암호 필요</span></span><span class="description">119대 의회 위원회와 소위원회 구성, 120대 구성 전망 · 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/us_committee_membership">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/woochangkang/us_committee_membership" aria-label="미 의회 위원회 구성 — 공개 GitHub 저장소">GitHub 저장소</a></span></div><div class="cardwrap"><a class="card" href="https://woochangkang.github.io/us_party_faction/"><span class="icon" aria-hidden="true">🧭</span><span class="copy"><span class="title">미국 의회 정당 계파</span><span class="description">하원 이념 계파의 106–119대 소속 의원 추적</span><span class="status" data-repo="woochangkang/us_party_faction">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/woochangkang/us_party_faction" aria-label="미국 의회 정당 계파 — 공개 GitHub 저장소">GitHub 저장소</a></span></div><div class="cardwrap"><a class="card" href="https://woochangkang.github.io/us_polarization/"><span class="icon" aria-hidden="true">📈</span><span class="copy"><span class="title">미국 의회 양극화</span><span class="description">1857년부터 2025년까지 의회 양극화 추이 (Voteview DW-NOMINATE)</span><span class="status" data-repo="woochangkang/us_polarization">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/woochangkang/us_polarization" aria-label="미국 의회 양극화 — 공개 GitHub 저장소">GitHub 저장소</a></span></div><div class="cardwrap"><a class="card" href="https://woochangkang.github.io/us_legislature/"><span class="icon" aria-hidden="true">📚</span><span class="copy"><span class="title">미국 입법 아틀라스 시작<span class="badge">암호 필요</span></span><span class="description">입법 연구 자료의 시작 페이지 · 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/us_legislature">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/woochangkang/us_legislature" aria-label="미국 입법 아틀라스 — 공개 GitHub 저장소">GitHub 저장소</a></span></div><div class="cardwrap"><a class="card" href="https://woochangkang.github.io/us_legislature/aukus/"><span class="icon" aria-hidden="true">🤝</span><span class="copy"><span class="title">AUKUS<span class="badge">암호 필요</span></span><span class="description">미국 입법 아틀라스의 AUKUS 페이지, 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/us_legislature">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/woochangkang/us_legislature" aria-label="AUKUS — 공개 GitHub 저장소">GitHub 저장소</a></span></div></nav></section>
-<section aria-labelledby="s4"><h2 id="s4">2028 대선</h2><nav aria-label="2028 대선"><div class="cardwrap"><a class="card" href="https://us-congress-watch.github.io/election-2028/"><span class="icon" aria-hidden="true">🗓️</span><span class="copy"><span class="title">2028 대선 자료 대시보드<span class="badge">암호 필요</span></span><span class="description">2028 미국 대선 관련 자료 모음 · 매주 목요일 갱신 · 접속 후 암호 입력</span><span class="status" data-repo="us-congress-watch/election-2028">상태 확인 중</span><span class="links"><span class="repo-note">페이지 ↗</span></span></span><span class="arrow" aria-hidden="true">→</span></a><span class="links" style="margin:-6px 0 0 8px"><a class="repo" href="https://github.com/us-congress-watch/election-2028" aria-label="2028 대선 자료 대시보드 — 공개 GitHub 저장소">GitHub 저장소</a></span></div></nav></section>
+<header><div class="eyebrow">US POLITICS &amp; ELECTIONS</div><h1>미국 정치와 선거 연구 허브</h1><p>미국 의회와 미국 선거(2028 대선, 2026 중간선거)를 다루는 사이트 바로가기입니다. 카드를 누르면 페이지로, 카드 안의 GitHub 글자를 누르면 공개 저장소로 갑니다.</p><p id="hub-summary" class="summary" aria-live="polite"></p></header>
+<nav class="toc" aria-label="묶음 바로 가기">
+<div class="toc-group congress"><a class="top" href="#congress">미국 의회</a><a href="#congress-news">매일, 매주 소식</a><a href="#congress-cases">입법 사례</a><a href="#congress-lobby">로비</a><a href="#congress-structure">의회 구조</a></div>
+<div class="toc-group election"><a class="top" href="#election">미국 선거</a><a href="#election-2028">2028 대선</a><a href="#election-2026">2026 중간선거</a></div>
+</nav>
+<div class="columns">
+<section class="group congress" id="congress" aria-labelledby="congress-title">
+<div class="group-head"><h2 id="congress-title">미국 의회</h2><p>의회 소식과 입법 사례, 로비, 의회 구조</p><span class="count">13곳</span></div>
+<div class="group-body">
+<div class="subs">
+<section class="sub" id="congress-news" aria-labelledby="congress-news-title">
+<div class="sub-head"><span class="num" aria-hidden="true">1</span><h3 id="congress-news-title">매일, 매주 소식</h3><span class="count">3곳</span></div>
+<div class="cards">
+<div class="card"><span class="icon" aria-hidden="true">🚨</span><div class="copy"><a class="title" href="https://us-congress-watch.github.io/early-warning/">한국 관련 미 의회 조기경보</a><span class="badge">암호 필요</span><span class="description">한국과 관련된 미 의회 법안과 움직임 조기경보 · 매일 갱신 · 접속 후 암호 입력</span><span class="status" data-repo="us-congress-watch/early-warning">상태 확인 중</span><a class="repo" href="https://github.com/us-congress-watch/early-warning" aria-label="한국 관련 미 의회 조기경보 — 공개 GitHub 저장소">GitHub</a></div></div>
+<div class="card"><span class="icon" aria-hidden="true">🏛️</span><div class="copy"><a class="title" href="https://us-elections-2026.github.io/us-congress-weekly/">US Congress 주간호</a><span class="badge">암호 필요</span><span class="description">미국 의회 주간 동향 정리 · 매주 토요일 갱신, 접속 후 암호 입력</span><span class="status" data-repo="us-elections-2026/us-congress-weekly">상태 확인 중</span><a class="repo" href="https://github.com/us-elections-2026/us-congress-weekly" aria-label="US Congress 주간호 — 공개 GitHub 저장소">GitHub</a></div></div>
+<div class="card"><span class="icon" aria-hidden="true">🇰🇷</span><div class="copy"><a class="title" href="https://woochangkang.github.io/korea-watch-2026/">Korea Watch</a><span class="badge">암호 필요</span><span class="description">미국 정치권의 한국 관련 동향, 한미 조인트 팩트시트, 한국 기업 미국 공장과 선거, 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/korea-watch-2026" data-status-url="https://woochangkang.github.io/korea-watch-2026/status.json">상태 확인 중</span><a class="repo" href="https://github.com/woochangkang/korea-watch-2026" aria-label="Korea Watch — 공개 GitHub 저장소">GitHub</a></div></div>
+</div>
+</section>
+<section class="sub" id="congress-cases" aria-labelledby="congress-cases-title">
+<div class="sub-head"><span class="num" aria-hidden="true">2</span><h3 id="congress-cases-title">입법 사례</h3><span class="count">5곳</span></div>
+<div class="cards">
+<div class="card"><span class="icon" aria-hidden="true">📚</span><div class="copy"><a class="title" href="https://woochangkang.github.io/us_legislature/">미국 입법 아틀라스 시작</a><span class="badge">암호 필요</span><span class="description">입법 연구 자료의 시작 페이지 · 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/us_legislature">상태 확인 중</span><a class="repo" href="https://github.com/woochangkang/us_legislature" aria-label="미국 입법 아틀라스 — 공개 GitHub 저장소">GitHub</a></div></div>
+<div class="card"><span class="icon" aria-hidden="true">📜</span><div class="copy"><a class="title" href="https://woochangkang.github.io/us_legislature/ira/">IRA 전기차 최종 조립 요건</a><span class="badge">암호 필요</span><span class="description">IRA 전기차 최종 조립 요건의 조문 변화·원문 PDF·근거 · 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/us_legislature">상태 확인 중</span><a class="repo" href="https://github.com/woochangkang/us_legislature" aria-label="IRA 전기차 최종 조립 요건 — 공개 GitHub 저장소">GitHub</a></div></div>
+<div class="card"><span class="icon" aria-hidden="true">🤝</span><div class="copy"><a class="title" href="https://woochangkang.github.io/us_legislature/aukus/">AUKUS</a><span class="badge">암호 필요</span><span class="description">미국 입법 아틀라스의 AUKUS 페이지, 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/us_legislature">상태 확인 중</span><a class="repo" href="https://github.com/woochangkang/us_legislature" aria-label="AUKUS — 공개 GitHub 저장소">GitHub</a></div></div>
+<div class="card"><span class="icon" aria-hidden="true">🛡️</span><div class="copy"><a class="title" href="https://woochangkang.github.io/us_legislature/ndaa_korea/">NDAA 한국</a><span class="badge">암호 필요</span><span class="description">미국 입법 아틀라스의 NDAA 한국 관련 페이지, 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/us_legislature">상태 확인 중</span><a class="repo" href="https://github.com/woochangkang/us_legislature" aria-label="NDAA 한국 — 공개 GitHub 저장소">GitHub</a></div></div>
+<div class="card"><span class="icon" aria-hidden="true">💾</span><div class="copy"><a class="title" href="https://woochangkang.github.io/us_legislature/export_control/">수출통제와 기술안보 5개 법안</a><span class="badge">암호 필요</span><span class="description">수출통제와 기술안보 5개 법안의 NDAA 편입과 하원 신속 처리 표결, 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/us_legislature">상태 확인 중</span><a class="repo" href="https://github.com/woochangkang/us_legislature" aria-label="수출통제와 기술안보 5개 법안 — 공개 GitHub 저장소">GitHub</a></div></div>
+</div>
+</section>
+<section class="sub" id="congress-lobby" aria-labelledby="congress-lobby-title">
+<div class="sub-head"><span class="num" aria-hidden="true">3</span><h3 id="congress-lobby-title">로비</h3><span class="count">2곳</span></div>
+<div class="cards">
+<div class="card"><span class="icon" aria-hidden="true">🏛️</span><div class="copy"><a class="title" href="https://woochangkang.github.io/coupang-atlas/">쿠팡 입법 증거 아틀라스</a><span class="badge">암호 필요</span><span class="description">쿠팡의 미국 로비와 의회 대응 · 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/coupang-atlas">상태 확인 중</span><a class="repo" href="https://github.com/woochangkang/coupang-atlas" aria-label="쿠팡 입법 증거 아틀라스 — 공개 GitHub 저장소">GitHub</a></div></div>
+<div class="card"><span class="icon" aria-hidden="true">🌏</span><div class="copy"><a class="title" href="https://claude.ai/artifact/X2iRJU58cUmY4yMKMvkqE9">한·일·대만 미국 로비 아틀라스</a><span class="badge">claude.ai 계정 필요</span><span class="description">한국 관련 미국 로비 기록(LDA, FARA, FEC, LD-203, 규제 의견서) 대시보드</span><span class="note">claude.ai 아티팩트라 소유자 계정에서만 열리고, 다른 사람에게는 로그인 화면이 나옵니다.</span></div></div>
+</div>
+</section>
+<section class="sub" id="congress-structure" aria-labelledby="congress-structure-title">
+<div class="sub-head"><span class="num" aria-hidden="true">4</span><h3 id="congress-structure-title">의회 구조</h3><span class="count">3곳</span></div>
+<div class="cards">
+<div class="card"><span class="icon" aria-hidden="true">🪑</span><div class="copy"><a class="title" href="https://woochangkang.github.io/us_committee_membership/">미 의회 위원회 구성</a><span class="badge">암호 필요</span><span class="description">119대 의회 위원회와 소위원회 구성, 120대 구성 전망 · 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/us_committee_membership">상태 확인 중</span><a class="repo" href="https://github.com/woochangkang/us_committee_membership" aria-label="미 의회 위원회 구성 — 공개 GitHub 저장소">GitHub</a></div></div>
+<div class="card"><span class="icon" aria-hidden="true">🧭</span><div class="copy"><a class="title" href="https://woochangkang.github.io/us_party_faction/">미국 의회 정당 계파</a><span class="badge">암호 필요</span><span class="description">하원 이념 계파의 106–119대 소속 의원 추적, 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/us_party_faction">상태 확인 중</span><a class="repo" href="https://github.com/woochangkang/us_party_faction" aria-label="미국 의회 정당 계파 — 공개 GitHub 저장소">GitHub</a></div></div>
+<div class="card"><span class="icon" aria-hidden="true">📈</span><div class="copy"><a class="title" href="https://woochangkang.github.io/us_polarization/">미국 의회 양극화</a><span class="badge">암호 필요</span><span class="description">1857년부터 2025년까지 의회 양극화 추이 (Voteview DW-NOMINATE), 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/us_polarization">상태 확인 중</span><a class="repo" href="https://github.com/woochangkang/us_polarization" aria-label="미국 의회 양극화 — 공개 GitHub 저장소">GitHub</a></div></div>
+</div>
+</section>
+</div>
+</div>
+</section>
+<section class="group election" id="election" aria-labelledby="election-title">
+<div class="group-head"><h2 id="election-title">미국 선거</h2><p>2028 대선과 2026 중간선거</p><span class="count">6곳</span></div>
+<div class="group-body">
+<div class="subs">
+<section class="sub y2028" id="election-2028" aria-labelledby="election-2028-title">
+<div class="sub-head"><span class="num" aria-hidden="true">1</span><h3 id="election-2028-title">2028 대선</h3><span class="count">1곳</span></div>
+<div class="cards">
+<div class="card"><span class="icon" aria-hidden="true">🗓️</span><div class="copy"><a class="title" href="https://us-congress-watch.github.io/election-2028/">2028 대선 자료 대시보드</a><span class="badge">암호 필요</span><span class="description">2028 미국 대선 관련 자료 모음 · 후보 보도는 매일, 시장과 모금과 의회 자료는 매주 목요일 갱신 · 접속 후 암호 입력</span><span class="status" data-repo="us-congress-watch/election-2028">상태 확인 중</span><a class="repo" href="https://github.com/us-congress-watch/election-2028" aria-label="2028 대선 자료 대시보드 — 공개 GitHub 저장소">GitHub</a></div></div>
+</div>
+</section>
+<section class="sub" id="election-2026" aria-labelledby="election-2026-title">
+<div class="sub-head"><span class="num" aria-hidden="true">2</span><h3 id="election-2026-title">2026 중간선거</h3><span class="count">5곳</span></div>
+<div class="cards">
+<div class="card"><span class="icon" aria-hidden="true">🗳️</span><div class="copy"><a class="title" href="https://us-elections-2026.github.io/">2026 선거 전망</a><span class="badge">암호 필요</span><span class="description">2026 중간선거 전망과 한국어 브리핑, 접속 후 암호 입력</span><span class="status" data-repo="us-elections-2026/us-elections-2026.github.io" data-status-url="https://us-elections-2026.github.io/status.json">상태 확인 중</span><a class="repo" href="https://github.com/us-elections-2026/us-elections-2026.github.io" aria-label="2026 선거 전망 — 공개 GitHub 저장소">GitHub</a></div></div>
+<div class="card"><span class="icon" aria-hidden="true">🗺️</span><div class="copy"><a class="title" href="https://us-elections-2026.github.io/redistricting-2026/">선거구 재획정</a><span class="badge">암호 필요</span><span class="description">2026 재획정 상세 트래커 — 주별 지도 변화와 영향 지역구, 접속 후 암호 입력</span><span class="status" data-repo="us-elections-2026/redistricting-2026">상태 확인 중</span><a class="repo" href="https://github.com/us-elections-2026/redistricting-2026" aria-label="선거구 재획정 — 공개 GitHub 저장소">GitHub</a></div></div>
+<div class="card"><span class="icon" aria-hidden="true">⚖️</span><div class="copy"><a class="title" href="https://woochangkang.github.io/election-law-tracker-2026/">선거법</a><span class="badge">암호 필요</span><span class="description">2026 미국 선거 법·제도 분쟁 트래커, 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/election-law-tracker-2026" data-status-url="https://woochangkang.github.io/election-law-tracker-2026/status.json">상태 확인 중</span><a class="repo" href="https://github.com/woochangkang/election-law-tracker-2026" aria-label="선거법 — 공개 GitHub 저장소">GitHub</a></div></div>
+<div class="card"><span class="icon" aria-hidden="true">📣</span><div class="copy"><a class="title" href="https://woochangkang.github.io/campaign-tracker-2026-site/">선거운동 추적</a><span class="badge">암호 필요</span><span class="description">2026 미국 선거운동 트래커 — 유세·토론·광고 · 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/campaign-tracker-2026-site" data-status-url="https://woochangkang.github.io/campaign-tracker-2026-site/status.json" data-ended>상태 확인 중</span><a class="repo" href="https://github.com/woochangkang/campaign-tracker-2026-site" aria-label="선거운동 추적 — 공개 GitHub 저장소">GitHub</a></div></div>
+<div class="card"><span class="icon" aria-hidden="true">⛽</span><div class="copy"><a class="title" href="https://woochangkang.github.io/gas-prices-2026/">유가</a><span class="badge">암호 필요</span><span class="description">미국 주별 휘발유·디젤 가격 트래커(AAA 일일·EIA 주간), 접속 후 암호 입력</span><span class="status" data-repo="woochangkang/gas-prices-2026" data-status-url="https://woochangkang.github.io/gas-prices-2026/status.json">상태 확인 중</span><a class="repo" href="https://github.com/woochangkang/gas-prices-2026" aria-label="유가 — 공개 GitHub 저장소">GitHub</a></div></div>
+</div>
+</section>
+</div>
+</div>
+</section>
+</div>
 <footer><p>그 밖의 연구 자료는 <a href="https://woochangkang.github.io/">연구 포트폴리오</a>에 있습니다.</p><p>아이폰 Safari에서 공유 → ‘홈 화면에 추가’를 누르면 편하게 열 수 있습니다.</p><p>status.json을 내는 5곳은 각 사이트가 내는 status.json의 <b>자료 기준일</b>로 상태를 표시합니다. 기준일이 사이트마다 정한 날수보다 오래되면 빨간색 ‘자료 지연’으로 바뀝니다. 수집을 끝낸 사이트는 ‘수집 종료’로 표시합니다. 기준일의 뜻(수집일, 가격 기준일 등)은 상태 줄에 마우스를 올리면 보입니다.</p><p>나머지 사이트는 GitHub에 기록된 마지막 배포 시각을 표시하고, 30일 넘게 배포가 없으면 갈색 점으로 표시합니다.</p></footer>
 </main>
 <script src="assets/hub-status.js"></script>
