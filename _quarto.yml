@@ -161,6 +161,8 @@ format:
           <link rel="preconnect" href="https://fonts.googleapis.com">
           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
           <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
+      - file: theme/u-head.html   # 허브로 돌아가는 줄과 메뉴 글자색 (정본은 projects/US_Congress/site_common)
+    include-after-body: theme/u-after.html
     theme:
       - litera
       - theme/custom.scss

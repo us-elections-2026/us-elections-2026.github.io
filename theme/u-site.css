@@ -1,0 +1,5 @@
+/* 이 사이트 값. u-head.html은 projects/US_Congress/site_common/mk_quarto.py가 이 파일로 만든다 */
+:root{--u-bg:#fcfcf9;--u-hub-bg:#f3f3ec}
+.navbar .nav-link{color:#3d4653!important}.navbar .nav-link:hover,.navbar .nav-link.active{color:#1f3a5f!important}.navbar .nav-link.active{font-weight:700}
+.navbar .navbar-brand,.navbar .navbar-title{color:#1f3a5f!important}.navbar-toggler{border-color:#7b8490!important}.navbar-toggler-icon{filter:invert(1) brightness(.4)}
+#quarto-search .aa-DetachedSearchButtonIcon,#quarto-search .aa-DetachedSearchButtonIcon svg,#quarto-search .aa-SubmitIcon{color:#3d4653!important}
