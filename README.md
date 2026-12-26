@@ -134,3 +134,9 @@ US_ELECTIONS_REPO=/other/path scripts/publish_weekly.sh   # 필요 시 경로 �
 예측시장 가격은 확률의 근사일 뿐이며, 등급(Toss Up/Lean)은 확률이 아닙니다.
 모든 수치는 표 상단 기준 시각의 스냅샷이며, 단일 조사보다 집계 평균·추세를 우선합니다.
 `〔...〕` / `【...】` 슬롯은 발행 시 채워집니다.
+
+## 잠금 (2026-12-26)
+사이트의 모든 HTML은 [StatiCrypt](https://github.com/robinmoisson/staticrypt)로 암호화되어 있어 비밀번호가 있어야 볼 수 있습니다.
+- 원본(`.qmd`, `hub.html`, 데이터)은 평소처럼 평문으로 고치고 렌더합니다. 배포 직전에 `publish.yml`이 `scripts/encrypt_site.sh`를 돌려 그림과 데이터는 페이지 안에 넣고 검색 자료는 따로 암호화한 뒤(`scripts/embed_data.py`) 잠급니다.
+- 비밀번호는 Actions secret `SITE_PASSWORD`에서만 받습니다. 없거나 평문이 남으면 배포가 멈춥니다. 페이지가 부르는 새 데이터 파일이 생겨도 멈추므로 `encrypt_site.sh`의 `--page`에 더합니다.
+- 한계: 이 저장소가 공개라 원본과 이전 커밋(gh-pages 포함)은 평문으로 남아 있습니다.

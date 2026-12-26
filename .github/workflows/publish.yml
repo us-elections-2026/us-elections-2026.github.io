@@ -69,9 +69,21 @@ jobs:
       - name: Validate data schemas
         run: Rscript scripts/validate_data.R
 
-      - name: Render and publish to gh-pages
+      - name: Render
+        run: quarto render
+
+      # 비밀번호 관문(StatiCrypt, 2026-12-26 교수님 지시). hub.html을 포함한 모든 HTML을 잠근다.
+      # 비밀번호가 없거나 평문이 남으면 여기서 실패해 배포하지 않는다.
+      - name: Lock pages (StatiCrypt)
+        run: scripts/encrypt_site.sh
+        env:
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+
+      # 잠근 _site를 그대로 올린다. render를 켜면 평문으로 다시 렌더되므로 끈 채로 둔다.
+      - name: Publish to gh-pages
         uses: quarto-dev/quarto-actions/publish@v2
         with:
           target: gh-pages
+          render: "false"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

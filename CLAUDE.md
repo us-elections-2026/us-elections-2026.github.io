@@ -63,6 +63,7 @@ Rscript -e 'install.packages(c("jsonlite","dplyr","gt","readr"))'   # 최초 1�
 ```
 
 배포: `main`에 push → Actions가 `gh-pages` 생성·배포. (Pages Source=`gh-pages`는 GitHub 웹 UI에서 1회 수동 설정.)
+배포 직전에 Actions가 `scripts/encrypt_site.sh`로 `hub.html`을 포함한 모든 HTML을 잠근다(README 잠금 절). 이 단계를 빼거나 건너뛰지 않는다. 페이지가 새 데이터 파일을 fetch하게 되면 그 스크립트의 `--page`에 더한다.
 
 ## 편집 3원칙 (불변)
 
