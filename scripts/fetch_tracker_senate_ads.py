@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
 """선거운동 트래커(campaign-tracker-2026)의 FEC 독립지출 집계에서 상원 감시주 행만 가져온다 — 2026-10-24.
 
-원천: 트래커 공개 사이트의 data/ads_fec.json (트래커 Actions가 매일 09:30 KST 갱신).
-트래커 소스 저장소는 private이라 공개 배포본만 읽는다.
+원천: 트래커 비공개 저장소의 data/ads_fec.json (트래커 Actions가 매일 09:30 KST 갱신).
+공개 배포본의 데이터는 2026-12-26부터 잠겨 있어 gh 로그인으로 저장소에서 읽는다.
 출력: data/tracker_senate_ads.json — 후보 카드 펀드레이징 행의 '우호 외부지출'과 광고 페이지 링크에 쓴다.
 pro_D = 민주(NE는 무소속 Osborn) 지지 + 공화 반대, pro_R = 그 반대. 단위 달러.
 실패하면 기존 파일을 그대로 두고 1로 끝난다(발행 스크립트는 건너뛰고 계속).
 """
 import json
+import subprocess
 import sys
-import urllib.request
 
 BASE = "https://woochangkang.github.io/campaign-tracker-2026-site"
 SRC = f"{BASE}/data/ads_fec.json"
+API = "repos/woochangkang/campaign-tracker-2026/contents/data/ads_fec.json"
 OUT = "data/tracker_senate_ads.json"
 KEYS = ("pro_D", "pro_R", "ads_D", "ads_R", "last_date", "independent_note")
 TOP_KEYS = ("committee_id", "committee", "affiliate_of", "candidate", "so", "side", "total", "last_date")
@@ -21,8 +22,8 @@ TOP_KEYS = ("committee_id", "committee", "affiliate_of", "candidate", "so", "sid
 def main() -> int:
     watch = sorted({c["state"] for c in json.load(open("data/candidates.json", encoding="utf-8"))["candidates"]})
     try:
-        req = urllib.request.Request(SRC, headers={"User-Agent": "us-elections-2026-site"})
-        src = json.load(urllib.request.urlopen(req, timeout=60))
+        src = json.loads(subprocess.run(["gh", "api", API, "-H", "Accept: application/vnd.github.raw"],
+                                        check=True, capture_output=True, text=True, timeout=60).stdout)
     except Exception as e:
         print(f"[tracker] 취득 실패: {e}")
         return 1
