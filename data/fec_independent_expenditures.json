@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-28",
  "source_label": "FEC Schedule E 독립지출 (api.open.fec.gov) — 본선(G2026) 신고분, 단위 $M",
  "provenance_note": "정기 보고 + 마지막 정기 보고 이후의 24/48시간 통지. 위원회×후보×지지(S)/반대(O) 집계. pro_D = 민주 지지+공화 반대, pro_R = 그 반대. 예비선거·메모·정정 전 행 제외. 광고 '예약'(AdImpact 등)이 아니라 신고된 '집행'이며, 단체가 신고를 늦추면 실제보다 작다.",
  "states": {
@@ -948,10 +948,10 @@
    ]
   },
   "MI": {
-   "pro_D": 94.75,
+   "pro_D": 94.76,
    "pro_R": 171.85,
-   "n_rows": 2512,
-   "last_date": "2026-11-09",
+   "n_rows": 2515,
+   "last_date": "2026-11-10",
    "rows": [
     {
      "committee_id": "C00571703",
@@ -1546,9 +1546,9 @@
      "party": "DEM",
      "so": "S",
      "reported": 0.0,
-     "notice_recent": 0.41,
-     "last_date": "2026-10-30",
-     "total": 0.41,
+     "notice_recent": 0.42,
+     "last_date": "2026-11-10",
+     "total": 0.42,
      "side": "D"
     },
     {

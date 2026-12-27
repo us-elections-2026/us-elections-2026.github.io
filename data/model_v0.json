@@ -1,6 +1,6 @@
 {
   "version": "v0.1",
-  "run_date": "2026-12-21",
+  "run_date": "2026-12-28",
   "seed": 20261103,
   "n_sims": 10000,
   "assumptions": {
@@ -18,11 +18,11 @@
     {
       "state": "GA",
       "defense": "D",
-      "rating": "**민주 수성, +18**(59–41, 개표 99%, 비공식 — ABC; **주 인증 11/20 확인**, 인증 득표수는 원천 미수집. 비공식 100% 개표 오소프 2,469,059 대 1,713,673, 59.0–41.0, MS NOW — 원천 12/20 상원 주간) · 최종 등급 Cook Likely D / Sabato Likely D(피드 11/3)",
+      "rating": "**민주 수성, +18**(59–41, 개표 99%, 비공식 — ABC; **주 인증 11/20 확인**, 원천은 이번 주 오소프 2,469,059 대 1,713,673(59.03–40.97)을 인증 득표로 적었다 — 원천 12/27 상원 주간) · 최종 등급 Cook Likely D / Sabato Likely D(피드 11/3)",
       "p_rating": 0.9,
       "p_market": 1,
       "poll_margin": 8.5,
-      "n_polls": 9,
+      "n_polls": 7,
       "p_poll": 0.921,
       "p_blend": 0.941
     },
@@ -33,18 +33,18 @@
       "p_rating": 0.75,
       "p_market": 1,
       "poll_margin": 4.2,
-      "n_polls": 22,
+      "n_polls": 15,
       "p_poll": 0.757,
       "p_blend": 0.834
     },
     {
       "state": "NH",
       "defense": "D",
-      "rating": "**민주 수성**(비공식 55.93–42.17, Fox 결과 페이지 — 인증 득표수 미수집, 원천 12/20 상원 주간. 서누누 11/3 밤 8:48 ET경 승복) · 최종 등급 Cook Lean D / Sabato Likely D(피드 11/3)",
+      "rating": "**민주 수성**(55.87–42.11, 파파스 356,425표와 서누누 268,682표, 인증 결과를 옮긴 The Green Papers, 2026-12-27 확인. 서누누 11/3 밤 8:48 ET경 승복) · 최종 등급 Cook Lean D / Sabato Likely D(피드 11/3)",
       "p_rating": 0.75,
       "p_market": 1,
       "poll_margin": 7.2,
-      "n_polls": 8,
+      "n_polls": 7,
       "p_poll": 0.886,
       "p_blend": 0.886
     },
@@ -55,14 +55,14 @@
       "p_rating": 0.5,
       "p_market": 1,
       "poll_margin": 3.6,
-      "n_polls": 16,
+      "n_polls": 14,
       "p_poll": 0.725,
       "p_blend": 0.753
     },
     {
       "state": "NC",
       "defense": "R",
-      "rating": "**민주 탈환, 약 +20**(58.8–39.1, NPR 99% 개표, 비공식 — 11/24 주 선관위 전원일치 인증, 인증 득표수는 원천 미수집) · 최종 등급 Cook Likely D / Sabato Likely D(피드 11/3)",
+      "rating": "**민주 탈환, 약 +20**(11/24 주 선관위 전원일치 인증. 원천은 이번 주 쿠퍼 2,480,649 대 와틀리 1,648,867, 58.8–39.1을 인증 득표로 적었다 — 원천 12/27 상원 주간) · 최종 등급 Cook Likely D / Sabato Likely D(피드 11/3)",
       "p_rating": 0.9,
       "p_market": 1,
       "poll_margin": 11.2,
@@ -73,11 +73,11 @@
     {
       "state": "TX",
       "defense": "R",
-      "rating": "**민주 탈환, 약 +12**(Newsweek 12/11 보도 SOS 최종 집계 5,469,631 대 4,264,317, 약 55.1–42.9, 격차 1,205,314표 — KUTV가 인용한 SOS 페이지 수치 5,444,982 대 4,249,373과의 불일치 미해결, 인증 날짜 미수집. 원천 12/20 상원 주간. 위험제한감사는 SOS가 '측정 위험 1% 미만'으로 결과 정확을 공식 통보. 원천 12/13 상원 주간) · 최종 등급 Cook Toss-up / Sabato Lean D(피드 11/3)",
+      "rating": "**민주 탈환, 약 +12, 12/4 주 인증**(탈라리코 5,469,631 대 팩스턴 4,264,317, 55.08–42.94, 자유당 브라운 190,985표 포함 총 9,930,553표, 애벗 인증 — 원천 12/27 상원 주간. 원천은 이로써 텍사스 수치 미결이 정리됐다고 봤다. 위험제한감사는 SOS가 '측정 위험 1% 미만'으로 결과 정확을 공식 통보. 원천 12/13 상원 주간) · 최종 등급 Cook Toss-up / Sabato Lean D(피드 11/3)",
       "p_rating": 0.5,
       "p_market": 1,
       "poll_margin": 3.2,
-      "n_polls": 27,
+      "n_polls": 23,
       "p_poll": 0.701,
       "p_blend": 0.744
     },
@@ -88,7 +88,7 @@
       "p_rating": 0.5,
       "p_market": 1,
       "poll_margin": 3.7,
-      "n_polls": 20,
+      "n_polls": 16,
       "p_poll": 0.733,
       "p_blend": 0.757
     },
@@ -99,7 +99,7 @@
       "p_rating": 0.5,
       "p_market": 1,
       "poll_margin": 2,
-      "n_polls": 9,
+      "n_polls": 7,
       "p_poll": 0.631,
       "p_blend": 0.715
     },
@@ -110,7 +110,7 @@
       "p_rating": 0.5,
       "p_market": 1,
       "poll_margin": -0,
-      "n_polls": 16,
+      "n_polls": 15,
       "p_poll": 0.498,
       "p_blend": 0.662
     },
@@ -131,7 +131,7 @@
       "p_rating": 0.5,
       "p_market": 1,
       "poll_margin": 4,
-      "n_polls": 11,
+      "n_polls": 10,
       "p_poll": 0.745,
       "p_blend": 0.762
     }
