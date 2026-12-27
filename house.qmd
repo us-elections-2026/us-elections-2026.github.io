@@ -77,7 +77,7 @@ gt_house_races()
 
 ## 구조 변수 — 재획정 {#redistricting}
 
-2026 하원의 최대 구조 변수는 **중간 재획정(mid-decade redistricting)**입니다. 2025~26년에 TX·CA·MO·NC·OH·UT·LA 등이 새 지도를 채택했고, 캘리포니아의 새 지도는 2026년 2월 연방대법원이 사용을 허용했습니다([NPR](https://www.npr.org/2026/02/04/nx-s1-5691890/supreme-court-california-redistricting-map)). 단 미주리 신지도는 9/3 주 대법원이 만장일치로 무효화했습니다. 9/10 연방대법원도 주 측의 부활 시도를 정지시켜 **11월은 2022년 지도(6R–2D)로 확정**됐습니다([NBC](https://www.nbcnews.com/politics/supreme-court/supreme-court-blocks-missouris-attempt-use-newly-drawn-republican-cong-rcna596857)). 공화당의 중간주기 재획정 지도가 실효적으로 뒤집힌 첫 사례입니다. 재획정 때문에 **2024년 결과 기반의 직관이 다수 지역구에서 무효**가 됐습니다 — 표의 2024 마진은 신구 지도 차이를 확인한 뒤에만 채웁니다.
+2026 하원의 최대 구조 변수는 **중간 재획정(mid-decade redistricting)**입니다. 2025~26년에 TX·CA·MO·NC·OH·UT·LA 등이 새 지도를 채택했고, 캘리포니아의 새 지도는 2026년 2월 연방대법원이 사용을 허용했습니다([NPR](https://www.npr.org/2026/02/04/nx-s1-5691890/supreme-court-california-redistricting-map)). 단 미주리 신지도는 9/3 주 대법원이 만장일치로 발효된 적이 없다고 판결했습니다. 연방대법원도 9/10과 9/25 두 차례 새 지도를 되살리려는 결정을 정지시켜 **11월 선거는 2022년 지도(6R–2D)로 치렀습니다**([NBC](https://www.nbcnews.com/politics/supreme-court/supreme-court-blocks-missouris-attempt-use-newly-drawn-republican-cong-rcna596857), [NPR](https://www.npr.org/2026/09/25/nx-s1-5978875/midterms-redistricting-trump-missouri)). 11월 3일 주민투표에서도 새 지도가 부결됐습니다. 공화당의 중간주기 재획정 지도가 실효적으로 뒤집힌 첫 사례입니다. 재획정 때문에 **2024년 결과 기반의 직관이 다수 지역구에서 무효**가 됐습니다 — 표의 2024 마진은 신구 지도 차이를 확인한 뒤에만 채웁니다.
 
 재획정이 **왜 가능하고**(연방·주 권한 배분, 획정 주체 3유형) **왜 지금** 번지는지(*Callais* 이후 남부 2차 파동)는 별도 설명 페이지 [재획정 — 왜·어디서](redistricting.qmd)에서 한국 독자 눈높이로 다룹니다.
 
