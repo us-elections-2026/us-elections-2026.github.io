@@ -93,7 +93,7 @@
       if (!b) return;
       var over = b.code === 'presented' && b.decide_by && Date.parse(b.checked) - Date.parse(b.decide_by) >= 2 * 864e5;   // 한국 아침은 미국 전날이라 하루 더 기다린다
       el.textContent = el.dataset.lead + b.sentence_ko + '(' + (b.law ? 'P.L. ' + b.law + ', ' : '') + '미국 ' + md(b.date) +
-        (over ? ', 서명 기한 ' + md(b.decide_by) + '이 지났으나 결과 기록은 아직 없음' : '') +
+        (over ? ', 대통령 결정 시한 ' + md(b.decide_by) + '이 지났으나 결과 기록은 아직 없음' : '') +
         ', ' + md(b.checked) + ' 확인' + (b.check === 'ok' ? '' : ', 그 뒤 확인 실패') + ')' + el.dataset.tail;
     });
   }).catch(function () {});
